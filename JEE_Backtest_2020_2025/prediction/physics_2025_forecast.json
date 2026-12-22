@@ -1,0 +1,510 @@
+{
+  "subject": "physics",
+  "forecast_target": "JEE Main 2025 (Blind Backtest from 2020-2024 Empirical Data Only)",
+  "exam_pattern_2025": {
+    "total_questions": 25,
+    "section_a_mcq": 20,
+    "section_b_integer_nvq": 5,
+    "section_b_optional_choice": false,
+    "syllabus": "Post-2024 rationalized NTA JEE Main syllabus"
+  },
+  "data_basis": {
+    "dataset_summary": "Empirical analysis of 109 JEE Main shifts across 2020-2024 (2,463 text-only questions total: 1,980 in 2020-2023 across 89 shifts, and 483 in 2024 across 20 shifts). Strict blindness enforced: zero web searches, zero post-2024 data consulted.",
+    "key_2020_2024_trends": [
+      "Syllabus rationalization hit sharply in 2024: communication-systems fell from 71 Qs (2020-2023) to 0/20 shifts in 2024; transistors (15->0), earth-magnetism (10->0), sound doppler-effect (18->0), davisson-germer (4->0), forced/damped oscillations (2->0), and quality-factor (3->0) all dropped to zero; nucleus-and-radioactivity collapsed from 16/yr (2021-2023) to 3 in 2024.",
+      "Modern Physics compensated massively for the radioactivity deletion: atoms-and-nuclei remained at 40 Qs (20/20 shifts, 2.00 raw Qs/shift, slope +0.75/yr) powered by bohr's-model-and-hydrogen-spectrum (13->20) and nuclear-fission-and-fusion-and-binding-energy (3->3->4->8->15).",
+      "Experimental & measurement skills surged in 2024: units-and-measurements jumped 20->33 Qs (20/20 shifts, 100% MCQ in top topics), led by dimensions (13), vernier-calipers (1->9), and errors-in-measurements (4->8).",
+      "High-presence MCQ anchors in 2024 (NVQ% <= 20%): gravitation (20/20, 8.5% NVQ), dual-nature-of-radiation (17/20, 11.0% NVQ), units-and-measurements (20/20, 11.1% NVQ), electromagnetic-waves (15/20, 17.0% NVQ, 0% in 2024), heat-and-thermodynamics (20/20, 18.3% NVQ, 0% across top 4 topics in 2024).",
+      "High-NVQ numerical engines in 2024: simple-harmonic-motion (10 of 13 Qs NVQ = 76.9%), huygens-principle/YDSE (8 of 11 Qs NVQ = 72.7%), rotational-motion (58.8% NVQ overall; combined rolling 5/5 = 100% NVQ in 2024), electromagnetic-induction (50.8% NVQ overall; motional-emf 4/4 = 100% NVQ in 2024), waves (57.3% NVQ overall), and mechanical-properties-of-solids (5/11 = 45.5% NVQ)."
+    ],
+    "no_img_undercounting_correction": {
+      "issue": "In 2024 (20 shifts x 30 Qs = 600 official Qs), the no-img dataset retains 483 Qs (80.5%), meaning 117 diagram/image-dependent Qs (5.85 Qs/shift, 19.5%) are excluded. Text-only chapters (atoms-and-nuclei, gravitation, units-and-measurements, em-waves, dual-nature) appear over-weighted in raw shares, while diagram-heavy chapters (electronic-devices logic gates/diode circuits, current-electricity networks, geometrical-optics ray diagrams, capacitor circuits, laws-of-motion FBDs, rotational-motion rigid-body diagrams, thermodynamics PV graphs) are systematically undercounted.",
+      "explicit_adjustments_to_600_total_2024_qs": {
+        "electronic-devices": "+22 (raw 2 -> adj 24; 1.20/shift in 30Q; logic-gate symbol diagrams + diode/Zener/rectifier circuits are nearly always image-based)",
+        "current-electricity": "+17 (raw 28 -> adj 45; 2.25/shift in 30Q; resistor networks, Kirchhoff loops, Wheatstone/meter bridge circuits)",
+        "geometrical-optics": "+15 (raw 17 -> adj 32; 1.60/shift in 30Q; lens/mirror/prism ray diagrams & slab combinations)",
+        "laws-of-motion": "+8 (raw 16 -> adj 24; 1.20/shift in 30Q; pulley-block systems, inclined planes, friction FBDs)",
+        "rotational-motion": "+7 (raw 15 -> adj 22; 1.10/shift in 30Q; rigid body geometries, rods/discs/rolling ramp diagrams)",
+        "capacitor": "+7 (raw 8 -> adj 15; 0.75/shift in 30Q; multi-capacitor circuit networks with switches & dielectrics)",
+        "heat-and-thermodynamics": "+7 (raw 35 -> adj 42; 2.10/shift in 30Q; P-V, P-T, V-T cyclic indicator graphs)",
+        "electrostatics": "+6 (raw 24 -> adj 30; 1.50/shift in 30Q; charge configurations, field lines, Gaussian surface figures)",
+        "magnetics": "+5 (raw 23 -> adj 28; 1.40/shift in 30Q; current loops, semicircular arcs, wire geometries)",
+        "electromagnetic-induction": "+4 (raw 15 -> adj 19; 0.95/shift in 30Q; loops entering B-field, rods on rails, B-t graphs)",
+        "motion-in-a-straight-line": "+4 (raw 16 -> adj 20; 1.00/shift in 30Q; v-t, x-t, a-t kinematics graphs)",
+        "properties-of-matter": "+3 (raw 35 -> adj 38; 1.90/shift in 30Q; U-tube/capillary figures, stress-strain curves)",
+        "alternating-current": "+3 (raw 23 -> adj 26; 1.30/shift in 30Q; LCR circuit & phasor/resonance diagrams)",
+        "center-of-mass": "+2 (raw 9 -> adj 11; 0.55/shift in 30Q; composite laminae & cavity geometry diagrams)",
+        "units-and-measurements": "+2 (raw 33 -> adj 35; 1.75/shift in 30Q; occasional Vernier/screw-gauge scale diagrams)",
+        "simple-harmonic-motion": "+2 (raw 14 -> adj 16; 0.80/shift in 30Q; spring-block diagrams & x-t graphs)",
+        "work-power-and-energy": "+1 (raw 11 -> adj 12; 0.60/shift in 30Q; F-x / U-x potential graphs)",
+        "dual-nature-of-radiation": "+1 (raw 20 -> adj 21; 1.05/shift in 30Q; photoelectric I-V / stopping potential graphs)",
+        "waves": "+1 (raw 9 -> adj 10; 0.50/shift in 30Q; standing wave & waveform profile diagrams)"
+      },
+      "total_added_missing_qs": 117,
+      "adjusted_2024_total_qs": 600
+    },
+    "section_b_compression_adjustment": "Because 2025 shrinks Section B from 10 optional NVQs to 5 compulsory NVQs while keeping Section A fixed at 20 MCQs (80% MCQ / 20% NVQ vs 66.7% MCQ / 33.3% NVQ in 2024), each chapter's adjusted 30Q rate is decomposed using empirical-Bayes smoothed NVQ share p_nvq = 0.75*(NVQ%_all/100) + 0.25*0.333, then renormalized separately to sum(MCQ)=20.0 and sum(NVQ)=5.0. High-NVQ chapters (rotational-motion, waves, EMI, WPE, vector-algebra, wave-optics, SHM) contract more sharply than MCQ-dominant chapters (gravitation, dual-nature, units-and-measurements, em-waves, heat-and-thermodynamics, electronic-devices)."
+  },
+  "chapter_weight_forecast": [
+    {
+      "chapter": "heat-and-thermodynamics",
+      "expected_q_per_shift": 1.85,
+      "confidence_range": [1.3, 2.5],
+      "trend_2020_2024": "falling",
+      "rationale": "Raw 2020-24: 30, 49, 44, 44, 35 (20/20 shifts in 2024, slope -0.76/yr largely due to Carnot engine/refrigerator & Newton's cooling deletion). Adjusted +7 for P-V/P-T indicator graphs (adj 30Q: 2.10/shift). Very low NVQ% (18.3% all, 0% in 2024 top 4 topics) preserves almost full MCQ share (1.60 MCQ + 0.24 NVQ -> 1.85)."
+    },
+    {
+      "chapter": "current-electricity",
+      "expected_q_per_shift": 1.8,
+      "confidence_range": [1.2, 2.5],
+      "trend_2020_2024": "rising",
+      "rationale": "Raw 2020-24: 13, 28, 30, 31, 28 (18/20 shifts in 2024, slope +0.29/yr). Heavily undercounted in no-img due to resistor networks, Wheatstone/meter bridges, and Kirchhoff circuits; adjusted +17 (adj 30Q: 2.25/shift). Even after NVQ contraction (38.5% NVQ all), remains #1 NVQ generator (0.44 NVQ) and #3 MCQ generator (1.38 MCQ) -> 1.80."
+    },
+    {
+      "chapter": "atoms-and-nuclei",
+      "expected_q_per_shift": 1.65,
+      "confidence_range": [1.1, 2.3],
+      "trend_2020_2024": "rising",
+      "rationale": "Raw 2020-24: 15, 32, 35, 41, 40 (20/20 shifts in 2024, highest positive slope +0.75/yr). Almost entirely text-based (+0 no-img adj; adj 30Q: 2.00/shift). Despite radioactivity deletion (16->3), Bohr hydrogen spectrum (13->20) and binding energy/fission (8->15) fully replaced lost slots. 34.4% NVQ compresses 2.00 in 30Q to 1.65 in 25Q."
+    },
+    {
+      "chapter": "units-and-measurements",
+      "expected_q_per_shift": 1.55,
+      "confidence_range": [1.0, 2.2],
+      "trend_2020_2024": "steady",
+      "rationale": "Raw 2020-24: 17, 29, 27, 20, 33 (20/20 shifts in 2024, flat 5-yr slope +0.01/yr masking a major 2024 experimental-skills jump: vernier 1->9, errors 4->8, dimensions 10->13). Minimal diagram adj (+2; adj 30Q: 1.75/shift). Very low NVQ% (11.1% all, 0% in 2024 top 3 topics) keeps MCQ weight very high (1.42 MCQ + 0.15 NVQ), slightly mean-reverted from 1.58 to 1.55."
+    },
+    {
+      "chapter": "properties-of-matter",
+      "expected_q_per_shift": 1.55,
+      "confidence_range": [1.0, 2.2],
+      "trend_2020_2024": "rising",
+      "rationale": "Raw 2020-24: 17, 29, 38, 43, 35 (20/20 shifts in 2024, strong slope +0.49/yr). Small adj (+3 for capillary/U-tube/stress-strain curves; adj 30Q: 1.90/shift). Balanced across solids (11), surface tension (12), and Bernoulli/viscosity (8). 37.0% NVQ yields 1.19 MCQ + 0.36 NVQ -> 1.55."
+    },
+    {
+      "chapter": "geometrical-optics",
+      "expected_q_per_shift": 1.3,
+      "confidence_range": [0.8, 1.9],
+      "trend_2020_2024": "falling",
+      "rationale": "Raw 2020-24: 16, 19, 22, 28, 17 (13/20 shifts in 2024, raw slope -0.27/yr). One of the most severely undercounted chapters in no-img due to ray diagrams (lenses, mirrors, prisms, TIR, slab-mirror combos). Adjusted +15 (adj 30Q: 1.60/shift). 36.3% NVQ -> 1.01 MCQ + 0.30 NVQ = 1.30."
+    },
+    {
+      "chapter": "electrostatics",
+      "expected_q_per_shift": 1.25,
+      "confidence_range": [0.8, 1.8],
+      "trend_2020_2024": "rising",
+      "rationale": "Raw 2020-24: 9, 19, 20, 23, 24 (18/20 shifts in 2024, slope +0.42/yr). Moderate diagram adj (+6 for charge geometries, field lines, flux cubes; adj 30Q: 1.50/shift). Gauss law jumped 2->6 and Coulomb's law 4->8. 34.7% NVQ -> 0.96 MCQ + 0.27 NVQ = 1.25."
+    },
+    {
+      "chapter": "magnetics",
+      "expected_q_per_shift": 1.15,
+      "confidence_range": [0.7, 1.7],
+      "trend_2020_2024": "steady",
+      "rationale": "Raw 2020-24: 15, 16, 23, 19, 23 (17/20 shifts in 2024, slope -0.05/yr, recovered strongly in 2024 led by charged particle motion 1->9 and Ampere law 0->4). Adjusted +5 for current-loop/arc diagrams (adj 30Q: 1.40/shift). 30.2% NVQ -> 0.94 MCQ + 0.23 NVQ = 1.15."
+    },
+    {
+      "chapter": "gravitation",
+      "expected_q_per_shift": 1.1,
+      "confidence_range": [0.7, 1.5],
+      "trend_2020_2024": "steady",
+      "rationale": "Raw 2020-24: 16, 26, 23, 40, 24 (20/20 shifts in 2024, slope +0.10/yr; 2023 spiked at 40). Text-only (+0 no-img adj; adj 30Q: 1.20/shift). Lowest NVQ% in all of Physics (8.5% all), so it loses almost nothing under Section B compression (1.00 MCQ + 0.09 NVQ = 1.10)."
+    },
+    {
+      "chapter": "alternating-current",
+      "expected_q_per_shift": 1.05,
+      "confidence_range": [0.6, 1.6],
+      "trend_2020_2024": "rising",
+      "rationale": "Raw 2020-24: 8, 28, 24, 21, 23 (16/20 shifts in 2024, slope +0.26/yr). Anchored by #1-tied single topic ac-circuits-and-power-in-ac-circuits (20 Qs in 2024, 15/20 shifts). Adjusted +3 for LCR/phasor diagrams (adj 30Q: 1.30/shift). 36.5% NVQ -> 0.82 MCQ + 0.24 NVQ = 1.05."
+    },
+    {
+      "chapter": "electronic-devices",
+      "expected_q_per_shift": 1.05,
+      "confidence_range": [0.7, 1.5],
+      "trend_2020_2024": "falling",
+      "rationale": "Raw 2020-24: 4, 14, 11, 10, 2 (2/20 shifts in 2024, raw slope -0.27/yr). CRITICAL no-img artifact: transistors were deleted (15->0), AND logic-gate truth-table/circuit diagrams + diode/Zener rectifier circuits are almost universally image-based! Adjusted +22 (adj 30Q: 1.20/shift, ~1 logic gate + occasional diode/Zener). Low NVQ% (19.5%) keeps it at 1.05 in 25Q."
+    },
+    {
+      "chapter": "laws-of-motion",
+      "expected_q_per_shift": 1.05,
+      "confidence_range": [0.6, 1.5],
+      "trend_2020_2024": "rising",
+      "rationale": "Raw 2020-24: 5, 15, 11, 10, 16 (12/20 shifts in 2024, slope +0.22/yr). Significantly undercounted in no-img due to pulleys, wedges, and friction block diagrams; adjusted +8 (adj 30Q: 1.20/shift). Low NVQ% (22.8% all) yields 0.87 MCQ + 0.16 NVQ = 1.05."
+    },
+    {
+      "chapter": "dual-nature-of-radiation",
+      "expected_q_per_shift": 0.95,
+      "confidence_range": [0.6, 1.4],
+      "trend_2020_2024": "falling",
+      "rationale": "Raw 2020-24: 16, 34, 22, 26, 20 (17/20 shifts in 2024, slope -0.45/yr; Davisson-Germer deleted 4->0). Minimal adj (+1 for photoelectric I-V/stopping-potential graphs; adj 30Q: 1.05/shift). Second-lowest NVQ% (11.0% all, 0% in photoelectric & matter-waves in 2024), preserving 0.85 MCQ + 0.09 NVQ = 0.95."
+    },
+    {
+      "chapter": "wave-optics",
+      "expected_q_per_shift": 0.9,
+      "confidence_range": [0.5, 1.4],
+      "trend_2020_2024": "steady",
+      "rationale": "Raw 2020-24: 12, 18, 18, 13, 22 (17/20 shifts in 2024, flat slope -0.03/yr but surged 13->22 in 2024 on YDSE 11 Qs + diffraction 1->8). Largely text-based (+0 adj; adj 30Q: 1.10/shift). High NVQ% (42.2% all; YDSE 72.7% in 2024) compresses it under 10->5 NVQ shift to 0.90."
+    },
+    {
+      "chapter": "motion-in-a-straight-line",
+      "expected_q_per_shift": 0.85,
+      "confidence_range": [0.4, 1.3],
+      "trend_2020_2024": "rising",
+      "rationale": "Raw 2020-24: 3, 15, 15, 14, 16 (14/20 shifts in 2024, strong slope +0.43/yr). Adjusted +4 for v-t/x-t/a-t kinematics graphs stripped by no-img (adj 30Q: 1.00/shift). Moderate NVQ% (30.2% all) -> 0.67 MCQ + 0.16 NVQ = 0.85."
+    },
+    {
+      "chapter": "rotational-motion",
+      "expected_q_per_shift": 0.8,
+      "confidence_range": [0.4, 1.4],
+      "trend_2020_2024": "falling",
+      "rationale": "Raw 2020-24: 14, 23, 15, 18, 15 (13/20 shifts in 2024, slope -0.46/yr). Adjusted +7 for rigid-body geometry, pulley, and rolling-incline diagrams (adj 30Q: 1.10/shift). Highest NVQ% in all of Physics (58.8% all; rolling 100% in 2024), so halving Section B hits its total count hardest while keeping it top-4 in integer slot probability (0.51 MCQ + 0.30 NVQ = 0.80)."
+    },
+    {
+      "chapter": "electromagnetic-induction",
+      "expected_q_per_shift": 0.75,
+      "confidence_range": [0.3, 1.2],
+      "trend_2020_2024": "rising",
+      "rationale": "Raw 2020-24: 8, 8, 11, 17, 15 (11/20 shifts in 2024, slope +0.21/yr). Adjusted +4 for moving loops/rails/B(t) graphs (adj 30Q: 0.95/shift). Very high NVQ% (50.8% all; motional-emf 100% in 2024, inductance 60%) compresses total under 10->5 NVQ shift to 0.50 MCQ + 0.23 NVQ = 0.75."
+    },
+    {
+      "chapter": "electromagnetic-waves",
+      "expected_q_per_shift": 0.65,
+      "confidence_range": [0.3, 1.0],
+      "trend_2020_2024": "falling",
+      "rationale": "Raw 2020-24: 15, 24, 24, 22, 15 (15/20 shifts in 2024, slope -0.47/yr; partially absorbed EM-propagation overlap removed with communication-systems). Text-only (+0 adj; adj 30Q: 0.75/shift). Low NVQ% (17.0% all, 0% in 2024) keeps 0.58 MCQ + 0.08 NVQ = 0.65."
+    },
+    {
+      "chapter": "simple-harmonic-motion",
+      "expected_q_per_shift": 0.65,
+      "confidence_range": [0.3, 1.1],
+      "trend_2020_2024": "steady",
+      "rationale": "Raw 2020-24: 4, 30, 14, 15, 14 (13/20 shifts in 2024, slope +0.03/yr; forced/damped deleted 2->0). Adjusted +2 for spring-block/x-t graph diagrams (adj 30Q: 0.80/shift). Crucial split: 10 of 13 Qs in 2024 were integer/NVQ (76.9%!), #1 single-topic raw NVQ count, so Section B compression trims total slightly to 0.65 while keeping SHM a premier integer slot."
+    },
+    {
+      "chapter": "capacitor",
+      "expected_q_per_shift": 0.6,
+      "confidence_range": [0.2, 1.1],
+      "trend_2020_2024": "falling",
+      "rationale": "Raw 2020-24: 7, 13, 14, 10, 8 (7/20 shifts in 2024, slope -0.22/yr). Undercounted in no-img due to multi-capacitor network & dielectric-slab circuit diagrams; adjusted +7 (adj 30Q: 0.75/shift). 36.5% NVQ -> 0.47 MCQ + 0.14 NVQ = 0.60."
+    },
+    {
+      "chapter": "work-power-and-energy",
+      "expected_q_per_shift": 0.45,
+      "confidence_range": [0.2, 0.9],
+      "trend_2020_2024": "rising",
+      "rationale": "Raw 2020-24: 7, 14, 8, 23, 11 (9/20 shifts in 2024, slope +0.12/yr driven by 2023 spike). Small adj (+1 for F-x/U-x graphs; adj 30Q: 0.60/shift). High NVQ% (47.6% all) pulls 0.60 down to 0.45 under 20 MCQ + 5 NVQ pattern."
+    },
+    {
+      "chapter": "circular-motion",
+      "expected_q_per_shift": 0.45,
+      "confidence_range": [0.1, 0.9],
+      "trend_2020_2024": "rising",
+      "rationale": "Raw 2020-24: 2, 7, 9, 13, 10 (8/20 shifts in 2024, slope +0.38/yr). Text-only (+0 adj; adj 30Q: 0.50/shift). Low NVQ% (14.6% all, 0% in 2024 UCM) preserves nearly full share at 0.45 (just outside top 20 MCQ slots)."
+    },
+    {
+      "chapter": "center-of-mass",
+      "expected_q_per_shift": 0.45,
+      "confidence_range": [0.1, 0.9],
+      "trend_2020_2024": "falling",
+      "rationale": "Raw 2020-24: 10, 11, 16, 9, 9 (6/20 shifts in 2024, slope -0.37/yr). Adjusted +2 for cavity/lamina geometry & collision diagrams (adj 30Q: 0.55/shift). 36.4% NVQ -> 0.45."
+    },
+    {
+      "chapter": "waves",
+      "expected_q_per_shift": 0.35,
+      "confidence_range": [0.1, 0.8],
+      "trend_2020_2024": "falling",
+      "rationale": "Raw 2020-24: 13, 16, 19, 18, 9 (9/20 shifts in 2024, steep slope -0.51/yr after sound Doppler deletion 18->0). Small adj (+1 for wave diagrams; adj 30Q: 0.50/shift). Second-highest NVQ% (57.3% all; 66.7%-100% in 2024!) pulls it down to 0.35 in 25Q."
+    },
+    {
+      "chapter": "motion-in-a-plane",
+      "expected_q_per_shift": 0.35,
+      "confidence_range": [0.1, 0.7],
+      "trend_2020_2024": "steady",
+      "rationale": "Raw 2020-24: 5, 9, 16, 13, 8 (6/20 shifts in 2024, slope +0.05/yr). Almost all projectile motion (7 of 8 Qs in 2024; river-boat & rain-man hit 0 in 2024). Text-only (+0 adj; adj 30Q: 0.40/shift). 29.4% NVQ (57.1% in 2024 projectiles) -> 0.35."
+    },
+    {
+      "chapter": "vector-algebra",
+      "expected_q_per_shift": 0.25,
+      "confidence_range": [0.0, 0.6],
+      "trend_2020_2024": "rising",
+      "rationale": "Raw 2020-24: 1, 7, 5, 6, 6 (6/20 shifts in 2024, slope +0.16/yr). Text-only (+0 adj; adj 30Q: 0.30/shift). High NVQ% (44.0% all) scales to 0.25 in 25Q; vectors also appear embedded inside other chapters."
+    },
+    {
+      "chapter": "magnetic-properties-of-matter",
+      "expected_q_per_shift": 0.2,
+      "confidence_range": [0.0, 0.5],
+      "trend_2020_2024": "steady",
+      "rationale": "Raw 2020-24: 2, 10, 11, 10, 5 (5/20 shifts in 2024, 5-yr slope +0.06/yr masked a 50% drop in 2024 after earth-magnetism deletion 10->0). Text-only (+0 adj; adj 30Q: 0.25/shift) -> 0.20 in 25Q."
+    }
+  ],
+  "deleted_chapters_predicted_zero": [
+    "communication-systems"
+  ],
+  "deleted_subtopics_predicted_zero": [
+    "transistors (sub-topic of electronic-devices; 15 in 2020-23 -> 0 in 2024)",
+    "earth-magnetism (sub-topic of magnetic-properties-of-matter; 10 in 2020-23 -> 0 in 2024)",
+    "doppler-effect in sound (sub-topic of waves; 18 in 2020-23 -> 0 in 2024)",
+    "radioactive-decay-law and alpha/beta/gamma decay (sub-topic of atoms-and-nuclei; nucleus-and-radioactivity collapsed 16/yr -> 3 in 2024)",
+    "davisson-and-germer-experiment (sub-topic of dual-nature-of-radiation; 4 -> 0 in 2024)",
+    "forced,-damped-oscillations-and-resonance (sub-topic of simple-harmonic-motion; 2 -> 0 in 2024)",
+    "quality-factor (sub-topic of alternating-current; 3 -> 0 in 2024)",
+    "potentiometer (sub-topic of current-electricity; rationalized out in post-2024 syllabus)",
+    "carnot-engine-and-refrigerators (sub-topic of heat-and-thermodynamics; rationalized out in post-2024 syllabus)",
+    "newtons-law-of-cooling (sub-topic of heat-and-thermodynamics; rationalized out in post-2024 syllabus)",
+    "cyclotron (sub-topic of magnetics; rationalized out in post-2024 syllabus)",
+    "geostationary-satellites (sub-topic of gravitation; rationalized out in post-2024 syllabus)",
+    "reynolds-number (sub-topic of properties-of-matter; rationalized out in post-2024 syllabus)",
+    "resolving-power-of-optical-instruments (sub-topic of wave-optics; rationalized out in post-2024 syllabus)"
+  ],
+  "predicted_paper_25q": [
+    {
+      "q_no": 1,
+      "type": "mcq",
+      "chapter": "units-and-measurements",
+      "topic": "dimensions-of-physical-quantities",
+      "exact_archetype_or_formula": "Statement-I / Statement-II dimensional equivalence check OR dimensional formula of composite EM/mechanical constant (e.g., [h/e], [1/sqrt(mu0*eps0)], [angular impulse], [coefficient of viscosity])",
+      "sample_predicted_stem": "Given below are two statements: Statement (I): Angular impulse and Planck's constant have the same dimensional formula [ML^2T^-1]. Statement (II): Energy density and modulus of elasticity have the same dimensional formula [ML^-1T^-2]. In the light of the above statements, choose the most appropriate answer: (1) Both Statement I and II are correct (2) Both Statement I and II are incorrect (3) Statement I is correct but Statement II is incorrect (4) Statement I is incorrect but Statement II is correct",
+      "confidence_pct": 68,
+      "reasoning": "13/20 shifts in 2024 (55 total across 2020-24) with 0.0% NVQ both all-time and in 2024. Zero contraction risk under 10->5 Section B reduction; Statement I/II matching is the dominant 2024 stem format."
+    },
+    {
+      "q_no": 2,
+      "type": "mcq",
+      "chapter": "units-and-measurements",
+      "topic": "vernier-calipers",
+      "exact_archetype_or_formula": "LC = 1 MSD - 1 VSD = (1 - N/M) MSD with N MSD = M VSD, plus positive/negative zero-error correction or paired percentage-error formula (dZ/Z)",
+      "sample_predicted_stem": "In a Vernier calipers, 9 divisions on the main scale coincide with 10 divisions on the Vernier scale. If each main scale division is 1 mm, and while measuring the diameter of a sphere the zero of the Vernier scale lies between 2.4 cm and 2.5 cm with the 6th Vernier division coinciding with a main scale division, what is the corrected diameter if the instrument has a positive zero error of 0.03 cm?",
+      "confidence_pct": 42,
+      "reasoning": "Jumped from 1 Q in 2023 to 9 Qs (8/20 shifts, 0.0% NVQ!) in 2024 alongside errors-in-measurements (4->8, 8/20, 0.0% NVQ). Reflects NTA's elevated experimental-physics emphasis post-rationalization."
+    },
+    {
+      "q_no": 3,
+      "type": "mcq",
+      "chapter": "heat-and-thermodynamics",
+      "topic": "kinetic-theory-of-gases-and-gas-laws",
+      "exact_archetype_or_formula": "v_rms = sqrt(3RT/M) ratio across two gases (H2, O2, He, N2) at given T or ratio of v_rms : v_avg : v_mp",
+      "sample_predicted_stem": "If the root mean square speed of helium atoms (molar mass 4 g/mol) at temperature 300 K is v_0, then the temperature at which the root mean square speed of oxygen molecules (molar mass 32 g/mol) becomes v_0/2 is: (1) 300 K (2) 600 K (3) 1200 K (4) 150 K",
+      "confidence_pct": 65,
+      "reasoning": "14/20 shifts in 2024 (78 Qs total 2020-24, #3 overall 2024 topic) and 0.0% NVQ in 2024 (12.8% all). One of the safest MCQ anchors in the entire JEE Main syllabus."
+    },
+    {
+      "q_no": 4,
+      "type": "mcq",
+      "chapter": "heat-and-thermodynamics",
+      "topic": "thermodynamics-process",
+      "exact_archetype_or_formula": "Polytropic/adiabatic law PV^gamma = const / T^gamma P^(1-gamma) = const OR isobaric work-to-heat ratio W/Q = (gamma - 1)/gamma (plus gas-mixture Cv = (n1Cv1 + n2Cv2)/(n1 + n2))",
+      "sample_predicted_stem": "During an adiabatic expansion of an ideal gas, its pressure P and absolute temperature T obey the relation P proportional to T^4. The ratio of molar specific heats gamma = Cp/Cv for this gas is: (1) 4/3 (2) 5/3 (3) 7/5 (4) 3/2",
+      "confidence_pct": 38,
+      "reasoning": "Combined with degree-of-freedom gas mixtures (8/20 shifts, 0% NVQ in 2024) and adiabatic/isobaric processes (6/20, 0% NVQ in 2024) plus PV indicator graphs (+7 no-img adj), heat-and-thermodynamics averages 1.85 Qs/shift with 1.60 MCQs."
+    },
+    {
+      "q_no": 5,
+      "type": "mcq",
+      "chapter": "atoms-and-nuclei",
+      "topic": "bohr's-model-and-hydrogen-spectrum",
+      "exact_archetype_or_formula": "1/lambda = R*Z^2*(1/n1^2 - 1/n2^2) ratio of wavelengths/frequencies in Lyman/Balmer series OR r_n proportional to n^2/Z, v_n proportional to Z/n, E_n = -13.6*Z^2/n^2 eV",
+      "sample_predicted_stem": "In the hydrogen atom spectrum, the ratio of the longest wavelength in the Lyman series to the shortest wavelength in the Balmer series is: (1) 1/3 (2) 4/3 (3) 3/4 (4) 9/4",
+      "confidence_pct": 65,
+      "reasoning": "Present in 16/20 shifts in 2024 (#1 highest shift presence of any topic!), jumping 13->20 Qs (12 MCQs + 8 NVQs in 2024). Absorbed substantial share vacated by deleted radioactivity."
+    },
+    {
+      "q_no": 6,
+      "type": "mcq",
+      "chapter": "atoms-and-nuclei",
+      "topic": "nuclear-fission-and-fusion-and-binding-energy",
+      "exact_archetype_or_formula": "Q = (Sum BE_products - Sum BE_reactants) or nucleon separation energy = [M(Z,A-1) + m_n - M(Z,A)]*931.5 MeV/u",
+      "sample_predicted_stem": "The atomic masses of 7N14, 7N15, and a neutron are 14.003074 u, 15.000109 u, and 1.008665 u respectively. Using 1 u = 931.5 MeV/c^2, the minimum energy required to remove one neutron from a 7N15 nucleus is approximately: (1) 10.8 MeV (2) 8.1 MeV (3) 14.2 MeV (4) 6.5 MeV",
+      "confidence_pct": 52,
+      "reasoning": "Explosive monotonic rise 2020-24: 3 -> 3 -> 4 -> 8 -> 15 Qs (12/20 shifts, 10 MCQs + 5 NVQs in 2024). Replacing radioactive-decay questions directly with binding-energy/mass-defect numericals is the #1 post-rationalization shift in Modern Physics."
+    },
+    {
+      "q_no": 7,
+      "type": "mcq",
+      "chapter": "properties-of-matter",
+      "topic": "surface-tension,-excess-pressure-and-capillarity",
+      "exact_archetype_or_formula": "Coalescing n droplets: R = n^(1/3) r, surface energy ratio E_f/E_i = n^(-1/3); excess pressure DeltaP = 2T/r (drop) vs 4T/r (soap bubble); capillary rise h = 2T cos(theta)/(rho g r)",
+      "sample_predicted_stem": "64 identical spherical water droplets of radius r coalesce to form a single large spherical drop at constant temperature. If the total surface energy of the 64 small droplets is E_i and that of the single big drop is E_f, the ratio E_f / E_i is: (1) 1/4 (2) 1/8 (3) 1/16 (4) 1/64",
+      "confidence_pct": 50,
+      "reasoning": "12/20 shifts in 2024 (66.7% MCQ, rising 4->7->5->13->12). Direct formula MCQs on coalescing droplets, excess pressure, and capillary rise are among NTA's most repeatable staples."
+    },
+    {
+      "q_no": 8,
+      "type": "mcq",
+      "chapter": "current-electricity",
+      "topic": "galvanometer,-voltmeter-and-ammeter",
+      "exact_archetype_or_formula": "Ammeter shunt S = (I_g G)/(I - I_g) and equivalent resistance R_A = GS/(G+S); Voltmeter multiplier R = (V/I_g) - G",
+      "sample_predicted_stem": "A moving coil galvanometer has resistance 40 ohm and gives full-scale deflection for a current of 2 mA. To convert it into an ammeter of range 0 to 102 mA, the shunt resistance required is: (1) 0.8 ohm (2) 1.0 ohm (3) 0.4 ohm (4) 2.0 ohm",
+      "confidence_pct": 40,
+      "reasoning": "7/20 shifts in 2024 (2->4->6->8 rising trend) with only 12.5% NVQ (87.5% MCQ). Replaces potentiometer-era instrument MCQs in current-electricity."
+    },
+    {
+      "q_no": 9,
+      "type": "mcq",
+      "chapter": "alternating-current",
+      "topic": "ac-circuits-and-power-in-ac-circuits",
+      "exact_archetype_or_formula": "Series LCR resonance omega_0 = 1/sqrt(LC), impedance Z = sqrt(R^2 + (XL-XC)^2), I_rms = V_rms/Z, average power P = V_rms I_rms (R/Z)",
+      "sample_predicted_stem": "A series LCR circuit connected to an AC source of 200 V rms and frequency 50 Hz has R = 30 ohm, X_L = 80 ohm, and X_C = 40 ohm. The rms current and the power factor of the circuit are respectively: (1) 4 A, 0.6 (2) 4 A, 0.8 (3) 5 A, 0.6 (4) 2.5 A, 0.8",
+      "confidence_pct": 62,
+      "reasoning": "15/20 shifts and 20 Qs in 2024 (tied #1 topic by raw 2024 volume, 82 total 2020-24, 13 MCQs + 7 NVQs in 2024). Reactance, resonance, and power-factor problems dominate."
+    },
+    {
+      "q_no": 10,
+      "type": "mcq",
+      "chapter": "gravitation",
+      "topic": "escape-speed-and-motion-of-satellites",
+      "exact_archetype_or_formula": "v_e = sqrt(2GM/R), v_o = sqrt(GM/R), or g' = g/(1+h/R)^2 and g_depth = g(1-d/R) scaling ratios",
+      "sample_predicted_stem": "The escape speed from the surface of the Earth is 11.2 km/s. A planet has mass equal to 1/8 that of the Earth and radius equal to 1/2 that of the Earth. The escape speed from the surface of this planet is: (1) 5.6 km/s (2) 2.8 km/s (3) 11.2 km/s (4) 22.4 km/s",
+      "confidence_pct": 38,
+      "reasoning": "Gravitation appeared in 20/20 shifts in 2024 with 91.5% MCQ share (lowest NVQ% in Physics!). Escape speed & satellites (7/20, 0% NVQ in 2024) splits the slot nearly evenly with variation of g (7/20, 28.6% NVQ) and Kepler's law (6/20, 0% NVQ)."
+    },
+    {
+      "q_no": 11,
+      "type": "mcq",
+      "chapter": "dual-nature-of-radiation",
+      "topic": "photoelectric-effect",
+      "exact_archetype_or_formula": "hc/lambda = phi + eV_0, lambda_0 = hc/phi (hc = 1240 eV-nm), or threshold frequency nu_0 = phi/h (paired with de Broglie lambda = h/sqrt(2mqV))",
+      "sample_predicted_stem": "Light of wavelength 310 nm falls on a metal surface of work function 2.2 eV. Taking hc = 1240 eV-nm, the stopping potential required to halt the most energetic emitted photoelectrons is: (1) 1.8 V (2) 2.2 V (3) 4.0 V (4) 0.9 V",
+      "confidence_pct": 48,
+      "reasoning": "9/20 shifts in 2024 with 0.0% NVQ in 2024 (16.7% all); dual-nature overall appeared in 17/20 shifts at 89% MCQ, with photoelectric-effect replacing matter-waves (11->5) as the #1 sub-topic in 2024."
+    },
+    {
+      "q_no": 12,
+      "type": "mcq",
+      "chapter": "electromagnetic-waves",
+      "topic": "displacement-current-and-properties-of-em-waves",
+      "exact_archetype_or_formula": "E_0/B_0 = c, k_hat = E_hat x B_hat, c = lambda*nu = omega/k, or radiation pressure P_r = I/c (absorbed) / 2I/c (reflected)",
+      "sample_predicted_stem": "A plane electromagnetic wave travels in vacuum along the +x direction. At a given point and instant, its electric field vector is E = 60 j V/m. Taking c = 3 x 10^8 m/s, the corresponding magnetic field vector B at that point and instant is: (1) 2 x 10^-7 k T (2) -2 x 10^-7 k T (3) 2 x 10^-7 i T (4) 1.8 x 10^10 k T",
+      "confidence_pct": 60,
+      "reasoning": "13/20 shifts in 2024 (87 Qs total 2020-24, #1 all-time Physics topic!) with 0.0% NVQ in 2024. Nearly guaranteed short conceptual/formula MCQ."
+    },
+    {
+      "q_no": 13,
+      "type": "mcq",
+      "chapter": "electronic-devices",
+      "topic": "semiconductor-and-p-n-junction-diode",
+      "exact_archetype_or_formula": "Boolean logic gate combination simplification (De Morgan's law, NAND/NOR universal gate truth table) OR Zener diode voltage-regulator current check",
+      "sample_predicted_stem": "In a logic circuit, inputs A and B are each fed into a separate single-input NAND gate (both terminals of each NAND gate shorted together), and the outputs of these two gates are fed into a third two-input NAND gate. A second configuration connects A and B to a NOR gate followed by a NOT gate. The two equivalent logic operations performed by these circuits are respectively: (1) OR and OR (2) AND and OR (3) OR and AND (4) NAND and AND",
+      "confidence_pct": 75,
+      "reasoning": "CRITICAL no-img correction (+22 Qs added to raw 2 in 2024). Real JEE Main papers include a logic-gate diagram/truth-table MCQ in the vast majority of shifts (and occasional Zener/diode circuit); transistors are deleted (0 Qs). Because logic gates are nearly always rendered as images, no-img missed them almost entirely."
+    },
+    {
+      "q_no": 14,
+      "type": "mcq",
+      "chapter": "geometrical-optics",
+      "topic": "lenses",
+      "exact_archetype_or_formula": "1/v - 1/u = 1/f, magnification m = v/u, lens maker formula 1/f = (mu - 1)(1/R1 - 1/R2), or prism minimum deviation mu = sin((A + delta_m)/2) / sin(A/2)",
+      "sample_predicted_stem": "An equiconvex lens of glass (refractive index 1.5) has focal length 20 cm in air. If it is cut symmetrically into two equal plano-convex halves along a plane perpendicular to its principal axis and both halves are immersed in a liquid of refractive index 1.25, the focal length of each half in the liquid is: (1) 100 cm (2) 80 cm (3) 50 cm (4) 40 cm",
+      "confidence_pct": 45,
+      "reasoning": "no-img adjusted (+15 Qs added to raw 17 in 2024; adj 30Q: 1.60/shift). Lenses led raw 2024 Ray Optics (8 Qs, 7/20 shifts, 75% MCQ) alongside prism/TIR (6 Qs). High probability of ray-diagram or combination-lens MCQ."
+    },
+    {
+      "q_no": 15,
+      "type": "mcq",
+      "chapter": "electrostatics",
+      "topic": "electric-flux-and-gauss-law",
+      "exact_archetype_or_formula": "Phi = q_enclosed / epsilon_0 (symmetry fraction for cube/hemisphere/shell) or E(r) inside/outside uniformly charged sphere/shell",
+      "sample_predicted_stem": "A point charge +q is placed at the centre of one face of a cube of side a. The total electric flux linked with the remaining five faces of the cube is: (1) q / (2 epsilon_0) (2) q / (6 epsilon_0) (3) 5q / (6 epsilon_0) (4) q / epsilon_0",
+      "confidence_pct": 35,
+      "reasoning": "Electric flux & Gauss law tripled from 2 (2023) to 6 (2024, 6/20 shifts, 83.3% MCQ), while electrostatics overall is rising (+0.42/yr, 18/20 shifts raw + 6 diagram adj)."
+    },
+    {
+      "q_no": 16,
+      "type": "mcq",
+      "chapter": "magnetics",
+      "topic": "motion-of-charged-particle-inside-magnetic-field",
+      "exact_archetype_or_formula": "r = mv/(qB) = sqrt(2m q V)/(qB) ratio for proton/deuteron/alpha OR crossed E-B velocity selector v = E/B",
+      "sample_predicted_stem": "A proton and an alpha particle are accelerated from rest through the same potential difference V and then enter a region of uniform magnetic field B perpendicular to their velocities. The ratio of the radius of the circular path of the alpha particle to that of the proton is: (1) sqrt(2) (2) 2 (3) 2 sqrt(2) (4) 1",
+      "confidence_pct": 40,
+      "reasoning": "Surged from 1 Q in 2023 to 9 Qs in 2024 (8/20 shifts, 55.6% MCQ / 44.4% NVQ). Crossed-field velocity selector and accelerated-ion circular radius ratios are top recurring 2024 templates."
+    },
+    {
+      "q_no": 17,
+      "type": "mcq",
+      "chapter": "laws-of-motion",
+      "topic": "newton's-laws-of-motion",
+      "exact_archetype_or_formula": "Connected blocks/pulley acceleration a = F_net / m_total, inclined plane with friction a = g(sin theta - mu cos theta), or limiting friction check",
+      "sample_predicted_stem": "A block of mass 5 kg rests on a rough inclined plane making an angle of 37 degrees with the horizontal (sin 37 = 3/5, cos 37 = 4/5). If the coefficient of static friction is 0.5 and kinetic friction is 0.4, taking g = 10 m/s^2, the acceleration of the block down the plane is: (1) 2.8 m/s^2 (2) 2.0 m/s^2 (3) 0 m/s^2 (4) 4.0 m/s^2",
+      "confidence_pct": 38,
+      "reasoning": "Raw 2024 rose 10->16 (12/20 shifts, +0.22/yr) with low NVQ% (22.8% all, 0% in 2024 top topics) plus +8 no-img adj for pulley/inclined-plane FBDs."
+    },
+    {
+      "q_no": 18,
+      "type": "mcq",
+      "chapter": "motion-in-a-straight-line",
+      "topic": "constant-acceleration-motion",
+      "exact_archetype_or_formula": "v^2 = u^2 + 2as stopping/ratio distance, s_n = u + a(n - 1/2), or piecewise v-t / a-t graph area & average velocity",
+      "sample_predicted_stem": "A body starts from rest with uniform acceleration alpha for time t_1 and immediately decelerates uniformly at rate beta to come to rest in total time T. The maximum velocity attained by the body during the journey is: (1) (alpha beta / (alpha + beta)) T (2) ((alpha + beta) / (alpha beta)) T (3) (alpha beta / 2(alpha + beta)) T (4) sqrt(alpha beta) T",
+      "confidence_pct": 35,
+      "reasoning": "Rising strongly (+0.43/yr, 14/20 shifts in 2024) +4 no-img adj for v-t/x-t graph stems. Constant-acceleration jumped 2->6 in 2024 alongside variable-acceleration 0->4."
+    },
+    {
+      "q_no": 19,
+      "type": "mcq",
+      "chapter": "electromagnetic-induction",
+      "topic": "magnetic-flux,-faraday's-and-lenz's-laws",
+      "exact_archetype_or_formula": "epsilon = -N d(B A cos theta)/dt for time-varying B(t) or rotating coil, or induced charge q = N DeltaPhi / R",
+      "sample_predicted_stem": "A circular coil of 100 turns and radius 10 cm lies with its plane perpendicular to a uniform magnetic field B(t) = (0.5 t^2 + 2t) T. Taking pi = 3.14 and total coil resistance 10 ohm, the magnitude of the induced current in the coil at t = 2 s is: (1) 1.256 A (2) 0.628 A (3) 0.126 A (4) 2.512 A",
+      "confidence_pct": 30,
+      "reasoning": "EMI shows steady upward slope (+0.21/yr, 15 raw + 4 loop/rail adj). Because motional-emf is 100% NVQ in 2024, Faraday's-law MCQ (66.7% MCQ in 2024) is the highest-EV EMI slot when Section B only holds 5 questions."
+    },
+    {
+      "q_no": 20,
+      "type": "mcq",
+      "chapter": "capacitor",
+      "topic": "capacitors-with-dielectric",
+      "exact_archetype_or_formula": "C_eq with dielectric slab insertion C = eps_0 A / (d - t + t/K), energy change U = Q^2/(2C) (isolated) vs (1/2)CV^2 (battery connected)",
+      "sample_predicted_stem": "A parallel plate air capacitor of capacitance 20 microfarad is charged to a potential difference of 100 V and then disconnected from the battery. A dielectric slab of dielectric constant K = 4 is now completely inserted between the plates. The change in electrostatic energy stored in the capacitor is: (1) -75 mJ (2) -25 mJ (3) +300 mJ (4) -100 mJ",
+      "confidence_pct": 28,
+      "reasoning": "Capacitor is significantly undercounted in no-img (+7 adj for circuit diagrams; adj 30Q: 0.75/shift, 25Q forecast: 0.60). Energy/charge conservation upon dielectric insertion is the single most frequent capacitor archetype (18/52 all-time Qs)."
+    },
+    {
+      "q_no": 21,
+      "type": "integer",
+      "chapter": "current-electricity",
+      "topic": "resistance-and-resistivity",
+      "exact_archetype_or_formula": "Wire stretching at constant volume R' = n^2 R combined with series/parallel cutting OR Wheatstone/meter bridge balance R1/R2 = l/(100-l)",
+      "sample_predicted_stem": "A uniform copper wire of resistance 12 ohm is stretched uniformly until its length becomes 2.5 times its original length at constant volume. It is then cut into 5 equal pieces which are connected in parallel across a 15 V DC battery of negligible internal resistance. The current drawn from the battery (in A) is ________.",
+      "confidence_pct": 26,
+      "reasoning": "Current electricity ranks #1 in expected Section B NVQ share (0.44 NVQ/shift after +17 circuit-diagram adjustment). resistance-and-resistivity hit 66.7% NVQ in 2024 (4 of 6 Qs) and clean integer circuit calculations are a staple of compulsory Section B. (Note: exact-Section-B % is tempered because Section B shrunk 10->5.)"
+    },
+    {
+      "q_no": 22,
+      "type": "integer",
+      "chapter": "properties-of-matter",
+      "topic": "mechanical-properties-of-solids",
+      "exact_archetype_or_formula": "Young's modulus elongation DeltaL = (T L)/(pi r^2 Y) for stacked wires / composite rods OR elastic energy density u = sigma^2 / (2Y)",
+      "sample_predicted_stem": "Two metal wires A and B of the same material have lengths in the ratio 2 : 3 and radii in the ratio 1 : 2. Wire A is fixed to a ceiling and carries a 3 kg block at its lower end; wire B is attached below the 3 kg block and carries a 6 kg block at its lower end. The ratio of the elongation of wire A to that of wire B is ________.",
+      "confidence_pct": 22,
+      "reasoning": "Properties of matter ranks #2 in expected Section B NVQ share (0.36 NVQ/shift). mechanical-properties-of-solids logged 10/20 shifts and 5 raw NVQs in 2024 (45.5% NVQ; Bernoulli/viscosity added 4 more), yielding exact integer ratios ideal for zero-choice Section B."
+    },
+    {
+      "q_no": 23,
+      "type": "integer",
+      "chapter": "simple-harmonic-motion",
+      "topic": "simple-harmonic-motion",
+      "exact_archetype_or_formula": "Spring-mass frequency f = (1/2pi) sqrt(k_eff / m) for cut/parallel/series springs OR SHM speed v = omega sqrt(A^2 - x^2) & KE=PE position",
+      "sample_predicted_stem": "A block of mass m suspended from a massless vertical spring of force constant k oscillates with frequency f_1. If the spring is cut into 4 equal parts, all 4 parts are connected in parallel, and a block of mass 4m is suspended from this parallel combination, the new oscillation frequency is f_2. The value of f_2 / f_1 is ________.",
+      "confidence_pct": 28,
+      "reasoning": "#1 SINGLE-TOPIC raw 2024 NVQ count in the entire Physics dataset: 10 of 13 Qs (76.9%!) were integer/NVQ across 13/20 shifts! Even with Section B cut from 10->5, SHM numericals remain the highest-probability integer slot."
+    },
+    {
+      "q_no": 24,
+      "type": "integer",
+      "chapter": "wave-optics",
+      "topic": "huygens-principle-and-interference-of-light",
+      "exact_archetype_or_formula": "YDSE fringe width beta = lambda D / d, optical-slab fringe shift (mu - 1)t = n*lambda, or intensity ratio I = I_max cos^2(delta/2)",
+      "sample_predicted_stem": "In a Young's double slit experiment using light of wavelength 6000 angstrom, the slit separation is 1.5 mm and the screen is 1.2 m away. When a thin transparent sheet of refractive index 1.5 is placed in front of one slit, the central bright fringe shifts to the position originally occupied by the 5th bright fringe. The thickness of the sheet (in micrometre) is ________.",
+      "confidence_pct": 24,
+      "reasoning": "Tied #2 single-topic raw 2024 NVQ count (8 of 11 Qs = 72.7% NVQ across 10/20 shifts, 44.4% NVQ all-time). YDSE integer problems are uniquely clean to design with zero rounding ambiguity."
+    },
+    {
+      "q_no": 25,
+      "type": "integer",
+      "chapter": "rotational-motion",
+      "topic": "combined-translational-and-rotational-motion",
+      "exact_archetype_or_formula": "Pure rolling acceleration a = g sin(theta) / (1 + I/(mR^2)), rotational-to-total KE ratio, OR angular momentum conservation I1 omega1 = I2 omega2",
+      "sample_predicted_stem": "A solid sphere of mass M and radius R rolls without slipping from rest down a rough inclined plane of inclination 30 degrees. If its linear acceleration down the incline is (5g / x), the value of x is ________.",
+      "confidence_pct": 22,
+      "reasoning": "Rotational motion has the #1 highest chapter-level NVQ% in all of Physics (58.8% all-time; combined-translational-and-rotational-motion was 5/5 = 100% NVQ in 2024, angular-momentum 4/6 = 66.7% NVQ) plus +7 no-img adj -> #4 expected NVQ/shift (0.30)."
+    }
+  ]
+}

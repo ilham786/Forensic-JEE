@@ -1,0 +1,561 @@
+{
+  "subject": "chemistry",
+  "version": "v2.0_pendulum_aware_2020_2025",
+  "key_upgrades_from_2025_errors": [
+    "Applied damped pendulum mean-reversion across 2024->2025 swings: pulled GOC back from its extreme 9.6% spike (+7.8 pts) to 5.0% and rebounded p-Block Elements from its 5.0% trough (-4.1 pts) to 7.2%, Solutions from 4.7% to 5.8%, Thermodynamics from 3.7% to 4.8%, and Nitrogen Organic from 2.5% to 3.6%.",
+    "Eliminated the 2025 Round 1 zero-slot blind spot on Principles Related to Practical Chemistry (was 0.0% predicted vs 2.7% actual) by allocating 2.2% weight and placing a dedicated qualitative salt analysis Match List-I/II MCQ (Q20).",
+    "Fixed the complete 2025 miss on Equilibrium (0/2 shifts in v1.0 despite S1 Kp and S2 Ksp actuals) by securing a dedicated Ksp common-ion calculation MCQ (Q4) and raising unit weight to 4.6%.",
+    "Removed over-reliance on MOT bond-order (0/2 hits in 2025 at 56% confidence) and redirected Chemical Bonding slots to higher-reliability VSEPR geometry/hybridization (Q2 Match List) and NH3/NF3 dipole-moment vector logic (Q3 Assertion-Reason).",
+    "Fixed the 2025 zero-hit miss on Alcohols, Phenols and Ethers (0/2 shifts at 45% confidence) by explicitly dedicating one of the two Oxygen Organic slots to Williamson ether synthesis & Reimer-Tiemann reaction (Q16) alongside carbonyl self-aldol/iodoform (Q17).",
+    "Achieved 100% coverage of all 20 official NTA units (20 base slots + 1 extra slot each for the top 5 units: Coordination, Oxygen Organic, p-Block, Redox/Electrochemistry, Chemical Bonding) with balanced 8 Physical / 9 Inorganic+Practical / 8 Organic+Biomolecules split, 5 clean-integer Section B NVQs (Q21-Q25), and 9 modern NTA format items (4 Statement I/II, 4 Match List-I/II, 1 Assertion-Reason)."
+  ],
+  "unit_weight_forecast": [
+    {
+      "unit": "Coordination Compounds",
+      "predicted_2026_pct": 7.8,
+      "predicted_q_per_shift": 1.95,
+      "rationale": "Consistent #1 inorganic heavyweight (2024: 8.7%, 2025: 6.7%, damped base: 7.69%). Mild rebound expected toward ~2 Qs/shift anchored by CFT/CFSE, magnetic moment, and octahedral stereoisomerism."
+    },
+    {
+      "unit": "Organic Compounds Containing Oxygen",
+      "predicted_2026_pct": 7.6,
+      "predicted_q_per_shift": 1.9,
+      "rationale": "Remarkably stable top organic unit (2024: 7.3%, 2025: 7.6%, damped base: 7.49%). Split across Alcohols/Phenols/Ethers and Aldehydes/Ketones/Carboxylic Acids."
+    },
+    {
+      "unit": "p-Block Elements",
+      "predicted_2026_pct": 7.2,
+      "predicted_q_per_shift": 1.8,
+      "rationale": "Major pendulum rebound candidate after falling -4.1 pts (2024: 9.1% -> 2025: 5.0%, damped base: 7.49%). Focused strictly on retained syllabus: periodic trends, inert pair effect, hydrides, oxides, and anomalous first-element behavior."
+    },
+    {
+      "unit": "Redox Reactions and Electrochemistry",
+      "predicted_2026_pct": 7.2,
+      "predicted_q_per_shift": 1.8,
+      "rationale": "Highly durable combined unit (2024: 6.8%, 2025: 7.6%, damped base: 7.24%). Naturally fills 1 redox stoichiometry MCQ plus 1 Faraday/Nernst integer NVQ."
+    },
+    {
+      "unit": "Chemical Bonding and Molecular Structure",
+      "predicted_2026_pct": 6.0,
+      "predicted_q_per_shift": 1.5,
+      "rationale": "Dialed back modestly from 2025 surge (2024: 4.3% -> 2025: 7.2%, +2.9 pts, damped base: 5.83%). Favors VSEPR, hybridization, lone pairs, and dipole moment over MOT bond-order alone."
+    },
+    {
+      "unit": "Solutions",
+      "predicted_2026_pct": 5.8,
+      "predicted_q_per_shift": 1.45,
+      "rationale": "Moderate pendulum rebound after -2.4 pt dip (2024: 7.1% -> 2025: 4.7%, damped base: 5.88%). Historically 77.8% NVQ, centered on freezing-point depression and van't Hoff factor."
+    },
+    {
+      "unit": "Hydrocarbons",
+      "predicted_2026_pct": 5.4,
+      "predicted_q_per_shift": 1.35,
+      "rationale": "Damped pullback from 2025 spike (2024: 3.9% -> 2025: 7.0%, +3.1 pts, damped base: 5.53%). Stereoselective alkene/alkyne additions and aromatic EAS remain core."
+    },
+    {
+      "unit": "Some Basic Concepts in Chemistry",
+      "predicted_2026_pct": 5.4,
+      "predicted_q_per_shift": 1.35,
+      "rationale": "Mild rebound after -1.7 pt dip (2024: 6.2% -> 2025: 4.5%, damped base: 5.34%). Historically 72.8% NVQ; limiting reagent, percentage yield, and molarity dominate."
+    },
+    {
+      "unit": "d- and f-Block Elements",
+      "predicted_2026_pct": 5.2,
+      "predicted_q_per_shift": 1.3,
+      "rationale": "Steady perennial unit (2024: 5.5%, 2025: 4.9%, damped base: 5.21%). Standard redox potentials (Cr2+/Mn3+), 4f7/4f0 lanthanoid stability, and KMnO4/K2Cr2O7 chemistry."
+    },
+    {
+      "unit": "Atomic Structure",
+      "predicted_2026_pct": 5.0,
+      "predicted_q_per_shift": 1.25,
+      "rationale": "Consistent ~1-1.3 Q/shift unit (2024: 4.8%, 2025: 5.4%, damped base: 5.13%). Quantum numbers, radial/angular nodes, and Bohr model lead."
+    },
+    {
+      "unit": "Some Basic Principles of Organic Chemistry",
+      "predicted_2026_pct": 5.0,
+      "predicted_q_per_shift": 1.25,
+      "rationale": "Largest downward pendulum correction after unsustainable +7.8 pt jump (2024: 1.8% -> 2025: 9.6%, damped base: 4.94%). Electronic effects, acidity/basicity, and isomerism stay core."
+    },
+    {
+      "unit": "Chemical Thermodynamics",
+      "predicted_2026_pct": 4.8,
+      "predicted_q_per_shift": 1.2,
+      "rationale": "Rebound candidate after -2.2 pt drop (2024: 5.9% -> 2025: 3.7%, damped base: 4.77%). Historically 80.6% NVQ, led by Hess's law, enthalpy, and Gibbs free energy."
+    },
+    {
+      "unit": "Equilibrium",
+      "predicted_2026_pct": 4.6,
+      "predicted_q_per_shift": 1.15,
+      "rationale": "Rebound from 2025 dip (2024: 5.0% -> 2025: 4.0%, damped base: 4.50%). Both Kp and Ksp appeared in 2025 S1/S2 despite being missed by v1.0; must be explicitly staffed."
+    },
+    {
+      "unit": "Chemical Kinetics",
+      "predicted_2026_pct": 4.0,
+      "predicted_q_per_shift": 1.0,
+      "rationale": "Steady ~1 Q/shift numerical staple (2024: 4.3%, 2025: 3.4%, damped base: 3.85%). Historically highest NVQ rate (83.3%) via first-order integrated rate law and Arrhenius."
+    },
+    {
+      "unit": "Classification of Elements and Periodicity",
+      "predicted_2026_pct": 3.8,
+      "predicted_q_per_shift": 0.95,
+      "rationale": "Zero-volatility unit across 2024-2025 (3.7% both years, damped base: 3.71%). Ionization enthalpy, electron gain enthalpy exceptions, and isoelectronic radii recur reliably."
+    },
+    {
+      "unit": "Organic Compounds Containing Nitrogen",
+      "predicted_2026_pct": 3.6,
+      "predicted_q_per_shift": 0.9,
+      "rationale": "Pendulum recovery after -2.3 pt dip (2024: 4.8% -> 2025: 2.5%, damped base: 3.62%). Aqueous amine basicity orders and diazonium reactions are prime targets."
+    },
+    {
+      "unit": "Biomolecules",
+      "predicted_2026_pct": 3.4,
+      "predicted_q_per_shift": 0.85,
+      "rationale": "Steady ~0.8-1 Q/shift theory unit (2024: 3.7%, 2025: 3.0%, damped base: 3.35%). Ideal Match List-I/II carrier for vitamins, carbohydrates, proteins, and nucleic acids."
+    },
+    {
+      "unit": "Purification and Characterisation of Organic Compounds",
+      "predicted_2026_pct": 3.2,
+      "predicted_q_per_shift": 0.8,
+      "rationale": "Steady post-rationalization unit (2024: 3.0%, 2025: 3.7%, damped base: 3.38%). Lassaigne's test, Kjeldahl/Dumas, and distillation techniques remain regular NTA picks."
+    },
+    {
+      "unit": "Organic Compounds Containing Halogens",
+      "predicted_2026_pct": 2.8,
+      "predicted_q_per_shift": 0.7,
+      "rationale": "Compact but persistent unit (2024: 2.3%, 2025: 3.2%, damped base: 2.78%). Focuses on SN1/SN2 reactivity orders and stereochemistry."
+    },
+    {
+      "unit": "Principles Related to Practical Chemistry",
+      "predicted_2026_pct": 2.2,
+      "predicted_q_per_shift": 0.55,
+      "rationale": "Explicitly restored after 0.0% v1.0 error (2024: 1.8%, 2025: 2.7%, damped base: 2.28%). Qualitative salt analysis confirmatory tests remain in the retained syllabus."
+    }
+  ],
+  "questions_25": [
+    {
+      "q_no": 1,
+      "type": "mcq",
+      "nta_unit": "Atomic Structure",
+      "chapter": "structure-of-atom",
+      "topic": "quantum-numbers-and-orbitals",
+      "archetype": "Radial/angular node count combined with (n+l) multi-electron energy comparison",
+      "question_text": "Consider a $4p$ orbital and a $3d$ orbital in a multi-electron atom. Which of the following gives the correct pairs (number of radial nodes, number of angular nodes) for the $4p$ and $3d$ orbitals, respectively, along with the correct energy comparison?",
+      "options": {
+        "A": "$(2, 1)$ and $(0, 2)$; $E_{3d} < E_{4p}$",
+        "B": "$(1, 2)$ and $(2, 0)$; $E_{3d} < E_{4p}$",
+        "C": "$(3, 1)$ and $(1, 2)$; $E_{3d} = E_{4p}$",
+        "D": "$(2, 1)$ and $(0, 2)$; $E_{4p} < E_{3d}$"
+      },
+      "correct_answer": "A",
+      "solution": "Number of radial nodes $= n - l - 1$ and angular nodes $= l$. For $4p$ ($n=4, l=1$): radial nodes $= 4 - 1 - 1 = 2$, angular nodes $= 1$. For $3d$ ($n=3, l=2$): radial nodes $= 3 - 2 - 1 = 0$, angular nodes $= 2$. Both orbitals have $n + l = 5$; by the Aufbau $(n+l)$ rule for multi-electron atoms, the orbital with lower $n$ has lower energy, hence $E_{3d} < E_{4p}$.",
+      "confidence_pct": 64
+    },
+    {
+      "q_no": 2,
+      "type": "mcq",
+      "nta_unit": "Chemical Bonding and Molecular Structure",
+      "chapter": "chemical-bonding-and-molecular-structure",
+      "topic": "hybridization-and-vsepr-theory",
+      "archetype": "Match List-I (species) with List-II (VSEPR molecular shape)",
+      "question_text": "Match List-I with List-II:\n\n**List-I (Molecule)**\n(A) $\\text{SF}_4$\n(B) $\\text{ClF}_3$\n(C) $\\text{XeF}_4$\n(D) $\\text{XeO}_3$\n\n**List-II (Molecular Shape)**\n(I) Square planar\n(II) Trigonal pyramidal\n(III) See-saw\n(IV) T-shaped\n\nChoose the correct answer from the options given below:",
+      "options": {
+        "A": "(A)–(IV), (B)–(III), (C)–(I), (D)–(II)",
+        "B": "(A)–(III), (B)–(II), (C)–(I), (D)–(IV)",
+        "C": "(A)–(III), (B)–(IV), (C)–(I), (D)–(II)",
+        "D": "(A)–(I), (B)–(IV), (C)–(III), (D)–(II)"
+      },
+      "correct_answer": "C",
+      "solution": "Using VSEPR theory: $\\text{SF}_4$ has 4 bond pairs + 1 lone pair ($sp^3d$) $\\rightarrow$ see-saw (III); $\\text{ClF}_3$ has 3 bond pairs + 2 lone pairs ($sp^3d$) $\\rightarrow$ T-shaped (IV); $\\text{XeF}_4$ has 4 bond pairs + 2 lone pairs ($sp^3d^2$) $\\rightarrow$ square planar (I); $\\text{XeO}_3$ has 3 $\\sigma$-bond pairs + 1 lone pair ($sp^3$) $\\rightarrow$ trigonal pyramidal (II). Thus (A)–(III), (B)–(IV), (C)–(I), (D)–(II).",
+      "confidence_pct": 74
+    },
+    {
+      "q_no": 3,
+      "type": "mcq",
+      "nta_unit": "Chemical Bonding and Molecular Structure",
+      "chapter": "chemical-bonding-and-molecular-structure",
+      "topic": "dipole-moment",
+      "archetype": "Assertion-Reason comparing dipole moment of NH3 vs NF3",
+      "question_text": "Given below are two statements: one is labelled as **Assertion (A)** and the other is labelled as **Reason (R)**.\n\n**Assertion (A):** The dipole moment of $\\text{NH}_3$ is much greater than that of $\\text{NF}_3$, even though fluorine is more electronegative than hydrogen.\n**Reason (R):** In $\\text{NH}_3$, the orbital dipole due to the lone pair acts in the same direction as the resultant dipole moment of the three $\\text{N–H}$ bonds, whereas in $\\text{NF}_3$ it acts in the direction opposite to the resultant dipole moment of the three $\\text{N–F}$ bonds.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "(A) is false but (R) is true."
+      },
+      "correct_answer": "A",
+      "solution": "Experimentally, $\\mu(\\text{NH}_3) \\approx 1.47\\ \\text{D}$ ($4.90 \\times 10^{-30}\\ \\text{C m}$) while $\\mu(\\text{NF}_3) \\approx 0.24\\ \\text{D}$ ($0.80 \\times 10^{-30}\\ \\text{C m}$). Because $\\text{N}$ is more electronegative than $\\text{H}$, the three $\\text{N–H}$ bond dipoles add to the lone-pair orbital dipole, whereas because $\\text{F}$ is more electronegative than $\\text{N}$, the three $\\text{N–F}$ bond dipoles partially cancel the lone-pair orbital dipole. Hence both (A) and (R) are true and (R) correctly explains (A).",
+      "confidence_pct": 62
+    },
+    {
+      "q_no": 4,
+      "type": "mcq",
+      "nta_unit": "Equilibrium",
+      "chapter": "ionic-equilibrium",
+      "topic": "solubility-product-and-common-ion-effect",
+      "archetype": "Molar solubility of sparingly soluble M(OH)2 in strong base via common-ion effect",
+      "question_text": "The solubility product ($K_{sp}$) of $\\text{Mg(OH)}_2$ at $298\\ \\text{K}$ is $4.0 \\times 10^{-12}\\ \\text{mol}^3\\,\\text{L}^{-3}$. What is the molar solubility of $\\text{Mg(OH)}_2$ in a $0.1\\ \\text{M}$ aqueous $\\text{NaOH}$ solution? (Assume complete dissociation of $\\text{NaOH}$ and neglect $\\text{OH}^-$ contributed by $\\text{Mg(OH)}_2$ and water.)",
+      "options": {
+        "A": "$1.0 \\times 10^{-4}\\ \\text{M}$",
+        "B": "$4.0 \\times 10^{-10}\\ \\text{M}$",
+        "C": "$1.0 \\times 10^{-10}\\ \\text{M}$",
+        "D": "$4.0 \\times 10^{-11}\\ \\text{M}$"
+      },
+      "correct_answer": "B",
+      "solution": "For $\\text{Mg(OH)}_2(s) \\rightleftharpoons \\text{Mg}^{2+}(aq) + 2\\text{OH}^-(aq)$, let the molar solubility be $s$. Then $[\\text{Mg}^{2+}] = s$ and $[\\text{OH}^-] = 0.1 + 2s \\approx 0.1\\ \\text{M}$. Thus $K_{sp} = [\\text{Mg}^{2+}][\\text{OH}^-]^2 = s(0.1)^2 = 4.0 \\times 10^{-12}$, giving $s = 4.0 \\times 10^{-10}\\ \\text{M}$ (valid since $2s = 8 \\times 10^{-10} \\ll 0.1$).",
+      "confidence_pct": 60
+    },
+    {
+      "q_no": 5,
+      "type": "mcq",
+      "nta_unit": "Redox Reactions and Electrochemistry",
+      "chapter": "redox-reactions",
+      "topic": "redox-titration",
+      "archetype": "KMnO4 moles required to oxidize FeC2O4 in acidic medium (dual oxidation n-factor)",
+      "question_text": "The number of moles of $\\text{KMnO}_4$ required to completely oxidize $1\\ \\text{mol}$ of ferrous oxalate ($\\text{FeC}_2\\text{O}_4$) in acidic medium is:",
+      "options": {
+        "A": "$\\dfrac{2}{5}$",
+        "B": "$\\dfrac{3}{5}$",
+        "C": "$\\dfrac{4}{5}$",
+        "D": "$\\dfrac{1}{5}$"
+      },
+      "correct_answer": "B",
+      "solution": "In acidic medium, $\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- \\rightarrow \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$ ($n$-factor $= 5$). Both $\\text{Fe}^{2+}$ and $\\text{C}_2\\text{O}_4^{2-}$ in $\\text{FeC}_2\\text{O}_4$ are oxidized: $\\text{Fe}^{2+} \\rightarrow \\text{Fe}^{3+} + e^-$ and $\\text{C}_2\\text{O}_4^{2-} \\rightarrow 2\\text{CO}_2 + 2e^-$, so total $n$-factor of $\\text{FeC}_2\\text{O}_4 = 1 + 2 = 3$. By law of equivalence, $n(\\text{KMnO}_4) \\times 5 = 1 \\times 3 \\implies n(\\text{KMnO}_4) = \\frac{3}{5}\\ \\text{mol}$.",
+      "confidence_pct": 60
+    },
+    {
+      "q_no": 6,
+      "type": "mcq",
+      "nta_unit": "Classification of Elements and Periodicity",
+      "chapter": "periodic-table-and-periodicity",
+      "topic": "ionization-energy",
+      "archetype": "Statement I/II combining IE1, electron gain enthalpy exceptions, and isoelectronic radii",
+      "question_text": "Given below are two statements:\n\n**Statement I:** The first ionization enthalpy of $\\text{B}, \\text{C}, \\text{N}, \\text{O}$ increases in the order $\\text{B} < \\text{C} < \\text{O} < \\text{N}$, and the magnitude of negative electron gain enthalpy of halogens follows the order $\\text{Cl} > \\text{F} > \\text{Br} > \\text{I}$.\n**Statement II:** For the isoelectronic species $\\text{N}^{3-}, \\text{O}^{2-}, \\text{F}^{-}, \\text{Na}^{+}$, and $\\text{Mg}^{2+}$, the ionic radius increases with increasing nuclear charge.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+      "options": {
+        "A": "Both Statement I and Statement II are true.",
+        "B": "Both Statement I and Statement II are false.",
+        "C": "Statement I is true but Statement II is false.",
+        "D": "Statement I is false but Statement II is true."
+      },
+      "correct_answer": "C",
+      "solution": "Statement I is true: $\\text{N}$ ($2p^3$, stable half-filled subshell) has higher $\\Delta_i H_1$ than $\\text{O}$ ($2p^4$), giving $\\text{B} < \\text{C} < \\text{O} < \\text{N}$; for halogens, compact $2p$ inter-electronic repulsion makes $|\\Delta_{eg}H(\\text{F})| < |\\Delta_{eg}H(\\text{Cl})|$, so $\\text{Cl} > \\text{F} > \\text{Br} > \\text{I}$. Statement II is false: among isoelectronic species, increasing nuclear charge pulls the electron cloud closer, so ionic radius decreases ($\\text{N}^{3-} > \\text{O}^{2-} > \\text{F}^{-} > \\text{Na}^{+} > \\text{Mg}^{2+}$).",
+      "confidence_pct": 66
+    },
+    {
+      "q_no": 7,
+      "type": "mcq",
+      "nta_unit": "p-Block Elements",
+      "chapter": "p-block-elements",
+      "topic": "group-16-elements-(oxygen-family)",
+      "archetype": "Statement I/II on Group 15 and Group 16 hydride periodic trends (retained syllabus)",
+      "question_text": "Given below are two statements:\n\n**Statement I:** Among the hydrides of Group 16 elements, $\\text{H}_2\\text{S}$ has a higher boiling point than $\\text{H}_2\\text{Te}$, and $\\text{H}_2\\text{O}$ is the strongest acid in the series.\n**Statement II:** Among the hydrides of Group 15 elements, thermal stability decreases in the order $\\text{NH}_3 > \\text{PH}_3 > \\text{AsH}_3 > \\text{SbH}_3 > \\text{BiH}_3$, while reducing character increases in the reverse order.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+      "options": {
+        "A": "Both Statement I and Statement II are true.",
+        "B": "Both Statement I and Statement II are false.",
+        "C": "Statement I is true but Statement II is false.",
+        "D": "Statement I is false but Statement II is true."
+      },
+      "correct_answer": "D",
+      "solution": "Statement I is false on both counts: Group 16 hydride boiling points follow $\\text{H}_2\\text{O} > \\text{H}_2\\text{Te} > \\text{H}_2\\text{Se} > \\text{H}_2\\text{S}$ ($\\text{H}_2\\text{S}$ has the lowest boiling point, with no significant hydrogen bonding and weakest van der Waals forces), and acidic character increases down the group ($\\text{H}_2\\text{O} < \\text{H}_2\\text{S} < \\text{H}_2\\text{Se} < \\text{H}_2\\text{Te}$) as the $\\text{E–H}$ bond weakens. Statement II is true: weakening $\\text{E–H}$ bond down Group 15 lowers thermal stability from $\\text{NH}_3$ to $\\text{BiH}_3$ and correspondingly raises reducing power.",
+      "confidence_pct": 50
+    },
+    {
+      "q_no": 8,
+      "type": "mcq",
+      "nta_unit": "p-Block Elements",
+      "chapter": "p-block-elements",
+      "topic": "group-13-elements-(boron-family)",
+      "archetype": "Group 13/14 inert pair effect, Lewis acidity of BX3, and oxide structure comparison",
+      "question_text": "Which of the following statements regarding Group 13 and Group 14 elements is **NOT** correct?",
+      "options": {
+        "A": "The stability of the $+1$ oxidation state increases in the order $\\text{Al} < \\text{Ga} < \\text{In} < \\text{Tl}$ due to the inert pair effect.",
+        "B": "The Lewis acid strength of boron trihalides increases in the order $\\text{BF}_3 < \\text{BCl}_3 < \\text{BBr}_3 < \\text{BI}_3$.",
+        "C": "$\\text{PbCl}_4$ is thermally more stable than $\\text{PbCl}_2$, and $\\text{Pb}^{4+}$ acts as a strong reducing agent.",
+        "D": "$\\text{CO}_2$ is a discrete linear acidic gas at room temperature, whereas $\\text{SiO}_2$ is a covalent three-dimensional network solid."
+      },
+      "correct_answer": "C",
+      "solution": "Due to the inert pair effect down Group 14, the $+2$ oxidation state becomes much more stable than $+4$ for lead. Therefore, $\\text{PbCl}_2$ is thermally far more stable than $\\text{PbCl}_4$, and $\\text{Pb}^{4+}$ acts as a strong oxidizing agent (not a reducing agent). Statements A, B (weaker $p\\pi\\text{–}p\\pi$ back bonding from $\\text{BF}_3$ to $\\text{BI}_3$ enhances Lewis acidity), and D are all correct.",
+      "confidence_pct": 48
+    },
+    {
+      "q_no": 9,
+      "type": "mcq",
+      "nta_unit": "d- and f-Block Elements",
+      "chapter": "d-and-f-block-elements",
+      "topic": "inner-transition-elements-(lanthanoids-and-actinoids)",
+      "archetype": "Statement I/II on E0(M3+/M2+) redox stability (Cr2+/Mn3+) and 4f7/4f0 lanthanoids (Eu2+/Ce4+)",
+      "question_text": "Given below are two statements:\n\n**Statement I:** In aqueous solution, $\\text{Cr}^{2+}$ acts as a strong oxidizing agent because $\\text{Cr}^{3+}$ has a stable $t_{2g}^3$ configuration, whereas $\\text{Mn}^{3+}$ acts as a strong reducing agent.\n**Statement II:** In the lanthanoid series, $\\text{Eu}^{2+}$ ($[\\text{Xe}]4f^7$) acts as a strong oxidizing agent whereas $\\text{Ce}^{4+}$ ($[\\text{Xe}]4f^0$) acts as a strong reducing agent.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+      "options": {
+        "A": "Both Statement I and Statement II are true.",
+        "B": "Both Statement I and Statement II are false.",
+        "C": "Statement I is true but Statement II is false.",
+        "D": "Statement I is false but Statement II is true."
+      },
+      "correct_answer": "B",
+      "solution": "Statement I is false: $\\text{Cr}^{2+}(d^4)$ readily loses an electron to form $\\text{Cr}^{3+}$ ($t_{2g}^3$, half-filled), making $\\text{Cr}^{2+}$ a reducing agent ($E^\\circ_{\\text{Cr}^{3+}/\\text{Cr}^{2+}} = -0.41\\ \\text{V}$), whereas $\\text{Mn}^{3+}(d^4)$ readily gains an electron to form $\\text{Mn}^{2+}$ ($d^5$, half-filled), making $\\text{Mn}^{3+}$ an oxidizing agent ($E^\\circ_{\\text{Mn}^{3+}/\\text{Mn}^{2+}} = +1.57\\ \\text{V}$). Statement II is also false: both tend to revert to the common $+3$ oxidation state, so $\\text{Eu}^{2+}$ ($4f^7 \\rightarrow 4f^6$) is a strong reducing agent while $\\text{Ce}^{4+}$ ($4f^0 \\rightarrow 4f^1$) is a strong oxidizing agent.",
+      "confidence_pct": 62
+    },
+    {
+      "q_no": 10,
+      "type": "mcq",
+      "nta_unit": "Coordination Compounds",
+      "chapter": "coordination-compounds",
+      "topic": "crystal-field-theory-(cft)",
+      "archetype": "CFSE (excluding pairing energy) and spin-only magnetic moment for strong vs weak field d5",
+      "question_text": "Ignoring pairing energy ($P$), what are the Crystal Field Stabilization Energy (CFSE, in units of $\\Delta_o$) and spin-only magnetic moment (in BM) of $[\\text{Fe(CN)}_6]^{3-}$ and $[\\text{FeF}_6]^{3-}$, respectively?",
+      "options": {
+        "A": "$0$, $5.92\\ \\text{BM}$ and $-2.0\\Delta_o$, $1.73\\ \\text{BM}$",
+        "B": "$-2.4\\Delta_o$, $0\\ \\text{BM}$ and $-0.4\\Delta_o$, $4.90\\ \\text{BM}$",
+        "C": "$-2.0\\Delta_o$, $1.73\\ \\text{BM}$ and $-1.2\\Delta_o$, $5.92\\ \\text{BM}$",
+        "D": "$-2.0\\Delta_o$, $1.73\\ \\text{BM}$ and $0$, $5.92\\ \\text{BM}$"
+      },
+      "correct_answer": "D",
+      "solution": "In both complexes, iron is present as $\\text{Fe}^{3+}$ ($[\\text{Ar}]3d^5$). For $[\\text{Fe(CN)}_6]^{3-}$, $\\text{CN}^-$ is a strong-field ligand giving low-spin $t_{2g}^5 e_g^0$: $\\text{CFSE} = 5(-0.4\\Delta_o) + 0(0.6\\Delta_o) = -2.0\\Delta_o$, unpaired electrons $n = 1$, $\\mu = \\sqrt{1(1+2)} = \\sqrt{3} \\approx 1.73\\ \\text{BM}$. For $[\\text{FeF}_6]^{3-}$, $\\text{F}^-$ is a weak-field ligand giving high-spin $t_{2g}^3 e_g^2$: $\\text{CFSE} = 3(-0.4\\Delta_o) + 2(+0.6\\Delta_o) = 0$, unpaired electrons $n = 5$, $\\mu = \\sqrt{5(5+2)} = \\sqrt{35} \\approx 5.92\\ \\text{BM}$.",
+      "confidence_pct": 76
+    },
+    {
+      "q_no": 11,
+      "type": "mcq",
+      "nta_unit": "Coordination Compounds",
+      "chapter": "coordination-compounds",
+      "topic": "isomerism-of-coordination-compounds",
+      "archetype": "Count of stereoisomers and optically active isomers in octahedral [M(AA)2X2]",
+      "question_text": "For the octahedral complex ion $[\\text{Co(en)}_2\\text{Cl}_2]^+$ (where $\\text{en} = \\text{H}_2\\text{NCH}_2\\text{CH}_2\\text{NH}_2$), the total number of stereoisomers and the number of optically active isomers (counting $d$- and $l$-forms separately) are, respectively:",
+      "options": {
+        "A": "$2$ and $0$",
+        "B": "$3$ and $2$",
+        "C": "$3$ and $1$",
+        "D": "$4$ and $4$"
+      },
+      "correct_answer": "B",
+      "solution": "$[\\text{Co(en)}_2\\text{Cl}_2]^+$ exhibits two geometrical isomers: *trans* (Cl atoms at $180^\\circ$) and *cis* (Cl atoms at $90^\\circ$). The *trans* isomer has a plane of symmetry and center of inversion, so it is optically inactive (1 isomer). The *cis* isomer lacks any plane or center of symmetry and exists as a non-superimposable enantiomeric pair ($d$- and $l$-forms, i.e., 2 optically active isomers). Total stereoisomers $= 1 + 2 = 3$, and optically active isomers $= 2$.",
+      "confidence_pct": 58
+    },
+    {
+      "q_no": 12,
+      "type": "mcq",
+      "nta_unit": "Purification and Characterisation of Organic Compounds",
+      "chapter": "basics-of-organic-chemistry",
+      "topic": "purification-of-organic-compounds",
+      "archetype": "Match List-I (qualitative test / distillation) with List-II (observation / classic example)",
+      "question_text": "Match List-I with List-II:\n\n**List-I (Test / Technique)**\n(A) Lassaigne's test for nitrogen\n(B) Lassaigne's test for sulphur (with sodium nitroprusside)\n(C) Steam distillation\n(D) Distillation under reduced pressure\n\n**List-II (Observation / Example)**\n(I) Separation of aniline from water\n(II) Separation of glycerol from spent-lye in the soap industry\n(III) Formation of Prussian blue precipitate, $\\text{Fe}_4[\\text{Fe(CN)}_6]_3$\n(IV) Appearance of violet colouration, $\\text{Na}_4[\\text{Fe(CN)}_5\\text{NOS}]$\n\nChoose the correct answer from the options given below:",
+      "options": {
+        "A": "(A)–(III), (B)–(IV), (C)–(I), (D)–(II)",
+        "B": "(A)–(IV), (B)–(III), (C)–(I), (D)–(II)",
+        "C": "(A)–(III), (B)–(IV), (C)–(II), (D)–(I)",
+        "D": "(A)–(I), (B)–(II), (C)–(III), (D)–(IV)"
+      },
+      "correct_answer": "A",
+      "solution": "In Lassaigne's sodium fusion extract, nitrogen forms $\\text{NaCN}$ which reacts with $\\text{FeSO}_4$ and conc. $\\text{H}_2\\text{SO}_4$ to give Prussian blue $\\text{Fe}_4[\\text{Fe(CN)}_6]_3$ (III). Sulphur forms $\\text{Na}_2\\text{S}$ which gives violet $\\text{Na}_4[\\text{Fe(CN)}_5\\text{NOS}]$ with sodium nitroprusside (IV). Steam distillation separates steam-volatile, water-immiscible liquids such as aniline from water (I). Distillation under reduced pressure separates high-boiling liquids that decompose near their normal boiling point, such as glycerol from spent-lye (II).",
+      "confidence_pct": 52
+    },
+    {
+      "q_no": 13,
+      "type": "mcq",
+      "nta_unit": "Some Basic Principles of Organic Chemistry",
+      "chapter": "basics-of-organic-chemistry",
+      "topic": "acid-and-base-strength",
+      "archetype": "Increasing acidic strength order of substituted phenols (I, M, and H effects)",
+      "question_text": "Arrange the following compounds in the **increasing** order of their acidic strength ($K_a$):\n(I) Phenol\n(II) $p$-Nitrophenol\n(III) $m$-Nitrophenol\n(IV) $p$-Cresol\n(V) $2,4,6$-Trinitrophenol (picric acid)",
+      "options": {
+        "A": "$\\text{I} < \\text{IV} < \\text{III} < \\text{II} < \\text{V}$",
+        "B": "$\\text{IV} < \\text{I} < \\text{II} < \\text{III} < \\text{V}$",
+        "C": "$\\text{V} < \\text{II} < \\text{III} < \\text{I} < \\text{IV}$",
+        "D": "$\\text{IV} < \\text{I} < \\text{III} < \\text{II} < \\text{V}$"
+      },
+      "correct_answer": "D",
+      "solution": "The electron-releasing $-\\text{CH}_3$ group ($+I$ and hyperconjugation) in $p$-cresol (IV) destabilizes the phenoxide ion, making it weaker than phenol (I) ($\\text{p}K_a \\approx 10.2$ vs $10.0$). At the *meta* position in $m$-nitrophenol (III), $-\\text{NO}_2$ acts only via $-I$ ($\\text{p}K_a \\approx 8.3$). At the *para* position in $p$-nitrophenol (II), both $-M$ and $-I$ stabilize the phenoxide ion ($\\text{p}K_a \\approx 7.1$). Three $-\\text{NO}_2$ groups in picric acid (V) make it far more acidic ($\\text{p}K_a \\approx 0.4$). Hence $\\text{IV} < \\text{I} < \\text{III} < \\text{II} < \\text{V}$.",
+      "confidence_pct": 56
+    },
+    {
+      "q_no": 14,
+      "type": "mcq",
+      "nta_unit": "Hydrocarbons",
+      "chapter": "hydrocarbons",
+      "topic": "reaction-of-alkynes",
+      "archetype": "Stereoselective Lindlar hydrogenation followed by anti-Br2 addition (CAR rule)",
+      "question_text": "Consider the following reaction sequence:\n$$\\text{CH}_3\\text{–C}\\equiv\\text{C–CH}_3 \\xrightarrow[\\text{Lindlar's catalyst}]{\\text{H}_2} \\mathbf{P} \\xrightarrow{\\text{Br}_2 / \\text{CCl}_4} \\mathbf{Q}$$\nIdentify the major products $\\mathbf{P}$ and $\\mathbf{Q}$:",
+      "options": {
+        "A": "$\\mathbf{P}$ = *cis*-but-2-ene; $\\mathbf{Q}$ = *meso*-2,3-dibromobutane",
+        "B": "$\\mathbf{P}$ = *trans*-but-2-ene; $\\mathbf{Q}$ = *meso*-2,3-dibromobutane",
+        "C": "$\\mathbf{P}$ = *cis*-but-2-ene; $\\mathbf{Q}$ = racemic ($\\pm$)-2,3-dibromobutane",
+        "D": "$\\mathbf{P}$ = *trans*-but-2-ene; $\\mathbf{Q}$ = racemic ($\\pm$)-2,3-dibromobutane"
+      },
+      "correct_answer": "C",
+      "solution": "Partial hydrogenation of but-2-yne over Lindlar's catalyst ($\\text{Pd/CaCO}_3$ or $\\text{Pd/BaSO}_4$ poisoned with quinoline) proceeds via *syn*-addition to yield $\\mathbf{P} =$ *cis*-but-2-ene. Subsequent addition of $\\text{Br}_2/\\text{CCl}_4$ proceeds via a cyclic bromonium ion (*anti*-addition). *Anti*-addition to a *cis*-alkene gives the chiral enantiomeric pair $(2R,3R)$- and $(2S,3S)$-2,3-dibromobutane in equal amounts, i.e., racemic ($\\pm$)-2,3-dibromobutane.",
+      "confidence_pct": 48
+    },
+    {
+      "q_no": 15,
+      "type": "mcq",
+      "nta_unit": "Organic Compounds Containing Halogens",
+      "chapter": "haloalkanes-and-haloarenes",
+      "topic": "haloalkanes",
+      "archetype": "Decreasing SN2 reactivity order combining leaving group ability and steric hindrance",
+      "question_text": "Which of the following represents the correct **decreasing** order of reactivity of the given alkyl halides towards an $\\text{S}_\\text{N}2$ reaction with $\\text{NaOH}$ in aqueous acetone?",
+      "options": {
+        "A": "$\\text{CH}_3\\text{I} > \\text{CH}_3\\text{Br} > \\text{CH}_3\\text{CH}_2\\text{Br} > (\\text{CH}_3)_2\\text{CHBr} > (\\text{CH}_3)_3\\text{CBr}$",
+        "B": "$\\text{CH}_3\\text{Br} > \\text{CH}_3\\text{I} > \\text{CH}_3\\text{CH}_2\\text{Br} > (\\text{CH}_3)_2\\text{CHBr} > (\\text{CH}_3)_3\\text{CBr}$",
+        "C": "$(\\text{CH}_3)_3\\text{CBr} > (\\text{CH}_3)_2\\text{CHBr} > \\text{CH}_3\\text{CH}_2\\text{Br} > \\text{CH}_3\\text{Br} > \\text{CH}_3\\text{I}$",
+        "D": "$\\text{CH}_3\\text{I} > \\text{CH}_3\\text{CH}_2\\text{Br} > \\text{CH}_3\\text{Br} > (\\text{CH}_3)_3\\text{CBr} > (\\text{CH}_3)_2\\text{CHBr}$"
+      },
+      "correct_answer": "A",
+      "solution": "The rate of an $\\text{S}_\\text{N}2$ reaction increases with better leaving group ability ($\\text{I}^- > \\text{Br}^-$ because the $\\text{C–I}$ bond is weaker than $\\text{C–Br}$) and decreases sharply with increasing steric hindrance around the $\\alpha$-carbon (methyl $> 1^\\circ > 2^\\circ > 3^\\circ$). Therefore, the decreasing reactivity order is $\\text{CH}_3\\text{I} > \\text{CH}_3\\text{Br} > \\text{CH}_3\\text{CH}_2\\text{Br} > (\\text{CH}_3)_2\\text{CHBr} > (\\text{CH}_3)_3\\text{CBr}$.",
+      "confidence_pct": 52
+    },
+    {
+      "q_no": 16,
+      "type": "mcq",
+      "nta_unit": "Organic Compounds Containing Oxygen",
+      "chapter": "alcohols-phenols-and-ethers",
+      "topic": "properties,-preparation-and-uses-of-phenols",
+      "archetype": "Statement I/II on Williamson ether synthesis elimination trap and Reimer-Tiemann reaction",
+      "question_text": "Given below are two statements:\n\n**Statement I:** In the Williamson ether synthesis, *tert*-butyl ethyl ether is obtained in good yield by heating sodium ethoxide ($\\text{C}_2\\text{H}_5\\text{ONa}$) with *tert*-butyl chloride ($(\\text{CH}_3)_3\\text{CCl}$).\n**Statement II:** Treatment of phenol with $\\text{CHCl}_3$ and aqueous $\\text{NaOH}$ followed by acidification yields salicylaldehyde as the major product via a dichlorocarbene ($:\\text{CCl}_2$) electrophile.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+      "options": {
+        "A": "Both Statement I and Statement II are true.",
+        "B": "Both Statement I and Statement II are false.",
+        "C": "Statement I is true but Statement II is false.",
+        "D": "Statement I is false but Statement II is true."
+      },
+      "correct_answer": "D",
+      "solution": "Statement I is false: because $(\\text{CH}_3)_3\\text{CCl}$ is a tertiary alkyl halide and $\\text{C}_2\\text{H}_5\\text{O}^-$ is a strong base, elimination ($\\text{E}2$) dominates to give 2-methylpropene instead of the ether. To prepare *tert*-butyl ethyl ether in good yield, sodium *tert*-butoxide should be reacted with a primary ethyl halide ($\\text{C}_2\\text{H}_5\\text{Br}$ or $\\text{C}_2\\text{H}_5\\text{Cl}$). Statement II is true: this is the Reimer–Tiemann reaction, in which neutral electrophile $:\\text{CCl}_2$ introduces an *ortho* formyl group (major product: salicylaldehyde, stabilized by intramolecular hydrogen bonding).",
+      "confidence_pct": 50
+    },
+    {
+      "q_no": 17,
+      "type": "mcq",
+      "nta_unit": "Organic Compounds Containing Oxygen",
+      "chapter": "aldehydes-ketones-and-carboxylic-acids",
+      "topic": "chemical-reactions-for-aldehydes-and-ketones",
+      "archetype": "Carbonyl identification (iodoform/Tollens) followed by self-aldol condensation product",
+      "question_text": "An aromatic compound $\\mathbf{A}$ ($\\text{C}_8\\text{H}_8\\text{O}$) gives a yellow precipitate with $\\text{I}_2/\\text{NaOH}$ and does **not** reduce Tollens' reagent. Upon treatment with $\\text{I}_2/\\text{NaOH}$ followed by acidification, $\\mathbf{A}$ gives benzoic acid ($\\text{C}_7\\text{H}_6\\text{O}_2$) and $\\text{CHI}_3$. What is the major product formed when $\\mathbf{A}$ undergoes **self-aldol condensation** upon heating with dilute $\\text{NaOH}$?",
+      "options": {
+        "A": "$1,3$-Diphenylprop-$2$-en-$1$-one",
+        "B": "$1,3$-Diphenylbut-$2$-en-$1$-one",
+        "C": "$3$-Hydroxy-$1,3$-diphenylbutan-$1$-one",
+        "D": "$1,4$-Diphenylbut-$2$-en-$1$-one"
+      },
+      "correct_answer": "B",
+      "solution": "Positive iodoform test, negative Tollens' test, and oxidation to benzoic acid identify $\\mathbf{A}$ as acetophenone ($\\text{C}_6\\text{H}_5\\text{COCH}_3$). On heating with dilute $\\text{NaOH}$, two molecules of acetophenone undergo self-aldol addition to give $3$-hydroxy-$1,3$-diphenylbutan-$1$-one, which dehydrates under heating to form the $\\alpha,\\beta$-unsaturated ketone $\\text{C}_6\\text{H}_5\\text{–CO–CH=C(C}_6\\text{H}_5\\text{)–CH}_3$, i.e., $1,3$-diphenylbut-$2$-en-$1$-one (dypnone). ($1,3$-Diphenylprop-$2$-en-$1$-one is chalcone, formed by cross-aldol with benzaldehyde.)",
+      "confidence_pct": 58
+    },
+    {
+      "q_no": 18,
+      "type": "mcq",
+      "nta_unit": "Organic Compounds Containing Nitrogen",
+      "chapter": "compounds-containing-nitrogen",
+      "topic": "aliphatic-amines",
+      "archetype": "Aqueous-phase basic strength order of ethyl-substituted amines vs NH3 and aniline",
+      "question_text": "The correct **decreasing** order of basic strength ($K_b$) of the following amines in **aqueous solution** at $298\\ \\text{K}$ is:",
+      "options": {
+        "A": "$(\\text{C}_2\\text{H}_5)_2\\text{NH} > (\\text{C}_2\\text{H}_5)_3\\text{N} > \\text{C}_2\\text{H}_5\\text{NH}_2 > \\text{NH}_3 > \\text{C}_6\\text{H}_5\\text{NH}_2$",
+        "B": "$(\\text{C}_2\\text{H}_5)_2\\text{NH} > \\text{C}_2\\text{H}_5\\text{NH}_2 > (\\text{C}_2\\text{H}_5)_3\\text{N} > \\text{NH}_3 > \\text{C}_6\\text{H}_5\\text{NH}_2$",
+        "C": "$(\\text{C}_2\\text{H}_5)_3\\text{N} > (\\text{C}_2\\text{H}_5)_2\\text{NH} > \\text{C}_2\\text{H}_5\\text{NH}_2 > \\text{NH}_3 > \\text{C}_6\\text{H}_5\\text{NH}_2$",
+        "D": "$(\\text{C}_2\\text{H}_5)_2\\text{NH} > (\\text{C}_2\\text{H}_5)_3\\text{N} > \\text{NH}_3 > \\text{C}_2\\text{H}_5\\text{NH}_2 > \\text{C}_6\\text{H}_5\\text{NH}_2$"
+      },
+      "correct_answer": "A",
+      "solution": "In aqueous solution, the basicity of aliphatic amines reflects the interplay of $+I$ effect, steric hindrance, and solvation (H-bonding) of the conjugate ammonium ion. For ethyl-substituted amines, the order is $2^\\circ > 3^\\circ > 1^\\circ$ ($\\text{p}K_b$: $\\text{Et}_2\\text{NH} = 3.00$, $\\text{Et}_3\\text{N} = 3.25$, $\\text{EtNH}_2 = 3.29$), all stronger than $\\text{NH}_3$ ($\\text{p}K_b = 4.75$). Aniline ($\\text{p}K_b = 9.38$) is the weakest due to resonance delocalization of the nitrogen lone pair into the benzene ring.",
+      "confidence_pct": 58
+    },
+    {
+      "q_no": 19,
+      "type": "mcq",
+      "nta_unit": "Biomolecules",
+      "chapter": "biomolecules",
+      "topic": "vitamins-and-nucleic-acids",
+      "archetype": "Match List-I (vitamins) with List-II (deficiency diseases)",
+      "question_text": "Match List-I with List-II:\n\n**List-I (Vitamin)**\n(A) Vitamin $\\text{B}_1$ (Thiamine)\n(B) Vitamin $\\text{B}_{12}$ (Cyanocobalamin)\n(C) Vitamin $\\text{C}$ (Ascorbic acid)\n(D) Vitamin $\\text{K}$\n\n**List-II (Deficiency Disease / Symptom)**\n(I) Scurvy\n(II) Increased blood clotting time\n(III) Beri-beri\n(IV) Pernicious anaemia\n\nChoose the correct answer from the options given below:",
+      "options": {
+        "A": "(A)–(III), (B)–(IV), (C)–(II), (D)–(I)",
+        "B": "(A)–(IV), (B)–(III), (C)–(I), (D)–(II)",
+        "C": "(A)–(III), (B)–(IV), (C)–(I), (D)–(II)",
+        "D": "(A)–(I), (B)–(II), (C)–(III), (D)–(IV)"
+      },
+      "correct_answer": "C",
+      "solution": "Deficiency diseases (NCERT Class 12 Biomolecules): Vitamin $\\text{B}_1$ (thiamine) deficiency causes beri-beri (III); Vitamin $\\text{B}_{12}$ deficiency causes pernicious anaemia (IV); Vitamin $\\text{C}$ (ascorbic acid) deficiency causes scurvy (I); Vitamin $\\text{K}$ deficiency causes increased blood clotting time (II). Hence (A)–(III), (B)–(IV), (C)–(I), (D)–(II).",
+      "confidence_pct": 56
+    },
+    {
+      "q_no": 20,
+      "type": "mcq",
+      "nta_unit": "Principles Related to Practical Chemistry",
+      "chapter": "practical-organic-chemistry",
+      "topic": "qualitative-salt-analysis",
+      "archetype": "Match List-I (cation/anion) with List-II (confirmatory test / characteristic observation)",
+      "question_text": "Match List-I with List-II:\n\n**List-I (Ion)**\n(A) $\\text{NO}_3^-$\n(B) $\\text{Cl}^-$\n(C) $\\text{Ni}^{2+}$\n(D) $\\text{Fe}^{3+}$\n\n**List-II (Confirmatory Reagent / Characteristic Observation)**\n(I) $\\text{KSCN}$ gives a blood-red colouration due to $[\\text{Fe(SCN)(H}_2\\text{O)}_5]^{2+}$\n(II) Dimethylglyoxime (DMG) in ammoniacal medium gives a bright rosy-red precipitate\n(III) Solid $\\text{K}_2\\text{Cr}_2\\text{O}_7$ and conc. $\\text{H}_2\\text{SO}_4$ evolve orange-red vapours of $\\text{CrO}_2\\text{Cl}_2$\n(IV) Freshly prepared $\\text{FeSO}_4$ and conc. $\\text{H}_2\\text{SO}_4$ form a brown ring of $[\\text{Fe(H}_2\\text{O)}_5(\\text{NO})]^{2+}$\n\nChoose the correct answer from the options given below:",
+      "options": {
+        "A": "(A)–(IV), (B)–(III), (C)–(I), (D)–(II)",
+        "B": "(A)–(III), (B)–(IV), (C)–(II), (D)–(I)",
+        "C": "(A)–(IV), (B)–(II), (C)–(III), (D)–(I)",
+        "D": "(A)–(IV), (B)–(III), (C)–(II), (D)–(I)"
+      },
+      "correct_answer": "D",
+      "solution": "Standard qualitative inorganic salt analysis confirmatory tests: $\\text{NO}_3^-$ gives the brown ring $[\\text{Fe(H}_2\\text{O)}_5(\\text{NO})]^{2+}$ with freshly prepared $\\text{FeSO}_4$ and conc. $\\text{H}_2\\text{SO}_4$ (IV); $\\text{Cl}^-$ undergoes the chromyl chloride test yielding orange-red vapours of $\\text{CrO}_2\\text{Cl}_2$ (III); $\\text{Ni}^{2+}$ forms a rosy-red precipitate of $[\\text{Ni(DMG)}_2]$ with DMG in $\\text{NH}_4\\text{OH}$ (II); $\\text{Fe}^{3+}$ forms blood-red $[\\text{Fe(SCN)(H}_2\\text{O)}_5]^{2+}$ with $\\text{KSCN}$ (I).",
+      "confidence_pct": 46
+    },
+    {
+      "q_no": 21,
+      "type": "integer",
+      "nta_unit": "Some Basic Concepts in Chemistry",
+      "chapter": "some-basic-concepts-of-chemistry",
+      "topic": "quantitative-measures-in-chemical-equations",
+      "archetype": "Limiting reagent stoichiometry with percentage yield producing exact integer mass",
+      "question_text": "Consider the reaction for the synthesis of ammonia:\n$$\\text{N}_2(g) + 3\\text{H}_2(g) \\longrightarrow 2\\text{NH}_3(g)$$\nWhen $140\\ \\text{g}$ of $\\text{N}_2(g)$ is reacted with $36\\ \\text{g}$ of $\\text{H}_2(g)$, the percentage yield of the reaction is $80\\%$. The actual mass of $\\text{NH}_3(g)$ formed (in grams) is ________. (Given atomic masses: $\\text{N} = 14\\ \\text{u}$, $\\text{H} = 1\\ \\text{u}$)",
+      "options": null,
+      "correct_answer": "136",
+      "solution": "Moles of $\\text{N}_2 = \\frac{140}{28} = 5\\ \\text{mol}$; moles of $\\text{H}_2 = \\frac{36}{2} = 18\\ \\text{mol}$. For complete reaction of $5\\ \\text{mol}$ $\\text{N}_2$, $3 \\times 5 = 15\\ \\text{mol}$ $\\text{H}_2$ is required, and $18\\ \\text{mol}$ is available, so $\\text{N}_2$ is the limiting reagent. Theoretical yield of $\\text{NH}_3 = 2 \\times 5 = 10\\ \\text{mol} = 10 \\times 17 = 170\\ \\text{g}$. At $80\\%$ yield, actual mass of $\\text{NH}_3 = 0.80 \\times 170 = 136\\ \\text{g}$.",
+      "confidence_pct": 68
+    },
+    {
+      "q_no": 22,
+      "type": "integer",
+      "nta_unit": "Chemical Thermodynamics",
+      "chapter": "thermodynamics",
+      "topic": "reactions-related-to-enthalpies-and-hess's-law",
+      "archetype": "Hess's law enthalpy of formation from enthalpies of combustion",
+      "question_text": "Given the following standard enthalpies of combustion at $298\\ \\text{K}$:\n- $\\Delta_c H^\\circ[\\text{C(graphite)}] = -393\\ \\text{kJ mol}^{-1}$\n- $\\Delta_c H^\\circ[\\text{H}_2(g)] = -286\\ \\text{kJ mol}^{-1}$\n- $\\Delta_c H^\\circ[\\text{C}_6\\text{H}_6(l)] = -3267\\ \\text{kJ mol}^{-1}$\n\nThe standard enthalpy of formation, $\\Delta_f H^\\circ[\\text{C}_6\\text{H}_6(l)]$ (in $\\text{kJ mol}^{-1}$), is ________.",
+      "options": null,
+      "correct_answer": "51",
+      "solution": "The formation reaction is $6\\text{C(graphite)} + 3\\text{H}_2(g) \\rightarrow \\text{C}_6\\text{H}_6(l)$. By Hess's law, $\\Delta_f H^\\circ[\\text{C}_6\\text{H}_6(l)] = 6\\Delta_c H^\\circ[\\text{C}] + 3\\Delta_c H^\\circ[\\text{H}_2] - \\Delta_c H^\\circ[\\text{C}_6\\text{H}_6] = 6(-393) + 3(-286) - (-3267) = -2358 - 858 + 3267 = -3216 + 3267 = +51\\ \\text{kJ mol}^{-1}$.",
+      "confidence_pct": 68
+    },
+    {
+      "q_no": 23,
+      "type": "integer",
+      "nta_unit": "Solutions",
+      "chapter": "solutions",
+      "topic": "abnormal-colligative-property-and-van't-hoff-factor",
+      "archetype": "Freezing-point depression of dimerizing benzoic acid in benzene (van't Hoff factor)",
+      "question_text": "When $12.2\\ \\text{g}$ of benzoic acid ($\\text{C}_6\\text{H}_5\\text{COOH}$, molar mass $= 122\\ \\text{g mol}^{-1}$) is dissolved in $500\\ \\text{g}$ of benzene ($K_f = 5.0\\ \\text{K kg mol}^{-1}$), benzoic acid undergoes dimerization ($2\\text{C}_6\\text{H}_5\\text{COOH} \\rightleftharpoons (\\text{C}_6\\text{H}_5\\text{COOH})_2$). If the degree of association is $80\\%$, the depression in freezing point ($\\Delta T_f$) of the solution is $x \\times 10^{-1}\\ \\text{K}$. The value of $x$ is ________.",
+      "options": null,
+      "correct_answer": "6",
+      "solution": "Moles of benzoic acid $= \\frac{12.2}{122} = 0.1\\ \\text{mol}$; mass of benzene $= 0.5\\ \\text{kg}$; nominal molality $m = \\frac{0.1}{0.5} = 0.2\\ \\text{mol kg}^{-1}$. For dimerization ($n = 2$) with $\\alpha = 0.80$, van't Hoff factor $i = 1 - \\alpha + \\frac{\\alpha}{2} = 1 - \\frac{0.80}{2} = 0.60$. Thus $\\Delta T_f = i K_f m = 0.60 \\times 5.0 \\times 0.2 = 0.60\\ \\text{K} = 6 \\times 10^{-1}\\ \\text{K}$. Hence $x = 6$.",
+      "confidence_pct": 70
+    },
+    {
+      "q_no": 24,
+      "type": "integer",
+      "nta_unit": "Chemical Kinetics",
+      "chapter": "chemical-kinetics-and-nuclear-chemistry",
+      "topic": "integrated-rate-law-equations",
+      "archetype": "First-order reaction completion time ratio (t_75% to t_99.9%)",
+      "question_text": "For a first-order gas-phase decomposition reaction $A(g) \\rightarrow B(g) + C(g)$, the time taken for $75\\%$ completion is $40\\ \\text{min}$. If the time taken for $99.9\\%$ completion of the same reaction at the same temperature is $T\\ \\text{min}$, the value of $T$ is ________. (Given: $\\log_{10} 2 = 0.30$)",
+      "options": null,
+      "correct_answer": "200",
+      "solution": "For a first-order reaction, $t = \\frac{2.303}{k}\\log_{10}\\!\\left(\\frac{[A]_0}{[A]_t}\\right)$. At $75\\%$ completion, $\\frac{[A]_0}{[A]_t} = \\frac{100}{25} = 4$, so $40 = \\frac{2.303}{k}(2\\log_{10} 2) = \\frac{2.303 \\times 0.60}{k}$. At $99.9\\%$ completion, $\\frac{[A]_0}{[A]_t} = \\frac{100}{0.1} = 1000$, so $T = \\frac{2.303}{k}\\log_{10}(1000) = \\frac{2.303 \\times 3}{k}$. Dividing the two equations gives $\\frac{T}{40} = \\frac{3}{0.60} = 5 \\implies T = 200\\ \\text{min}$ (equivalently, $t_{1/2} = 20\\ \\text{min}$ and $t_{99.9\\%} = 10\\,t_{1/2} = 200\\ \\text{min}$).",
+      "confidence_pct": 72
+    },
+    {
+      "q_no": 25,
+      "type": "integer",
+      "nta_unit": "Redox Reactions and Electrochemistry",
+      "chapter": "electrochemistry",
+      "topic": "conductance-and-electrolysis",
+      "archetype": "Faraday's first law of electrolysis mass of Cu deposited (x 10^-2 g format)",
+      "question_text": "An aqueous solution of $\\text{CuSO}_4$ is electrolyzed using inert platinum electrodes by passing a constant current of $3.86\\ \\text{A}$ for $50\\ \\text{minutes}$. Assuming $100\\%$ current efficiency, the mass of copper deposited at the cathode is $y \\times 10^{-2}\\ \\text{g}$. The value of $y$ is ________. (Given: atomic mass of $\\text{Cu} = 63.5\\ \\text{u}$, $1\\ \\text{F} = 96500\\ \\text{C mol}^{-1}$)",
+      "options": null,
+      "correct_answer": "381",
+      "solution": "Time $t = 50 \\times 60 = 3000\\ \\text{s}$. Charge passed $Q = I t = 3.86 \\times 3000 = 11580\\ \\text{C}$. Moles of electrons passed $= \\frac{Q}{F} = \\frac{11580}{96500} = 0.12\\ \\text{mol}$. At the cathode, $\\text{Cu}^{2+}(aq) + 2e^- \\rightarrow \\text{Cu}(s)$, so moles of $\\text{Cu}$ deposited $= \\frac{0.12}{2} = 0.06\\ \\text{mol}$. Mass of $\\text{Cu}$ deposited $= 0.06 \\times 63.5 = 3.81\\ \\text{g} = 381 \\times 10^{-2}\\ \\text{g}$. Hence $y = 381$.",
+      "confidence_pct": 72
+    }
+  ]
+}

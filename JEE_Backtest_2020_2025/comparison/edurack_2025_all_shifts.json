@@ -1,0 +1,440 @@
+{
+  "physics": [
+    {
+      "rank": "1",
+      "chapter": "Optics",
+      "questions": "63",
+      "share_2025": "13.3 %",
+      "share_2024": "6.3%",
+      "delta_pts": "+7"
+    },
+    {
+      "rank": "2",
+      "chapter": "Electrostatics",
+      "questions": "51",
+      "share_2025": "10.7 %",
+      "share_2024": "6.5%",
+      "delta_pts": "+4.2"
+    },
+    {
+      "rank": "3",
+      "chapter": "Properties of Solids and Liquids",
+      "questions": "43",
+      "share_2025": "9.1 %",
+      "share_2024": "8.2%",
+      "delta_pts": "+0.9"
+    },
+    {
+      "rank": "4",
+      "chapter": "Rotational Motion",
+      "questions": "31",
+      "share_2025": "6.5 %",
+      "share_2024": "5.2%",
+      "delta_pts": "+1.3"
+    },
+    {
+      "rank": "5",
+      "chapter": "Magnetic Effects of Current and Magnetism",
+      "questions": "30",
+      "share_2025": "6.3 %",
+      "share_2024": "6.5%",
+      "delta_pts": "-0.2"
+    },
+    {
+      "rank": "6",
+      "chapter": "Physics and Measurement",
+      "questions": "29",
+      "share_2025": "6.1 %",
+      "share_2024": "5%",
+      "delta_pts": "+1.1"
+    },
+    {
+      "rank": "7",
+      "chapter": "Atoms and Nuclei",
+      "questions": "23",
+      "share_2025": "4.8 %",
+      "share_2024": "6.5%",
+      "delta_pts": "-1.7"
+    },
+    {
+      "rank": "8",
+      "chapter": "Current Electricity",
+      "questions": "22",
+      "share_2025": "4.6 %",
+      "share_2024": "8.3%",
+      "delta_pts": "-3.7"
+    },
+    {
+      "rank": "9",
+      "chapter": "Kinematics",
+      "questions": "22",
+      "share_2025": "4.6 %",
+      "share_2024": "6.8%",
+      "delta_pts": "-2.2"
+    },
+    {
+      "rank": "10",
+      "chapter": "Thermodynamics",
+      "questions": "22",
+      "share_2025": "4.6 %",
+      "share_2024": "2.8%",
+      "delta_pts": "+1.8"
+    },
+    {
+      "rank": "11",
+      "chapter": "Oscillations and Waves",
+      "questions": "21",
+      "share_2025": "4.4 %",
+      "share_2024": "4.5%",
+      "delta_pts": "-0.1"
+    },
+    {
+      "rank": "12",
+      "chapter": "Dual Nature of Matter and Radiation",
+      "questions": "19",
+      "share_2025": "4 %",
+      "share_2024": "4.2%",
+      "delta_pts": "-0.2"
+    },
+    {
+      "rank": "13",
+      "chapter": "Work, Energy and Power",
+      "questions": "19",
+      "share_2025": "4 %",
+      "share_2024": "3.5%",
+      "delta_pts": "+0.5"
+    },
+    {
+      "rank": "14",
+      "chapter": "Electromagnetic Induction and Alternating Currents",
+      "questions": "18",
+      "share_2025": "3.8 %",
+      "share_2024": "7.5%",
+      "delta_pts": "-3.7"
+    },
+    {
+      "rank": "15",
+      "chapter": "Electronic Devices",
+      "questions": "18",
+      "share_2025": "3.8 %",
+      "share_2024": "3.2%",
+      "delta_pts": "+0.6"
+    },
+    {
+      "rank": "16",
+      "chapter": "Gravitation",
+      "questions": "13",
+      "share_2025": "2.7 %",
+      "share_2024": "3.2%",
+      "delta_pts": "-0.5"
+    },
+    {
+      "rank": "17",
+      "chapter": "Kinetic Theory of Gases",
+      "questions": "12",
+      "share_2025": "2.5 %",
+      "share_2024": "2.8%",
+      "delta_pts": "-0.3"
+    },
+    {
+      "rank": "18",
+      "chapter": "Laws of Motion",
+      "questions": "9",
+      "share_2025": "1.9 %",
+      "share_2024": "4.7%",
+      "delta_pts": "-2.8"
+    },
+    {
+      "rank": "19",
+      "chapter": "Electromagnetic Waves",
+      "questions": "7",
+      "share_2025": "1.5 %",
+      "share_2024": "2.5%",
+      "delta_pts": "-1"
+    },
+    {
+      "rank": "20",
+      "chapter": "Experimental Skills",
+      "questions": "3",
+      "share_2025": "0.6 %",
+      "share_2024": "1.8%",
+      "delta_pts": "-1.2"
+    }
+  ],
+  "chemistry": [
+    {
+      "rank": "1",
+      "chapter": "Some Basic Principles of Organic Chemistry",
+      "questions": "57",
+      "share_2025": "9.6 %",
+      "share_2024": "1.8%",
+      "delta_pts": "+7.8"
+    },
+    {
+      "rank": "2",
+      "chapter": "Organic Compounds Containing Oxygen",
+      "questions": "45",
+      "share_2025": "7.6 %",
+      "share_2024": "7.3%",
+      "delta_pts": "+0.3"
+    },
+    {
+      "rank": "3",
+      "chapter": "Redox Reactions and Electrochemistry",
+      "questions": "45",
+      "share_2025": "7.6 %",
+      "share_2024": "6.8%",
+      "delta_pts": "+0.8"
+    },
+    {
+      "rank": "4",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "questions": "43",
+      "share_2025": "7.2 %",
+      "share_2024": "4.3%",
+      "delta_pts": "+2.9"
+    },
+    {
+      "rank": "5",
+      "chapter": "Hydrocarbons",
+      "questions": "42",
+      "share_2025": "7 %",
+      "share_2024": "3.9%",
+      "delta_pts": "+3.1"
+    },
+    {
+      "rank": "6",
+      "chapter": "Coordination Compounds",
+      "questions": "40",
+      "share_2025": "6.7 %",
+      "share_2024": "8.7%",
+      "delta_pts": "-2"
+    },
+    {
+      "rank": "7",
+      "chapter": "Atomic Structure",
+      "questions": "32",
+      "share_2025": "5.4 %",
+      "share_2024": "4.8%",
+      "delta_pts": "+0.6"
+    },
+    {
+      "rank": "8",
+      "chapter": "p-Block Elements",
+      "questions": "30",
+      "share_2025": "5 %",
+      "share_2024": "9.1%",
+      "delta_pts": "-4.1"
+    },
+    {
+      "rank": "9",
+      "chapter": "d- and f-Block Elements",
+      "questions": "29",
+      "share_2025": "4.9 %",
+      "share_2024": "5.5%",
+      "delta_pts": "-0.6"
+    },
+    {
+      "rank": "10",
+      "chapter": "Solutions",
+      "questions": "28",
+      "share_2025": "4.7 %",
+      "share_2024": "7.1%",
+      "delta_pts": "-2.4"
+    },
+    {
+      "rank": "11",
+      "chapter": "Some Basic Concepts in Chemistry",
+      "questions": "27",
+      "share_2025": "4.5 %",
+      "share_2024": "6.2%",
+      "delta_pts": "-1.7"
+    },
+    {
+      "rank": "12",
+      "chapter": "Equilibrium",
+      "questions": "24",
+      "share_2025": "4 %",
+      "share_2024": "5%",
+      "delta_pts": "-1"
+    },
+    {
+      "rank": "13",
+      "chapter": "Chemical Thermodynamics",
+      "questions": "22",
+      "share_2025": "3.7 %",
+      "share_2024": "5.9%",
+      "delta_pts": "-2.2"
+    },
+    {
+      "rank": "14",
+      "chapter": "Classification of Elements and Periodicity",
+      "questions": "22",
+      "share_2025": "3.7 %",
+      "share_2024": "3.7%",
+      "delta_pts": "0"
+    },
+    {
+      "rank": "15",
+      "chapter": "Purification and Characterisation of Organic Compounds",
+      "questions": "22",
+      "share_2025": "3.7 %",
+      "share_2024": "3%",
+      "delta_pts": "+0.7"
+    },
+    {
+      "rank": "16",
+      "chapter": "Chemical Kinetics",
+      "questions": "20",
+      "share_2025": "3.4 %",
+      "share_2024": "4.3%",
+      "delta_pts": "-0.9"
+    },
+    {
+      "rank": "17",
+      "chapter": "Organic Compounds Containing Halogens",
+      "questions": "19",
+      "share_2025": "3.2 %",
+      "share_2024": "2.3%",
+      "delta_pts": "+0.9"
+    },
+    {
+      "rank": "18",
+      "chapter": "Biomolecules",
+      "questions": "18",
+      "share_2025": "3 %",
+      "share_2024": "3.7%",
+      "delta_pts": "-0.7"
+    },
+    {
+      "rank": "19",
+      "chapter": "Principles Related to Practical Chemistry",
+      "questions": "16",
+      "share_2025": "2.7 %",
+      "share_2024": "1.8%",
+      "delta_pts": "+0.9"
+    },
+    {
+      "rank": "20",
+      "chapter": "Organic Compounds Containing Nitrogen",
+      "questions": "15",
+      "share_2025": "2.5 %",
+      "share_2024": "4.8%",
+      "delta_pts": "-2.3"
+    }
+  ],
+  "maths": [
+    {
+      "rank": "1",
+      "chapter": "Co-ordinate Geometry",
+      "questions": "92",
+      "share_2025": "15.3 %",
+      "share_2024": "10.1%",
+      "delta_pts": "+5.2"
+    },
+    {
+      "rank": "2",
+      "chapter": "Limit, Continuity and Differentiability",
+      "questions": "72",
+      "share_2025": "12 %",
+      "share_2024": "6.9%",
+      "delta_pts": "+5.1"
+    },
+    {
+      "rank": "3",
+      "chapter": "Integral Calculus",
+      "questions": "67",
+      "share_2025": "11.2 %",
+      "share_2024": "10.6%",
+      "delta_pts": "+0.6"
+    },
+    {
+      "rank": "4",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "questions": "43",
+      "share_2025": "7.2 %",
+      "share_2024": "6.4%",
+      "delta_pts": "+0.8"
+    },
+    {
+      "rank": "5",
+      "chapter": "Sets, Relations and Functions",
+      "questions": "43",
+      "share_2025": "7.2 %",
+      "share_2024": "6.7%",
+      "delta_pts": "+0.5"
+    },
+    {
+      "rank": "6",
+      "chapter": "Matrices and Determinants",
+      "questions": "39",
+      "share_2025": "6.5 %",
+      "share_2024": "6.9%",
+      "delta_pts": "-0.4"
+    },
+    {
+      "rank": "7",
+      "chapter": "Sequence and Series",
+      "questions": "39",
+      "share_2025": "6.5 %",
+      "share_2024": "6.9%",
+      "delta_pts": "-0.4"
+    },
+    {
+      "rank": "8",
+      "chapter": "Statistics and Probability",
+      "questions": "39",
+      "share_2025": "6.5 %",
+      "share_2024": "5.9%",
+      "delta_pts": "+0.6"
+    },
+    {
+      "rank": "9",
+      "chapter": "Vector Algebra",
+      "questions": "38",
+      "share_2025": "6.3 %",
+      "share_2024": "6.3%",
+      "delta_pts": "0"
+    },
+    {
+      "rank": "10",
+      "chapter": "Differential Equations",
+      "questions": "34",
+      "share_2025": "5.7 %",
+      "share_2024": "3.7%",
+      "delta_pts": "+2"
+    },
+    {
+      "rank": "11",
+      "chapter": "Three Dimensional Geometry",
+      "questions": "27",
+      "share_2025": "4.5 %",
+      "share_2024": "9.9%",
+      "delta_pts": "-5.4"
+    },
+    {
+      "rank": "12",
+      "chapter": "Trigonometry",
+      "questions": "27",
+      "share_2025": "4.5 %",
+      "share_2024": "3.6%",
+      "delta_pts": "+0.9"
+    },
+    {
+      "rank": "13",
+      "chapter": "Permutations and Combinations",
+      "questions": "21",
+      "share_2025": "3.5 %",
+      "share_2024": "6.6%",
+      "delta_pts": "-3.1"
+    },
+    {
+      "rank": "14",
+      "chapter": "Binomial Theorem and Its Simple Applications",
+      "questions": "19",
+      "share_2025": "3.2 %",
+      "share_2024": "6%",
+      "delta_pts": "-2.8"
+    }
+  ]
+}

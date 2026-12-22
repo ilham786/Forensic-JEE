@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Forensic JEE — Blind Backtests &amp; 2027 Command Hub · Ilham Farooque</title>
+<meta name="description" content="Forensic JEE: dissecting 7 years of JEE Main exams with SHA-256-locked blind backtests (2025 & 2026) and the interactive 2027 Command Center. Built by Ilham Farooque."/>
+<meta name="author" content="Ilham Farooque"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --bg: #FAF9F5;
+    --bg-elev: #FFFFFF;
+    --bg-soft: #F2F0E8;
+    --ink: #111318;
+    --ink-2: #3A404C;
+    --muted: #626977;
+    --border: rgba(17, 19, 24, 0.11);
+    --border-strong: rgba(17, 19, 24, 0.22);
+    --gold: #9A6700;
+    --gold-bg: #FDF5E3;
+    --gold-border: #E5C878;
+    --phy: #1D4ED8;
+    --phy-bg: #EEF4FF;
+    --chm: #0F766E;
+    --chm-bg: #EBF9F6;
+    --mth: #B45309;
+    --mth-bg: #FEF4E6;
+    --ok: #15803D;
+    --ok-bg: #ECFDF3;
+    --shadow-sm: 0 2px 8px rgba(17, 19, 24, 0.05);
+    --shadow-md: 0 14px 36px rgba(17, 19, 24, 0.08);
+    --shadow-lg: 0 24px 60px rgba(17, 19, 24, 0.12);
+    --wm-ink: rgba(17, 19, 24, 0.028);
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  [data-theme="dark"] {
+    --bg: #07090F;
+    --bg-elev: #101520;
+    --bg-soft: #171D2B;
+    --ink: #F8FAFC;
+    --ink-2: #D2DAE8;
+    --muted: #97A4BA;
+    --border: rgba(255, 255, 255, 0.10);
+    --border-strong: rgba(255, 255, 255, 0.22);
+    --gold: #F0C258;
+    --gold-bg: rgba(240, 194, 88, 0.12);
+    --gold-border: rgba(240, 194, 88, 0.36);
+    --phy: #60A5FA;
+    --phy-bg: rgba(37, 99, 235, 0.18);
+    --chm: #2DD4BF;
+    --chm-bg: rgba(13, 148, 136, 0.18);
+    --mth: #FBBF24;
+    --mth-bg: rgba(217, 119, 6, 0.18);
+    --ok: #4ADE80;
+    --ok-bg: rgba(34, 197, 94, 0.15);
+    --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.40);
+    --shadow-md: 0 18px 46px rgba(0, 0, 0, 0.55);
+    --shadow-lg: 0 28px 72px rgba(0, 0, 0, 0.68);
+    --wm-ink: rgba(255, 255, 255, 0.024);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    transition: background 260ms var(--ease), color 260ms var(--ease);
+  }
+
+  /* Custom browser surfaces */
+  ::selection { background: var(--gold-bg); color: var(--ink); }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 99px; border: 2px solid var(--bg); }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 8px; }
+
+  /* Subtle ambient geometric backdrop */
+  .bg-watermark {
+    position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    overflow: hidden;
+    background-image:
+      radial-gradient(ellipse 75% 45% at 50% -10%, rgba(180, 123, 23, 0.09), transparent 70%),
+      radial-gradient(ellipse 50% 40% at 90% 100%, rgba(29, 78, 216, 0.06), transparent 70%);
+  }
+  .bg-wm-text {
+    position: fixed; right: -4vw; bottom: 8vh;
+    font-family: 'Instrument Serif', serif; font-style: italic;
+    font-size: clamp(72px, 13vw, 190px); line-height: 1;
+    color: var(--wm-ink); pointer-events: none; user-select: none; z-index: 0;
+    letter-spacing: -0.02em; transform: rotate(-6deg);
+    white-space: nowrap;
+  }
+
+  .wrap { max-width: 1220px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+
+  /* ===== TOP NAVIGATION ===== */
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: color-mix(in srgb, var(--bg) 84%, transparent);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-in {
+    max-width: 1220px; margin: 0 auto; padding: 13px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .brand {
+    display: flex; align-items: center; gap: 12px;
+    text-decoration: none; color: inherit;
+  }
+  .brand-mark {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: var(--ink); color: var(--bg);
+    display: grid; place-items: center; flex-shrink: 0;
+    font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700;
+    letter-spacing: -0.04em;
+  }
+  .brand-title { font-weight: 800; font-size: 14.5px; letter-spacing: -0.02em; line-height: 1.15; }
+  .brand-sub { font-size: 11.5px; color: var(--muted); font-weight: 500; }
+
+  .nav-actions { display: flex; align-items: center; gap: 10px; }
+  .nav-link {
+    padding: 7px 12px; border-radius: 9px; font-size: 13px; font-weight: 600;
+    color: var(--ink-2); text-decoration: none;
+    transition: background 180ms ease, color 180ms ease;
+  }
+  .nav-link:hover { background: var(--bg-soft); color: var(--ink); }
+  .theme-btn {
+    width: 38px; height: 38px; border-radius: 10px;
+    border: 1px solid var(--border); background: var(--bg-elev); color: var(--ink);
+    display: grid; place-items: center; cursor: pointer;
+    transition: border-color 180ms ease, transform 180ms var(--ease);
+  }
+  .theme-btn:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+
+  /* ===== COMPACT HEADER ABOVE PORTALS ===== */
+  .hero { padding: 16px 0 12px; }
+  .hero-compact {
+    display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+    gap: 12px;
+  }
+  .hero h1 {
+    margin: 0;
+    font-size: clamp(26px, 3vw, 36px);
+    line-height: 1.06;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .hero h1 em {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-style: italic; font-weight: 400;
+    color: var(--gold); letter-spacing: -0.015em;
+  }
+  .hero-lead {
+    margin: 5px 0 0; max-width: 66ch;
+    font-size: 13.5px; color: var(--ink-2); line-height: 1.45;
+  }
+  .credit-inline {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 7px 13px; border-radius: 999px;
+    background: var(--gold-bg); border: 1px solid var(--gold-border);
+    font-size: 12px; font-weight: 700; color: var(--gold);
+    text-decoration: none; white-space: nowrap;
+    transition: transform 200ms var(--ease);
+  }
+  .credit-inline:hover { transform: translateY(-1px); }
+
+  /* ===== HORIZONTAL COUNTDOWN TIMER STRIP (BELOW PORTALS) ===== */
+  .countdown-strip {
+    margin: 0 0 28px;
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 13px 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 18px;
+  }
+  [data-theme="dark"] .countdown-strip {
+    background: linear-gradient(135deg, #101624 0%, #141C2E 100%);
+    border-color: rgba(255, 255, 255, 0.12);
+  }
+  .cd-info { display: flex; flex-direction: column; gap: 3px; }
+  .cd-title {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 15px; font-weight: 800; color: var(--ink);
+  }
+  .cd-live {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 11.5px; font-weight: 700; color: var(--ok);
+    background: var(--ok-bg); padding: 3px 9px; border-radius: 999px;
+  }
+  .cd-dot {
+    width: 7px; height: 7px; border-radius: 50%; background: var(--ok);
+    animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+  .cd-sub { font-size: 12.5px; color: var(--muted); font-weight: 500; }
+  .cd-timer {
+    display: flex; align-items: center; gap: 8px;
+    font-variant-numeric: tabular-nums;
+  }
+  .cd-unit {
+    min-width: 68px;
+    background: var(--bg-soft); border: 1px solid var(--border);
+    border-radius: 11px; padding: 9px 10px; text-align: center;
+  }
+  .cd-num {
+    font-family: 'JetBrains Mono', monospace; font-size: 23px; font-weight: 700;
+    color: var(--ink); line-height: 1.08;
+  }
+  .cd-lbl { font-size: 10px; font-weight: 700; color: var(--muted); margin-top: 2px; letter-spacing: 0.06em; }
+
+  /* ===== THREE PRIMARY PORTAL BUTTONS (EXACT ORDER: 1=2027, 2=2026, 3=2025) ===== */
+  .portals { padding: 4px 0 22px; }
+  .portals-grid {
+    display: grid;
+    grid-template-columns: 1.32fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 16px;
+  }
+
+  .portal {
+    position: relative;
+    display: flex; flex-direction: column; justify-content: space-between;
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 19px 22px;
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    transition: transform 280ms var(--ease), box-shadow 280ms var(--ease), border-color 280ms ease;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+  }
+  .portal::before {
+    content: "";
+    position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), var(--spot, rgba(29,78,216,0.08)), transparent 65%);
+    opacity: 0; transition: opacity 280ms ease;
+  }
+  .portal:hover::before { opacity: 1; }
+  .portal:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--accent-line, var(--border-strong));
+  }
+
+  /* Featured #1 Portal: JEE 2027 Predicted Paper */
+  .portal-2027 {
+    grid-row: 1 / 3;
+    --accent-line: color-mix(in srgb, var(--phy) 50%, transparent);
+    --spot: rgba(29, 78, 216, 0.12);
+    background: linear-gradient(155deg, var(--bg-elev) 0%, color-mix(in srgb, var(--phy-bg) 52%, var(--bg-elev)) 100%);
+    padding: 24px 26px;
+  }
+  [data-theme="dark"] .portal-2027 {
+    background: linear-gradient(155deg, #111A2E 0%, #132547 100%);
+    border-color: rgba(96, 165, 250, 0.28);
+  }
+  [data-theme="dark"] .portal-2026 {
+    background: linear-gradient(155deg, #111622 0%, #1E1914 100%);
+    border-color: rgba(251, 191, 36, 0.22);
+  }
+  [data-theme="dark"] .portal-2025 {
+    background: linear-gradient(155deg, #111622 0%, #102022 100%);
+    border-color: rgba(45, 212, 191, 0.22);
+  }
+  .portal-2025 {
+    --accent-line: color-mix(in srgb, var(--chm) 50%, transparent);
+    --spot: rgba(15, 118, 110, 0.11);
+  }
+  .portal-2026 {
+    --accent-line: color-mix(in srgb, var(--mth) 55%, transparent);
+    --spot: rgba(180, 83, 9, 0.11);
+  }
+
+  .p-top {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    margin-bottom: 10px;
+  }
+  .p-icon {
+    width: 40px; height: 40px; border-radius: 11px;
+    display: grid; place-items: center; flex-shrink: 0;
+  }
+  .portal-2027 .p-icon { background: var(--phy); color: #FFFFFF; width: 46px; height: 46px; border-radius: 12px; }
+  .portal-2025 .p-icon { background: var(--chm-bg); color: var(--chm); }
+  .portal-2026 .p-icon { background: var(--mth-bg); color: var(--mth); }
+
+  .p-key {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700;
+    color: var(--muted); background: var(--bg-soft); border: 1px solid var(--border);
+    padding: 4px 9px; border-radius: 7px;
+  }
+  .p-key kbd {
+    font-family: inherit; color: var(--ink); font-weight: 700;
+  }
+
+  .portal-2027 h2 {
+    margin: 0; font-size: clamp(28px, 3vw, 38px); line-height: 1.08;
+    letter-spacing: -0.03em; font-weight: 800;
+  }
+  .portal h2 {
+    margin: 0; font-size: 23px; line-height: 1.15;
+    letter-spacing: -0.025em; font-weight: 800;
+  }
+  .portal-2027 h2 { font-size: clamp(29px, 3.1vw, 40px); }
+
+  .p-desc {
+    margin: 7px 0 0; font-size: 13.5px; color: var(--ink-2); max-width: 50ch; line-height: 1.48;
+  }
+  .portal-2027 .p-desc { font-size: 14.5px; }
+
+  .p-metrics {
+    display: flex; flex-wrap: wrap; gap: 18px; margin: 12px 0 0;
+    padding-top: 11px; border-top: 1px solid var(--border);
+    font-variant-numeric: tabular-nums;
+  }
+  .pm-item strong {
+    display: block; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1;
+  }
+  .portal-2027 .pm-item strong { font-size: 24px; color: var(--phy); }
+  .portal-2025 .pm-item strong { color: var(--chm); }
+  .portal-2026 .pm-item strong { color: var(--mth); }
+  .pm-item span { font-size: 11px; color: var(--muted); font-weight: 600; }
+
+  .p-actions {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    margin-top: 14px; position: relative; z-index: 2;
+  }
+  .btn-main {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 18px; border-radius: 11px;
+    font-size: 13.5px; font-weight: 700; text-decoration: none;
+    transition: transform 180ms var(--ease), filter 180ms ease;
+    cursor: pointer; border: 0;
+  }
+  .btn-main:hover { transform: translateY(-1px); filter: brightness(1.06); }
+  .portal-2027 .btn-main {
+    background: var(--phy); color: #FFFFFF; padding: 13px 22px; font-size: 14.5px;
+    box-shadow: 0 8px 20px rgba(29, 78, 216, 0.28);
+  }
+  .portal-2025 .btn-main { background: var(--chm); color: #FFFFFF; }
+  .portal-2026 .btn-main { background: var(--mth); color: #FFFFFF; }
+  [data-theme="dark"] .portal-2027 .btn-main { background: #2563EB; color: #FFFFFF; }
+  [data-theme="dark"] .portal-2025 .btn-main { background: #0F766E; color: #FFFFFF; }
+  [data-theme="dark"] .portal-2026 .btn-main { background: #B45309; color: #FFFFFF; }
+  .subj-strip {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+    margin-top: 14px;
+  }
+  .subj-chip {
+    background: color-mix(in srgb, var(--bg-elev) 78%, transparent);
+    border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
+  }
+  .subj-chip strong { display: block; font-size: 13px; font-weight: 800; }
+  .subj-chip span { font-size: 11.5px; color: var(--muted); font-weight: 600; display: block; margin-top: 2px; }
+  .subj-chip.s-phy strong { color: var(--phy); }
+  .subj-chip.s-chm strong { color: var(--chm); }
+  .subj-chip.s-mth strong { color: var(--mth); }
+  .p-sub-links {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; position: relative; z-index: 2;
+  }
+  .btn-main svg { transition: transform 200ms var(--ease); }
+  .portal:hover .btn-main svg { transform: translateX(3px); }
+
+  .btn-ghost {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 9px 13px; border-radius: 10px;
+    background: var(--bg-elev); color: var(--ink);
+    border: 1px solid var(--border);
+    font-size: 12.5px; font-weight: 600; text-decoration: none;
+    transition: border-color 180ms ease, background 180ms ease;
+  }
+  .btn-ghost:hover { border-color: var(--border-strong); background: var(--bg-soft); }
+
+  /* ===== SECTION HEADER ===== */
+  .sec { padding: 40px 0; border-top: 1px solid var(--border); }
+  .sec-head {
+    display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between;
+    gap: 16px; margin-bottom: 24px;
+  }
+  .sec-head h2 {
+    margin: 0; font-size: clamp(24px, 3vw, 32px); letter-spacing: -0.025em; font-weight: 800;
+  }
+  .sec-head p { margin: 6px 0 0; font-size: 14.5px; color: var(--muted); max-width: 58ch; }
+
+  /* ===== INTERACTIVE TRAJECTORY PANEL ===== */
+  .seg {
+    display: inline-flex; padding: 4px; border-radius: 11px;
+    background: var(--bg-soft); border: 1px solid var(--border); gap: 3px;
+  }
+  .seg button {
+    border: 0; background: transparent; color: var(--ink-2);
+    padding: 7px 13px; border-radius: 8px;
+    font-family: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    transition: background 180ms ease, color 180ms ease;
+  }
+  .seg button.active { background: var(--bg-elev); color: var(--ink); box-shadow: var(--shadow-sm); }
+
+  .traj-panel {
+    background: var(--bg-elev); border: 1px solid var(--border);
+    border-radius: 16px; padding: 26px; box-shadow: var(--shadow-sm);
+    display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 28px; align-items: center;
+  }
+  .bar-list { display: flex; flex-direction: column; gap: 18px; }
+  .bar-row-head {
+    display: flex; justify-content: space-between; align-items: baseline;
+    margin-bottom: 7px; font-size: 13.5px;
+  }
+  .bar-row-head strong { font-weight: 700; color: var(--ink); }
+  .bar-row-head span {
+    font-family: 'JetBrains Mono', monospace; font-weight: 700; color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .bar-track {
+    height: 14px; border-radius: 99px; background: var(--bg-soft); overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%; border-radius: 99px; width: 0%;
+    transition: width 650ms var(--ease);
+  }
+  .bar-note { font-size: 12px; color: var(--muted); margin-top: 5px; }
+
+  .traj-callout {
+    background: var(--bg-soft); border-radius: 14px; padding: 20px;
+    border: 1px solid var(--border);
+  }
+  .traj-callout strong {
+    display: block; font-family: 'JetBrains Mono', monospace;
+    font-size: 32px; font-weight: 700; letter-spacing: -0.03em; color: var(--ink);
+  }
+  .traj-callout p { margin: 8px 0 0; font-size: 13.5px; color: var(--ink-2); line-height: 1.55; }
+
+  /* ===== PDF VAULT ===== */
+  .pdf-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px;
+  }
+  .pdf-card {
+    display: flex; flex-direction: column; justify-content: space-between;
+    background: var(--bg-elev); border: 1px solid var(--border);
+    border-radius: 14px; padding: 18px 20px;
+    text-decoration: none; color: inherit;
+    transition: transform 220ms var(--ease), border-color 200ms ease, box-shadow 220ms ease;
+  }
+  .pdf-card:hover { transform: translateY(-2px); border-color: var(--border-strong); box-shadow: var(--shadow-md); }
+  .pdf-top { display: flex; align-items: start; justify-content: space-between; gap: 12px; }
+  .pdf-ico {
+    width: 36px; height: 36px; border-radius: 9px;
+    display: grid; place-items: center; flex-shrink: 0;
+    background: var(--bg-soft); color: var(--ink);
+  }
+  .pdf-tag {
+    font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 700;
+    padding: 3px 8px; border-radius: 6px; background: var(--bg-soft); color: var(--ink-2);
+  }
+  .pdf-card h3 { margin: 12px 0 4px; font-size: 15px; font-weight: 700; line-height: 1.3; }
+  .pdf-card p { margin: 0; font-size: 12.8px; color: var(--muted); line-height: 1.5; }
+  .pdf-foot {
+    margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 11.5px; font-weight: 600; color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .pdf-foot span:last-child { color: var(--phy); font-weight: 700; }
+
+  /* ===== SHA-256 VERIFICATION LEDGER ===== */
+  .ledger-toggle {
+    width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    background: var(--bg-elev); border: 1px solid var(--border); border-radius: 14px;
+    padding: 18px 22px; color: var(--ink); font-family: inherit;
+    font-size: 15px; font-weight: 700; cursor: pointer;
+    transition: border-color 180ms ease;
+  }
+  .ledger-toggle:hover { border-color: var(--border-strong); }
+  .ledger-toggle svg.chev { transition: transform 250ms var(--ease); }
+  .ledger-toggle[aria-expanded="true"] svg.chev { transform: rotate(180deg); }
+  .ledger-body {
+    display: none; margin-top: 12px;
+    background: var(--bg-elev); border: 1px solid var(--border); border-radius: 14px;
+    overflow: hidden;
+  }
+  .ledger-body.open { display: block; }
+  .hash-row {
+    display: grid; grid-template-columns: 185px 1fr auto; gap: 14px; align-items: center;
+    padding: 14px 20px; border-bottom: 1px solid var(--border); font-size: 13px;
+  }
+  .hash-row:last-child { border-bottom: 0; }
+  .hash-code {
+    font-family: 'JetBrains Mono', monospace; font-size: 11.5px;
+    color: var(--ok); word-break: break-all;
+  }
+  .copy-btn {
+    border: 1px solid var(--border); background: var(--bg-soft); color: var(--ink);
+    padding: 6px 11px; border-radius: 8px; font-family: inherit;
+    font-size: 11.5px; font-weight: 700; cursor: pointer;
+    transition: background 150ms ease;
+  }
+  .copy-btn:hover { background: var(--bg-elev); }
+
+  /* ===== DEVELOPER CREDIT SIGNATURE (ILHAM FAROOQUE) ===== */
+  .creator {
+    padding: 46px 0 36px;
+  }
+  .creator-card {
+    position: relative; overflow: hidden;
+    background: var(--ink); color: var(--bg);
+    border-radius: 20px; padding: 38px 40px;
+    display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center;
+    box-shadow: var(--shadow-lg);
+  }
+  [data-theme="dark"] .creator-card {
+    background: linear-gradient(135deg, #161C29 0%, #1F2636 100%);
+    color: #F4F3EE;
+    border: 1px solid var(--border-strong);
+  }
+  .creator-monogram {
+    width: 74px; height: 74px; border-radius: 18px;
+    background: linear-gradient(135deg, #D4A136 0%, #9A6700 100%);
+    color: #FFFFFF;
+    display: grid; place-items: center;
+    font-family: 'Instrument Serif', serif; font-size: 36px; font-style: italic;
+    font-weight: 400; letter-spacing: -0.02em;
+    flex-shrink: 0;
+    box-shadow: 0 10px 26px rgba(180, 123, 23, 0.35);
+  }
+  .creator-info h3 {
+    margin: 0; font-size: clamp(24px, 3vw, 32px); font-weight: 800; letter-spacing: -0.025em;
+  }
+  .creator-info h3 em {
+    font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400;
+    color: #E4B752;
+  }
+  .creator-info p {
+    margin: 6px 0 0; font-size: 14px; color: color-mix(in srgb, currentColor 76%, transparent);
+    max-width: 56ch;
+  }
+  .creator-badges {
+    display: flex; flex-direction: column; gap: 8px; align-items: flex-end;
+    font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 600;
+  }
+  .c-pill {
+    padding: 6px 12px; border-radius: 999px;
+    background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.18);
+    white-space: nowrap;
+  }
+
+  footer.site-foot {
+    padding: 20px 0 40px; border-top: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 12px; font-size: 12.5px; color: var(--muted);
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed; bottom: 24px; right: 24px; z-index: 100;
+    background: var(--ink); color: var(--bg);
+    padding: 11px 16px; border-radius: 10px;
+    font-size: 13px; font-weight: 600;
+    box-shadow: var(--shadow-lg);
+    opacity: 0; transform: translateY(10px); pointer-events: none;
+    transition: opacity 220ms ease, transform 220ms var(--ease);
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+
+  /* Entry motion */
+  .reveal {
+    opacity: 1; transform: translateY(0);
+    transition: opacity 550ms var(--ease), transform 550ms var(--ease);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .js-ready .reveal.wait { opacity: 0; transform: translateY(16px); }
+  }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    .hero-grid, .portals-grid, .traj-panel, .creator-card {
+      grid-template-columns: 1fr;
+    }
+    .portal-2027 { grid-row: auto; }
+    .subj-strip { grid-template-columns: 1fr; }
+    .creator-badges { align-items: flex-start; flex-direction: row; flex-wrap: wrap; }
+    .hash-row { grid-template-columns: 1fr; gap: 6px; }
+  }
+  @media (max-width: 600px) {
+    .wrap, .topbar-in { padding-left: 16px; padding-right: 16px; }
+    .nav-link { display: none; }
+    .portal, .portal-2027 { padding: 22px; }
+    .creator-card { padding: 26px 22px; }
+    .cd-num { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="bg-watermark" aria-hidden="true"></div>
+<div class="bg-wm-text" aria-hidden="true">Ilham Farooque</div>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top">
+      <div class="brand-mark">FJ</div>
+      <div>
+        <div class="brand-title">Forensic JEE</div>
+        <div class="brand-sub">Dissecting Exams &middot; By Ilham Farooque</div>
+      </div>
+    </a>
+    <div class="nav-actions">
+      <a class="nav-link" href="#portals">Portals</a>
+      <a class="nav-link" href="#analytics">Progress</a>
+      <a class="nav-link" href="#pdfs">PDF Vault</a>
+      <a class="nav-link" href="#creator">Developer</a>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <section class="hero reveal">
+    <div class="hero-compact">
+      <div>
+        <h1><em>Forensic JEE</em> &mdash; Choose Your Portal</h1>
+        <p class="hero-lead">Dissecting <strong>11,013 real JEE Main questions</strong> across 7 years. Open the <strong>2027 Command Center</strong>, <strong>2026 Backtest</strong>, or <strong>2025 Backtest</strong> below.</p>
+      </div>
+      <a class="credit-inline" href="#creator">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+        Created &amp; Developed by Ilham Farooque
+      </a>
+    </div>
+  </section>
+
+  <!-- 3 PRIMARY PORTAL BUTTONS FIRST (1 = 2027 COMMAND CENTER, 2 = 2026 BACKTEST, 3 = 2025 BACKTEST) -->
+  <section id="portals" class="portals">
+    <div class="portals-grid">
+
+      <!-- PORTAL 1: 2027 COMMAND CENTER -->
+      <div class="portal portal-2027 reveal" data-href="JEE_2027_Command_Center/index.html" role="link" tabindex="0" aria-label="Open 2027 Command Center (Press 1)">
+        <div>
+          <div class="p-top">
+            <div class="p-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <div class="p-key">Press <kbd>1</kbd></div>
+          </div>
+          <h2>2027 Command Center</h2>
+          <p class="p-desc">
+            Flagship <strong>JEE Main 2027 Predicted Paper</strong> with an interactive 75-question CBT Simulator, Study Mode, 54-unit priority matrix, 28-day sprint roadmap, Trend Lab, and Trap Vault.
+          </p>
+          <div class="p-metrics">
+            <div class="pm-item"><strong>75 Qs</strong><span>20 MCQ + 5 NVQ / subj</span></div>
+            <div class="pm-item"><strong>54 / 54</strong><span>Official NTA units</span></div>
+            <div class="pm-item"><strong>11,013</strong><span>Empirical Qs studied</span></div>
+          </div>
+          <div class="subj-strip">
+            <div class="subj-chip s-phy"><strong>Physics · 25 Qs</strong><span>20 units · Optics #1</span></div>
+            <div class="subj-chip s-chm"><strong>Chemistry · 25 Qs</strong><span>20 units · Coord #1</span></div>
+            <div class="subj-chip s-mth"><strong>Maths · 25 Qs</strong><span>14 units · Co-ord #1</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="p-actions">
+            <a class="btn-main" href="JEE_2027_Command_Center/index.html">
+              Open 2027 Command Center
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+          <div class="p-sub-links">
+            <a class="btn-ghost" href="JEE_Main_2027_Predicted_Paper_Question_Only.pdf" target="_blank" rel="noopener">Question Paper PDF</a>
+            <a class="btn-ghost" href="JEE_Main_2027_Predicted_Paper_With_Solutions.pdf" target="_blank" rel="noopener">With Solutions PDF</a>
+            <a class="btn-ghost" href="JEE_Main_2027_Ultimate_Study_Roadmap.pdf" target="_blank" rel="noopener">Study Roadmap PDF</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PORTAL 2: 2026 BACKTEST -->
+      <div class="portal portal-2026 reveal" data-href="JEE_Backtest_2026_v2/report/JEE_2026_v2_Backtest_Dashboard.html" role="link" tabindex="0" aria-label="Open 2026 Backtest (Press 2)">
+        <div>
+          <div class="p-top">
+            <div class="p-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+            </div>
+            <div class="p-key">Press <kbd>2</kbd></div>
+          </div>
+          <h2>2026 Backtest</h2>
+          <p class="p-desc">
+            Round 2 pendulum-aware audit: predicted from <strong>2020–2025</strong> with zero 2026 access and graded across <strong>3 actual April 2026 shifts (225 Qs)</strong> plus the 1,425-Q census.
+          </p>
+          <div class="p-metrics">
+            <div class="pm-item"><strong>76.0%</strong><span>Chapter hit (171/225)</span></div>
+            <div class="pm-item"><strong>88.5%</strong><span>Swing direction ok</span></div>
+            <div class="pm-item"><strong>+1.3 pts</strong><span>Gain vs Round 1</span></div>
+          </div>
+        </div>
+        <div class="p-actions">
+          <a class="btn-main" href="JEE_Backtest_2026_v2/report/JEE_2026_v2_Backtest_Dashboard.html">
+            Open 2026 Backtest
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a class="btn-ghost" href="JEE_Main_2026_Predicted_Paper_v2.pdf" target="_blank" rel="noopener">2026 v2 PDF</a>
+        </div>
+      </div>
+
+      <!-- PORTAL 3: 2025 BACKTEST -->
+      <div class="portal portal-2025 reveal" data-href="JEE_Backtest_2020_2025/report/JEE_2025_Blind_Backtest_Report.html" role="link" tabindex="0" aria-label="Open 2025 Backtest (Press 3)">
+        <div>
+          <div class="p-top">
+            <div class="p-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+            </div>
+            <div class="p-key">Press <kbd>3</kbd></div>
+          </div>
+          <h2>2025 Backtest</h2>
+          <p class="p-desc">
+            Round 1 honest blind test: predicted strictly from <strong>2020–2024</strong> (109 shifts / 7,917 Qs) and graded side-by-side against <strong>150 real 22 Jan 2025 questions</strong> plus 1,671 census Qs.
+          </p>
+          <div class="p-metrics">
+            <div class="pm-item"><strong>74.7%</strong><span>Chapter hit (112/150)</span></div>
+            <div class="pm-item"><strong>33.3%</strong><span>Exact archetype hit</span></div>
+            <div class="pm-item"><strong>0.934</strong><span>Maths trend score</span></div>
+          </div>
+        </div>
+        <div class="p-actions">
+          <a class="btn-main" href="JEE_Backtest_2020_2025/report/JEE_2025_Blind_Backtest_Report.html">
+            Open 2025 Backtest
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a class="btn-ghost" href="JEE_Main_2025_Blind_Backtest_Report.pdf" target="_blank" rel="noopener">2025 PDF</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LIVE COUNTDOWN TIMER DIRECTLY BELOW THE 3 PORTALS -->
+  <aside class="countdown-strip reveal" aria-label="JEE Main 2027 Session 1 Countdown">
+    <div class="cd-info">
+      <div class="cd-title">
+        JEE Main 2027 · Session 1 Countdown
+        <span class="cd-live"><span class="cd-dot"></span>Jan 20, 2027</span>
+      </div>
+      <div class="cd-sub">3 SHA-256 locked papers &middot; 54 / 54 NTA units covered &middot; Session 2 closes Feb 3, 2027</div>
+    </div>
+    <div class="cd-timer" id="cdTimer">
+      <div class="cd-unit"><div class="cd-num" id="cdD">--</div><div class="cd-lbl">DAYS</div></div>
+      <div class="cd-unit"><div class="cd-num" id="cdH">--</div><div class="cd-lbl">HOURS</div></div>
+      <div class="cd-unit"><div class="cd-num" id="cdM">--</div><div class="cd-lbl">MIN</div></div>
+      <div class="cd-unit"><div class="cd-num" id="cdS">--</div><div class="cd-lbl">SEC</div></div>
+    </div>
+  </aside>
+
+  <!-- INTERACTIVE PROGRESSION COMPARISON -->
+  <section id="analytics" class="sec reveal">
+    <div class="sec-head">
+      <div>
+        <h2>Model Progression Across Every Cycle</h2>
+        <p>Switch metrics below to compare how each blind backtest sharpened the 2027 v3.0 prediction engine.</p>
+      </div>
+      <div class="seg" role="tablist" aria-label="Progression metric selector">
+        <button type="button" class="active" data-metric="chapter">Chapter Hit %</button>
+        <button type="button" data-metric="swing">Swing Accuracy</button>
+        <button type="button" data-metric="corpus">Data Corpus</button>
+      </div>
+    </div>
+
+    <div class="traj-panel">
+      <div class="bar-list" id="barList"></div>
+      <div class="traj-callout" id="trajCallout"></div>
+    </div>
+  </section>
+
+  <!-- UNIFIED PDF LIBRARY -->
+  <section id="pdfs" class="sec reveal">
+    <div class="sec-head">
+      <div>
+        <h2>Complete Print-Ready PDF Library</h2>
+        <p>Every prediction, roadmap, and backtest report in one place — clean pagination, crisp KaTeX math, and subtle <strong>Ilham Farooque</strong> watermarks.</p>
+      </div>
+      <div class="seg" role="tablist" aria-label="PDF library filter">
+        <button type="button" class="active" data-pf="all">All (5)</button>
+        <button type="button" data-pf="2027">2027 Suite</button>
+        <button type="button" data-pf="backtest">Backtests</button>
+      </div>
+    </div>
+    <div class="pdf-grid" id="pdfGrid"></div>
+  </section>
+
+  <!-- CRYPTOGRAPHIC HONESTY LEDGER -->
+  <section class="sec reveal">
+    <button class="ledger-toggle" id="ledgerBtn" type="button" aria-expanded="false" aria-controls="ledgerBody">
+      <span style="display:flex;align-items:center;gap:10px;">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="var(--ok)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        SHA-256 Cryptographic Proof Ledger (Zero Retroactive Edits)
+      </span>
+      <svg class="chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="ledger-body" id="ledgerBody">
+      <div class="hash-row">
+        <div><strong>2025 Round 1 Lock</strong><div style="font-size:11.5px;color:var(--muted);">Frozen before 2025 check</div></div>
+        <div class="hash-code">b187eb955f3bc04707111725631bab0837ba2ecfc9292bafc66ab4509ef87110</div>
+        <button class="copy-btn" type="button" data-copy="b187eb955f3bc04707111725631bab0837ba2ecfc9292bafc66ab4509ef87110">Copy</button>
+      </div>
+      <div class="hash-row">
+        <div><strong>2026 Round 2 Lock</strong><div style="font-size:11.5px;color:var(--muted);">Frozen before 2026 check</div></div>
+        <div class="hash-code">b197347f19c092682c299e9e741045b7250102ea3767c5d400a4dfaf189c5b03</div>
+        <button class="copy-btn" type="button" data-copy="b197347f19c092682c299e9e741045b7250102ea3767c5d400a4dfaf189c5b03">Copy</button>
+      </div>
+      <div class="hash-row">
+        <div><strong>2027 v3.0 Master Lock</strong><div style="font-size:11.5px;color:var(--muted);">7-year empirical paper</div></div>
+        <div class="hash-code">9be1bda7c6558d1f061a0bfd92b995f6c832c205b12f6c336b9ba8f3c33a92ed</div>
+        <button class="copy-btn" type="button" data-copy="9be1bda7c6558d1f061a0bfd92b995f6c832c205b12f6c336b9ba8f3c33a92ed">Copy</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEDICATED DEVELOPER CREDIT -->
+  <section id="creator" class="creator reveal">
+    <div class="creator-card">
+      <div class="creator-monogram" aria-hidden="true">IF</div>
+      <div class="creator-info">
+        <h3>Conceived &amp; Developed by <em>Ilham Farooque</em></h3>
+        <p>
+          Sole architect of this JEE Main Research Hub — integrating 7 years of empirical paper analysis, two SHA-256-locked blind backtests, the interactive 2027 CBT simulator, and the watermarked print-ready PDF suite into one cohesive experience.
+        </p>
+      </div>
+      <div class="creator-badges">
+        <div class="c-pill">Lead Developer · Ilham Farooque</div>
+        <div class="c-pill">Full Research &amp; UI Architecture</div>
+        <div class="c-pill">Watermarked Archive · 2020–2027</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <div>&copy; 2026–2027 <strong>Forensic JEE</strong> by <strong>Ilham Farooque</strong> &middot; All rights reserved.</div>
+    <div>Tip: Press <strong>1</strong> (2027), <strong>2</strong> (2026), or <strong>3</strong> (2025) to jump straight to any portal.</div>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  // Theme persistence
+  const root = document.documentElement;
+  const savedTheme = localStorage.getItem('if_jee_theme');
+  if (savedTheme === 'dark' || savedTheme === 'light') root.setAttribute('data-theme', savedTheme);
+  const iconEl = document.getElementById('themeIcon');
+  const syncThemeIcon = () => {
+    const dk = root.getAttribute('data-theme') === 'dark';
+    iconEl.innerHTML = dk
+      ? '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>'
+      : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+  };
+  syncThemeIcon();
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('if_jee_theme', next);
+    syncThemeIcon();
+  });
+
+  // Live countdown to JEE Main 2027 Session 1 (Jan 20, 2027 09:00 IST)
+  const target = new Date('2027-01-20T09:00:00+05:30').getTime();
+  const pad = n => String(Math.max(0, n)).padStart(2, '0');
+  const tick = () => {
+    const diff = Math.max(0, target - Date.now());
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('cdD').textContent = pad(d);
+    document.getElementById('cdH').textContent = pad(h);
+    document.getElementById('cdM').textContent = pad(m);
+    document.getElementById('cdS').textContent = pad(s);
+  };
+  tick();
+  setInterval(tick, 1000);
+
+  // Portal card click + spotlight cursor glow (without intercepting inner link clicks)
+  document.querySelectorAll('.portal').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+      card.style.setProperty('--my', `${e.clientY - r.top}px`);
+    });
+    card.addEventListener('click', e => {
+      if (e.target.closest('a, button')) return;
+      const href = card.dataset.href;
+      if (href) window.location.href = href;
+    });
+    card.addEventListener('keydown', e => {
+      if ((e.key === 'Enter' || e.key === ' ') && e.target === card) {
+        e.preventDefault();
+        window.location.href = card.dataset.href;
+      }
+    });
+  });
+
+  // Keyboard shortcuts: 1 = 2027 Command Center, 2 = 2026 Backtest, 3 = 2025 Backtest
+  document.addEventListener('keydown', e => {
+    if (e.metaKey || e.ctrlKey || e.altKey || ['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+    if (e.key === '1') window.location.href = 'JEE_2027_Command_Center/index.html';
+    if (e.key === '2') window.location.href = 'JEE_Backtest_2026_v2/report/JEE_2026_v2_Backtest_Dashboard.html';
+    if (e.key === '3') window.location.href = 'JEE_Backtest_2020_2025/report/JEE_2025_Blind_Backtest_Report.html';
+  });
+
+  // Progression interactive switcher
+  const METRICS = {
+    chapter: {
+      headline: '76.0%',
+      summary: 'Up +1.3 percentage points from Round 1 (74.7%) to Round 2 (76.0%), covering 171 of 225 actual April 2026 questions with zero hindsight editing.',
+      bars: [
+        { label: 'Round 1 · JEE 2025 Blind Backtest', val: '74.7%', pct: 74.7, color: 'var(--chm)', note: '112 / 150 real questions (22 Jan 2025 S1 & S2)' },
+        { label: 'Round 2 · JEE 2026 v2.0 Blind Backtest', val: '76.0%', pct: 76.0, color: 'var(--mth)', note: '171 / 225 real questions (3 actual April 2026 shifts)' },
+        { label: 'Round 3 · JEE 2027 v3.0 Coverage Target', val: '54 / 54 Units', pct: 92, color: 'var(--phy)', note: 'Full 7-year damped baseline + blindspot restoration' }
+      ]
+    },
+    swing: {
+      headline: '88.5%',
+      summary: 'In Round 2 (2026), our pendulum-aware model predicted 23 of 26 major year-over-year unit swing directions correctly (Physics 9/9, Chemistry 11/12).',
+      bars: [
+        { label: 'Physics Swing Direction (2025 → 2026)', val: '9 / 9 (100%)', pct: 100, color: 'var(--phy)', note: 'Caught Optics surge & EM Waves rebound' },
+        { label: 'Chemistry Swing Direction (2025 → 2026)', val: '11 / 12 (91.7%)', pct: 91.7, color: 'var(--chm)', note: 'Caught Coordination #1 & p-Block cap' },
+        { label: 'Overall Big-Mover Accuracy (26 Units)', val: '23 / 26 (88.5%)', pct: 88.5, color: 'var(--mth)', note: 'Applied directly into 2027 v3.0 weights' }
+      ]
+    },
+    corpus: {
+      headline: '11,013',
+      summary: 'Every successive edition absorbed all prior real exam data — growing from 7,917 questions in Round 1 to 11,013 empirical questions powering 2027 v3.0.',
+      bars: [
+        { label: '2020–2024 Past Archive (109 Shifts)', val: '7,917 Qs', pct: 72, color: 'var(--chm)', note: 'Baseline training set for Round 1 (2025)' },
+        { label: 'Added 2025 Census + Official Shifts', val: '+1,671 Qs', pct: 87, color: 'var(--mth)', note: 'Expanded training set for Round 2 (2026)' },
+        { label: 'Added 2026 Census + 3 April Shifts', val: '11,013 Total', pct: 100, color: 'var(--phy)', note: 'Complete 7-year engine behind 2027 v3.0' }
+      ]
+    }
+  };
+
+  const renderBars = key => {
+    const d = METRICS[key];
+    document.getElementById('barList').innerHTML = d.bars.map(b => `
+      <div>
+        <div class="bar-row-head"><strong>${b.label}</strong><span>${b.val}</span></div>
+        <div class="bar-track"><div class="bar-fill" style="background:${b.color}" data-w="${b.pct}%"></div></div>
+        <div class="bar-note">${b.note}</div>
+      </div>
+    `).join('');
+    document.getElementById('trajCallout').innerHTML = `<strong>${d.headline}</strong><p>${d.summary}</p>`;
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      document.querySelectorAll('.bar-fill').forEach(el => { el.style.width = el.dataset.w; });
+    }));
+  };
+  renderBars('chapter');
+  document.querySelectorAll('[data-metric]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('[data-metric]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderBars(btn.dataset.metric);
+    });
+  });
+
+  // PDF Vault
+  const PDFS = [
+    { cat: '2027', tag: '2027 MOCK', title: '2027 Predicted Paper (Question Only)', desc: 'Clean 3-hour printable mock with NTA Match-List tables, Rough Work grids, Answer Key & Error Log.', pages: '11 pages · Watermarked', file: 'JEE_Main_2027_Predicted_Paper_Question_Only.pdf', color: 'var(--phy)' },
+    { cat: '2027', tag: '2027 SOLS', title: '2027 Predicted Paper With Solutions', desc: 'All 75 Python-verified step-by-step solutions, Red-Box NTA Traps, and Rotation Watch alternates.', pages: '15 pages · Watermarked', file: 'JEE_Main_2027_Predicted_Paper_With_Solutions.pdf', color: 'var(--phy)' },
+    { cat: '2027', tag: 'ROADMAP', title: '2027 Ultimate Study Roadmap', desc: 'Executive Summary + 54/54 NTA Unit Blueprints + 28-Day Sprint Calendar & 4-Pass CBT Protocol.', pages: '10 pages · Watermarked', file: 'JEE_Main_2027_Ultimate_Study_Roadmap.pdf', color: 'var(--phy)' },
+    { cat: 'backtest', tag: '2026 v2.0', title: '2026 Predicted Paper v2.0 & Key', desc: 'SHA-256 locked Round 2 paper (pendulum-aware) plus all 75 brief Python-verified solutions.', pages: '10 pages · Watermarked', file: 'JEE_Main_2026_Predicted_Paper_v2.pdf', color: 'var(--mth)' },
+    { cat: 'backtest', tag: '2025 R1', title: '2025 Blind Backtest Full Report', desc: 'Plain-English report comparing blind 2025 prediction vs 150 real questions & 1,671-Q census.', pages: '14 pages · Watermarked', file: 'JEE_Main_2025_Blind_Backtest_Report.pdf', color: 'var(--chm)' }
+  ];
+  const renderPdfs = f => {
+    const list = f === 'all' ? PDFS : PDFS.filter(p => p.cat === f);
+    document.getElementById('pdfGrid').innerHTML = list.map(p => `
+      <a class="pdf-card" href="${p.file}" target="_blank" rel="noopener">
+        <div>
+          <div class="pdf-top">
+            <div class="pdf-ico" style="color:${p.color}">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            </div>
+            <span class="pdf-tag">${p.tag}</span>
+          </div>
+          <h3>${p.title}</h3>
+          <p>${p.desc}</p>
+        </div>
+        <div class="pdf-foot"><span>${p.pages}</span><span>Open PDF &rarr;</span></div>
+      </a>
+    `).join('');
+  };
+  renderPdfs('all');
+  document.querySelectorAll('[data-pf]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('[data-pf]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderPdfs(btn.dataset.pf);
+    });
+  });
+
+  // SHA-256 accordion + copy
+  const ledgerBtn = document.getElementById('ledgerBtn');
+  const ledgerBody = document.getElementById('ledgerBody');
+  ledgerBtn.addEventListener('click', () => {
+    const open = ledgerBody.classList.toggle('open');
+    ledgerBtn.setAttribute('aria-expanded', String(open));
+  });
+  const toastEl = document.getElementById('toast');
+  let toastTimer;
+  const showToast = msg => {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+  };
+  document.querySelectorAll('.copy-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(btn.dataset.copy).catch(() => {});
+      showToast('SHA-256 hash copied to clipboard');
+    });
+  });
+})();
+</script>
+</body>
+</html>

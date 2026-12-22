@@ -1,0 +1,1152 @@
+{
+  "meta": {
+    "version": "3.0",
+    "subject": "Chemistry",
+    "exam": "JEE Main 2027",
+    "title": "JEE Main 2027 Chemistry v3.0 Predicted Paper & 20-Unit Study Blueprint",
+    "paper_format": "20 MCQs (Section A) + 5 Compulsory Integer NVQs (Section B)",
+    "total_questions": 25,
+    "mcq_count": 20,
+    "nvq_count": 5,
+    "max_marks": 100,
+    "marking_scheme": "+4 correct, -1 incorrect (MCQ & NVQ)",
+    "target_time_sec": 2435,
+    "target_time_min": 40.6,
+    "option_distribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "difficulty_distribution": {
+      "Easy": 5,
+      "Medium": 18,
+      "Hard": 2
+    },
+    "archetype_distribution": {
+      "Statement I & II": 4,
+      "Single Correct Numerical": 3,
+      "Assertion-Reason": 3,
+      "Match List-I with List-II": 3,
+      "Single Correct Conceptual": 4,
+      "Multi-step Organic Sequence": 3,
+      "Integer Numerical": 5
+    },
+    "branch_distribution": {
+      "Physical Chemistry": 8,
+      "Inorganic Chemistry": 7,
+      "Organic Chemistry": 10
+    },
+    "unit_slot_distribution": {
+      "Coordination Compounds": 2,
+      "Hydrocarbons": 2,
+      "Organic Compounds Containing Oxygen": 2,
+      "Redox Reactions and Electrochemistry": 2,
+      "Some Basic Principles of Organic Chemistry": 2,
+      "Atomic Structure": 1,
+      "Biomolecules": 1,
+      "Chemical Bonding and Molecular Structure": 1,
+      "Chemical Kinetics": 1,
+      "Chemical Thermodynamics": 1,
+      "Classification of Elements and Periodicity": 1,
+      "Equilibrium": 1,
+      "Organic Compounds Containing Halogens": 1,
+      "Organic Compounds Containing Nitrogen": 1,
+      "Principles Related to Practical Chemistry": 1,
+      "Purification and Characterisation of Organic Compounds": 1,
+      "Solutions": 1,
+      "Some Basic Concepts in Chemistry": 1,
+      "d- and f-Block Elements": 1,
+      "p-Block Elements": 1
+    },
+    "total_study_hours": 210,
+    "baseline_sum_pct": 99.98,
+    "lessons_applied": [
+      "Coordination Compounds retained as #1 unit with 2 slots (7.97% v3.0 baseline; 8.4% in 2026).",
+      "Organic Compounds Containing Oxygen retained with 2 slots covering carbonyls (Aldol/Cannizzaro/Fehling's/Iodoform) and ethers/phenols (HI cleavage).",
+      "Hydrocarbons (2 slots), Redox & Electrochemistry (2 slots), and GOC (2 slots) match the top-5 v3.0 baseline units.",
+      "p-Block Elements permanently capped to 1 realistic slot (4.24% baseline vs 9.1% in 2024; 3.8% in 2026) — zero artificial rebound forced.",
+      "Restored Equilibrium (Ksp + pH buffer NVQ), Chemical Kinetics (1st-order gas-phase pressure-time NVQ), Nitrogen Organic/Amines (5.7% in 2026!), and Biomolecules (4.6% rising).",
+      "Zero blindspots: all 20 official NTA Chemistry units receive dedicated paper slots + rotation_watch alternate subtopics."
+    ],
+    "math_verified_in_python": true,
+    "generated_from": [
+      "V3_LESSONS_2020_2026.md",
+      "v3_baseline_2027.json"
+    ]
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "type": "MCQ",
+      "nta_unit": "Classification of Elements and Periodicity",
+      "chapter": "Periodic Classification",
+      "topic": "Electron Gain Enthalpy & Isoelectronic Ionic Radii",
+      "archetype": "Statement I & II",
+      "rotation_watch": "Electron gain enthalpy anomalies ↔ Ionization enthalpy dips (Be > B, N > O, Ga > Al) & Amphoteric oxides",
+      "nta_trap": "Students forget that the smaller 2p subshell of F and O causes inter-electronic repulsion (so Cl > F and S > O in magnitude), or reverse the nuclear-charge pull rule for isoelectronic cations vs anions.",
+      "difficulty": "Easy",
+      "target_time_sec": 70,
+      "question_text": "Given below are two statements:\n\n**Statement I:** The magnitude of negative electron gain enthalpy (energy released when an electron is added to an isolated gaseous atom) follows the order $\\text{Cl} > \\text{F} > \\text{S} > \\text{O}$.\n\n**Statement II:** Among the isoelectronic species $\\text{N}^{3-}$, $\\text{O}^{2-}$, $\\text{F}^{-}$, and $\\text{Na}^{+}$, the ionic radius increases with increase in nuclear charge ($Z$), making $\\text{Na}^{+}$ the largest ion.\n\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "options": {
+        "A": "Both Statement I and Statement II are correct.",
+        "B": "Both Statement I and Statement II are incorrect.",
+        "C": "Statement I is correct but Statement II is incorrect.",
+        "D": "Statement I is incorrect but Statement II is correct."
+      },
+      "correct_answer": "C",
+      "solution": "Standard NCERT electron gain enthalpies ($\\Delta_{eg}H$, in $\\text{kJ mol}^{-1}$) are: $\\text{Cl} = -349$, $\\text{F} = -328$, $\\text{S} = -200$, and $\\text{O} = -141$. Because $2p$-orbitals in $\\text{F}$ and $\\text{O}$ are very compact, the incoming electron experiences greater inter-electronic repulsion than in the larger $3p$-orbitals of $\\text{Cl}$ and $\\text{S}$. Thus, the magnitude order is $\\text{Cl} > \\text{F} > \\text{S} > \\text{O}$, so **Statement I is correct**.\n\nFor isoelectronic species ($10\\,e^-$ each), higher nuclear charge ($Z$) pulls the same electron cloud closer to the nucleus, so ionic radius **decreases** with increasing $Z$: $\\text{N}^{3-} > \\text{O}^{2-} > \\text{F}^{-} > \\text{Na}^{+}$. Thus, $\\text{Na}^{+}$ is the **smallest**, not the largest. **Statement II is incorrect.**\n\nHence, option **(C)** is correct.",
+      "confidence_pct": 88
+    },
+    {
+      "q_no": 2,
+      "type": "MCQ",
+      "nta_unit": "Atomic Structure",
+      "chapter": "Atomic Structure",
+      "topic": "Bohr Model & Hydrogen-Like Spectral Line Ratios",
+      "archetype": "Single Correct Numerical",
+      "rotation_watch": "Rydberg/Bohr spectral ratios ↔ Quantum numbers (radial nodes = n − l − 1, angular nodes = l) & Photoelectric stopping potential",
+      "nta_trap": "Forgetting the Z² = 4 factor for He⁺, inverting λ₁ : λ₂, or substituting n₂ = 3 instead of n₂ = ∞ for the shortest wavelength (series limit).",
+      "difficulty": "Medium",
+      "target_time_sec": 100,
+      "question_text": "Let $\\lambda_1$ be the wavelength of the shortest line in the Balmer series of the $\\text{He}^{+}$ ion ($Z = 2$), and let $\\lambda_2$ be the wavelength of the longest line in the Lyman series of the hydrogen atom ($Z = 1$). The ratio $\\lambda_1 : \\lambda_2$ is:",
+      "options": {
+        "A": "$3 : 4$",
+        "B": "$4 : 3$",
+        "C": "$3 : 16$",
+        "D": "$1 : 3$"
+      },
+      "correct_answer": "A",
+      "solution": "Using the Rydberg formula $\\dfrac{1}{\\lambda} = R Z^2 \\left(\\dfrac{1}{n_1^2} - \\dfrac{1}{n_2^2}\\right)$:\n\n1. Shortest wavelength (highest energy, series limit) in the Balmer series of $\\text{He}^{+}$ ($Z = 2,\\ n_1 = 2,\\ n_2 = \\infty$):\n$$\\frac{1}{\\lambda_1} = R (2^2)\\left(\\frac{1}{2^2} - 0\\right) = R \\implies \\lambda_1 = \\frac{1}{R}$$\n\n2. Longest wavelength (lowest energy, first line) in the Lyman series of $\\text{H}$ ($Z = 1,\\ n_1 = 1,\\ n_2 = 2$):\n$$\\frac{1}{\\lambda_2} = R (1^2)\\left(\\frac{1}{1^2} - \\frac{1}{2^2}\\right) = \\frac{3R}{4} \\implies \\lambda_2 = \\frac{4}{3R}$$\n\nTherefore, $\\dfrac{\\lambda_1}{\\lambda_2} = \\dfrac{1/R}{4/(3R)} = \\dfrac{3}{4}$, i.e., $3 : 4$.\n\nTrap check: option (B) inverts the ratio; option (C) omits $Z^2 = 4$; option (D) uses $n_2 = 3$ instead of $\\infty$. Hence, option **(A)** is correct.",
+      "confidence_pct": 85
+    },
+    {
+      "q_no": 3,
+      "type": "MCQ",
+      "nta_unit": "Chemical Bonding and Molecular Structure",
+      "chapter": "Chemical Bonding",
+      "topic": "Molecular Orbital Theory (s–p Mixing, Bond Order & Paramagnetism)",
+      "archetype": "Assertion-Reason",
+      "rotation_watch": "MOT bond order & s–p mixing ↔ VSEPR shapes (SF₄, ClF₃, XeF₄) & Dipole moment (NH₃ vs NF₃)",
+      "nta_trap": "Assuming any true MOT statement about O₂ explains its paramagnetism: σ2p_z falling below π2p does NOT change filling of π*2p orbitals, which causes paramagnetism.",
+      "difficulty": "Hard",
+      "target_time_sec": 95,
+      "question_text": "Given below are two statements: one is labelled as **Assertion (A)** and the other is labelled as **Reason (R)**.\n\n**Assertion (A):** $\\text{O}_2$ is paramagnetic with a bond order of $2$, whereas $\\text{N}_2$ is diamagnetic with a bond order of $3$.\n\n**Reason (R):** In $\\text{O}_2$, $2s$–$2p$ orbital mixing is negligible due to the larger energy gap between $2s$ and $2p$ orbitals, so the $\\sigma 2p_z$ molecular orbital lies lower in energy than the degenerate $\\pi 2p_x$ and $\\pi 2p_y$ molecular orbitals.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "(A) is false but (R) is true."
+      },
+      "correct_answer": "B",
+      "solution": "Evaluating both statements carefully:\n\n- **Assertion (A) is true:** $\\text{N}_2$ ($14\\,e^-$) has configuration $\\sigma 1s^2\\,\\sigma^*1s^2\\,\\sigma 2s^2\\,\\sigma^*2s^2\\,(\\pi 2p_x^2 = \\pi 2p_y^2)\\,\\sigma 2p_z^2$, all paired (diamagnetic), $\\text{BO} = \\frac{10 - 4}{2} = 3$. $\\text{O}_2$ ($16\\,e^-$) has configuration $\\sigma 1s^2\\,\\sigma^*1s^2\\,\\sigma 2s^2\\,\\sigma^*2s^2\\,\\sigma 2p_z^2\\,(\\pi 2p_x^2 = \\pi 2p_y^2)\\,(\\pi^* 2p_x^1 = \\pi^* 2p_y^1)$, with $2$ unpaired electrons (paramagnetic) and $\\text{BO} = \\frac{10 - 6}{2} = 2$.\n\n- **Reason (R) is true:** Because oxygen has a higher effective nuclear charge, the $2s$–$2p$ energy gap is larger in $\\text{O}_2$ (and $\\text{F}_2$), suppressing $s$–$p$ mixing and placing $\\sigma 2p_z$ below $\\pi 2p_x, \\pi 2p_y$.\n\n- **Linkage check:** (R) does **NOT** explain (A). In $\\text{O}_2$ and $\\text{N}_2$, all three bonding $2p$ MOs ($\\sigma 2p_z, \\pi 2p_x, \\pi 2p_y$) are completely filled with $6$ electrons regardless of their relative ordering! The paramagnetism of $\\text{O}_2$ arises from the two unpaired electrons occupying the degenerate antibonding $\\pi^* 2p_x$ and $\\pi^* 2p_y$ orbitals (Hund's rule), and the bond order difference arises simply from $2$ extra electrons in antibonding $\\pi^*$ orbitals.\n\nHence, option **(B)** is correct.",
+      "confidence_pct": 89
+    },
+    {
+      "q_no": 4,
+      "type": "MCQ",
+      "nta_unit": "Coordination Compounds",
+      "chapter": "Coordination Compounds",
+      "topic": "VBT Hybridization, Geometry & Spin-Only Magnetic Moment",
+      "archetype": "Match List-I with List-II",
+      "rotation_watch": "VBT hybridization & μ ↔ CFT spectrochemical series (Δₒ vs P) & CFSE calculation",
+      "nta_trap": "Confusing tetrahedral [Ni(CO)₄] (sp³, 0 BM) with square-planar [Ni(CN)₄]²⁻ (dsp², 0 BM), or mixing up high-spin [CoF₆]³⁻ (d⁶, n = 4) with low-spin [Fe(CN)₆]³⁻ (d⁵, n = 1).",
+      "difficulty": "Medium",
+      "target_time_sec": 100,
+      "question_text": "Match **List-I** (Complex species) with **List-II** (Hybridization of central metal atom/ion and spin-only magnetic moment $\\mu$):\n\n| List-I | List-II |\n| :--- | :--- |\n| (A) $[\\text{Ni(CO)}_4]$ | (I) $d^2sp^3,\\ \\sqrt{3}\\text{ BM}$ |\n| (B) $[\\text{Ni(CN)}_4]^{2-}$ | (II) $sp^3,\\ 0\\text{ BM}$ |\n| (C) $[\\text{CoF}_6]^{3-}$ | (III) $sp^3d^2,\\ \\sqrt{24}\\text{ BM}$ |\n| (D) $[\\text{Fe(CN)}_6]^{3-}$ | (IV) $dsp^2,\\ 0\\text{ BM}$ |\n\nChoose the correct answer from the options given below:",
+      "options": {
+        "A": "A-IV, B-II, C-III, D-I",
+        "B": "A-II, B-IV, C-I, D-III",
+        "C": "A-II, B-I, C-III, D-IV",
+        "D": "A-II, B-IV, C-III, D-I"
+      },
+      "correct_answer": "D",
+      "solution": "Evaluating oxidation state, $d$-electron count, ligand field strength, and $\\mu = \\sqrt{n(n+2)}\\text{ BM}$:\n\n- **(A) $[\\text{Ni(CO)}_4]$:** $\\text{Ni}(0)$ is $3d^8 4s^2$. Strong-field $\\text{CO}$ pushes the two $4s$ electrons into $3d$ to give $3d^{10}$ (all paired, $n = 0$, $\\mu = 0\\text{ BM}$). Empty $4s$ and $4p$ orbitals form **$sp^3$** tetrahedral hybrids → **(II)**.\n- **(B) $[\\text{Ni(CN)}_4]^{2-}$:** $\\text{Ni}^{2+}$ is $3d^8$. Strong-field $\\text{CN}^{-}$ pairs all $8$ electrons in four $3d$ orbitals ($n = 0$, $\\mu = 0\\text{ BM}$), freeing one $3d$ orbital for **$dsp^2$** square-planar hybridization → **(IV)**.\n- **(C) $[\\text{CoF}_6]^{3-}$:** $\\text{Co}^{3+}$ is $3d^6$. Weak-field $\\text{F}^{-}$ forms an outer-orbital high-spin complex ($t_{2g}^4 e_g^2$, $n = 4$). Hybridization is **$sp^3d^2$** and $\\mu = \\sqrt{4(6)} = \\sqrt{24}\\text{ BM}$ ($\\approx 4.90\\text{ BM}$) → **(III)**.\n- **(D) $[\\text{Fe(CN)}_6]^{3-}$:** $\\text{Fe}^{3+}$ is $3d^5$. Strong-field $\\text{CN}^{-}$ forms an inner-orbital low-spin complex ($t_{2g}^5 e_g^0$, $n = 1$). Hybridization is **$d^2sp^3$** and $\\mu = \\sqrt{1(3)} = \\sqrt{3}\\text{ BM}$ ($\\approx 1.73\\text{ BM}$) → **(I)**.\n\nThus: **A-II, B-IV, C-III, D-I**. Option **(D)** is correct.",
+      "confidence_pct": 94
+    },
+    {
+      "q_no": 5,
+      "type": "MCQ",
+      "nta_unit": "Coordination Compounds",
+      "chapter": "Coordination Compounds",
+      "topic": "Metal Carbonyl Synergic Bonding & Strong-Field CFT Configurations",
+      "archetype": "Statement I & II",
+      "rotation_watch": "Synergic π-back bonding & d⁴ CFT ↔ Geometrical/optical isomerism ([M(AA)₂B₂], [MA₃B₃] fac/mer) & Linkage/ionization isomerism",
+      "nta_trap": "Reversing M→CO back-bonding effect (thinking C–O gets stronger) or miscounting unpaired electrons in t₂g⁴ e_g⁰ as 0 or 4 instead of 2.",
+      "difficulty": "Medium",
+      "target_time_sec": 85,
+      "question_text": "Given below are two statements:\n\n**Statement I:** In $[\\text{Fe(CO)}_5]$, the $\\text{Fe}-\\text{C}$ bond acquires partial double-bond character while the $\\text{C}-\\text{O}$ bond becomes weaker compared to free $\\text{CO}$, due to synergic $\\pi$-back donation from filled metal $d$-orbitals into vacant $\\pi^*$ antibonding orbitals of $\\text{CO}$.\n\n**Statement II:** For an octahedral $d^4$ complex with strong-field ligands ($\\Delta_o > P$, where $P$ is the pairing energy), the ground-state electronic configuration is $t_{2g}^4 e_g^0$, leaving **two** unpaired electrons (paramagnetic).\n\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "options": {
+        "A": "Both Statement I and Statement II are correct.",
+        "B": "Both Statement I and Statement II are incorrect.",
+        "C": "Statement I is correct but Statement II is incorrect.",
+        "D": "Statement I is incorrect but Statement II is correct."
+      },
+      "correct_answer": "A",
+      "solution": "- **Statement I is correct:** In metal carbonyls like $[\\text{Fe(CO)}_5]$, the $\\text{M}\\leftarrow\\text{C}$ $\\sigma$-bond is formed by donation of the lone pair on carbonyl carbon into a vacant metal orbital, while the $\\text{M}\\rightarrow\\text{CO}$ $\\pi$-bond forms via back-donation from a filled metal $d$-orbital into an empty antibonding $\\pi^*$ orbital of $\\text{CO}$. This synergic effect strengthens the $\\text{Fe}-\\text{C}$ bond (increases bond order) and weakens the $\\text{C}-\\text{O}$ bond (decreases bond order; longer bond length).\n\n- **Statement II is correct:** When $\\Delta_o > P$, the fourth electron pairs in the lower-energy $t_{2g}$ set rather than entering the higher-energy $e_g$ set. So the configuration is $t_{2g}^4 e_g^0$ (CFSE $= 4(-0.4\\Delta_o) = -1.6\\Delta_o$, excluding pairing energy). Since $t_{2g}$ has $3$ orbitals holding $4$ electrons, one orbital is doubly occupied and **two** orbitals have single unpaired electrons ($\\mu = \\sqrt{8}\\text{ BM}$).\n\nHence, option **(A)** is correct.",
+      "confidence_pct": 91
+    },
+    {
+      "q_no": 6,
+      "type": "MCQ",
+      "nta_unit": "Solutions",
+      "chapter": "Solutions",
+      "topic": "Depression in Freezing Point & van 't Hoff Factor (Dimerization)",
+      "archetype": "Single Correct Numerical",
+      "rotation_watch": "Association (i = 1 − α/2) in ΔTf ↔ Raoult's law vapor-phase mole fraction (y_A) & Osmotic pressure (π = iCRT)",
+      "nta_trap": "Using i = 1 − α instead of i = 1 − α/2 for dimerization (yields 40% trap), or reporting i × 100 (60%) instead of α × 100 (80%).",
+      "difficulty": "Medium",
+      "target_time_sec": 125,
+      "question_text": "When $1.22\\text{ g}$ of benzoic acid ($\\text{C}_6\\text{H}_5\\text{COOH}$, molar mass $= 122\\text{ g mol}^{-1}$) is dissolved in $20.0\\text{ g}$ of benzene, the freezing point of benzene is depressed by $1.47\\text{ K}$. Assuming that benzoic acid undergoes dimerization in benzene ($2\\text{C}_6\\text{H}_5\\text{COOH} \\rightleftharpoons (\\text{C}_6\\text{H}_5\\text{COOH})_2$), what is the percentage association of benzoic acid? (Given: $K_f$ for benzene $= 4.9\\text{ K kg mol}^{-1}$)",
+      "options": {
+        "A": "$20\\%$",
+        "B": "$40\\%$",
+        "C": "$80\\%$",
+        "D": "$60\\%$"
+      },
+      "correct_answer": "C",
+      "solution": "First calculate the molality ($m$) of the solution:\n$$n_{\\text{solute}} = \\frac{1.22}{122} = 0.01\\text{ mol}, \\qquad w_{\\text{solvent}} = \\frac{20.0}{1000} = 0.02\\text{ kg}$$\n$$m = \\frac{0.01}{0.02} = 0.5\\text{ mol kg}^{-1}$$\n\nUsing $\\Delta T_f = i K_f m$:\n$$1.47 = i \\times 4.9 \\times 0.5 = 2.45\\,i \\implies i = \\frac{1.47}{2.45} = 0.60$$\n\nFor dimerization ($n = 2$), the van 't Hoff factor is:\n$$i = 1 - \\alpha\\left(1 - \\frac{1}{n}\\right) = 1 - \\frac{\\alpha}{2}$$\n$$0.60 = 1 - \\frac{\\alpha}{2} \\implies \\frac{\\alpha}{2} = 0.40 \\implies \\alpha = 0.80 = 80\\%$$\n\nTrap check: forgetting the factor $\\frac{1}{2}$ gives $40\\%$ (B); reporting $i$ as a percentage gives $60\\%$ (D); reporting $1 - \\alpha$ gives $20\\%$ (A). Hence, option **(C)** is correct.",
+      "confidence_pct": 89
+    },
+    {
+      "q_no": 7,
+      "type": "MCQ",
+      "nta_unit": "Redox Reactions and Electrochemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Kohlrausch's Law, Molar Conductivity & Dissociation Constant",
+      "archetype": "Single Correct Numerical",
+      "rotation_watch": "Kohlrausch's law & Λm = 1000κ/C ↔ Nernst equation (E_cell at non-standard pH/[Mn+]) & Redox disproportionation/n-factor",
+      "nta_trap": "Forgetting to square α in Ka ≈ Cα² (gives 4.0×10⁻⁴), confusing κ in S cm⁻¹ with S m⁻¹ (factor of 10 error), or mixing up sign of Λ°(NaCl) in Kohlrausch's combination.",
+      "difficulty": "Medium",
+      "target_time_sec": 135,
+      "question_text": "At $298\\text{ K}$, the limiting molar conductivities ($\\Lambda_m^\\circ$) of $\\text{HCl}$, $\\text{NaCl}$, and $\\text{CH}_3\\text{COONa}$ are $425$, $125$, and $90\\text{ S cm}^2\\text{ mol}^{-1}$, respectively. If the conductivity ($\\kappa$) of a $0.01\\text{ M}$ aqueous solution of $\\text{CH}_3\\text{COOH}$ at $298\\text{ K}$ is $1.56 \\times 10^{-4}\\text{ S cm}^{-1}$, what is its approximate acid dissociation constant $K_a$ (using the approximation $K_a \\approx C\\alpha^2$)?",
+      "options": {
+        "A": "$1.6 \\times 10^{-6}\\text{ mol L}^{-1}$",
+        "B": "$4.0 \\times 10^{-4}\\text{ mol L}^{-1}$",
+        "C": "$1.6 \\times 10^{-4}\\text{ mol L}^{-1}$",
+        "D": "$1.6 \\times 10^{-5}\\text{ mol L}^{-1}$"
+      },
+      "correct_answer": "D",
+      "solution": "Step 1 — Apply Kohlrausch's law of independent migration of ions:\n$$\\Lambda_m^\\circ(\\text{CH}_3\\text{COOH}) = \\Lambda_m^\\circ(\\text{HCl}) + \\Lambda_m^\\circ(\\text{CH}_3\\text{COONa}) - \\Lambda_m^\\circ(\\text{NaCl}) = 425 + 90 - 125 = 390\\text{ S cm}^2\\text{ mol}^{-1}$$\n\nStep 2 — Calculate molar conductivity at $C = 0.01\\text{ M}$:\n$$\\Lambda_m = \\frac{1000\\,\\kappa}{C} = \\frac{1000 \\times 1.56 \\times 10^{-4}}{0.01} = 15.6\\text{ S cm}^2\\text{ mol}^{-1}$$\n\nStep 3 — Degree of dissociation ($\\alpha$) and $K_a$:\n$$\\alpha = \\frac{\\Lambda_m}{\\Lambda_m^\\circ} = \\frac{15.6}{390} = 0.04$$\n$$K_a \\approx C\\alpha^2 = 0.01 \\times (0.04)^2 = 1.6 \\times 10^{-5}\\text{ mol L}^{-1}$$\n\n(Note: exact $C\\alpha^2/(1-\\alpha) = 1.67 \\times 10^{-5}\\text{ mol L}^{-1}$, confirming $1.6 \\times 10^{-5}$ under the stated approximation.)\nHence, option **(D)** is correct.",
+      "confidence_pct": 87
+    },
+    {
+      "q_no": 8,
+      "type": "MCQ",
+      "nta_unit": "p-Block Elements",
+      "chapter": "p-Block Elements (Groups 13–18 General Trends)",
+      "topic": "Inert Pair Effect & Oxidation State Stability (Group 13)",
+      "archetype": "Assertion-Reason",
+      "rotation_watch": "Inert pair effect (Tl⁺/Pb²⁺/Bi³⁺) ↔ pπ–pπ vs dπ–pπ bonding (CO₂ vs SiO₂) & Bond enthalpy anomalies (F–F < Cl–Cl, N–N < P–P)",
+      "nta_trap": "Misidentifying TlCl₃ as a reducing agent instead of an oxidizing agent, or attributing the inert pair effect to d-orbital contraction alone without mentioning 4f-orbital poor shielding.",
+      "difficulty": "Easy",
+      "target_time_sec": 65,
+      "question_text": "Given below are two statements: one is labelled as **Assertion (A)** and the other is labelled as **Reason (R)**.\n\n**Assertion (A):** $\\text{TlCl}_3$ acts as a strong oxidizing agent, whereas $\\text{TlCl}$ is thermodynamically more stable than $\\text{TlCl}_3$.\n\n**Reason (R):** Due to the inert pair effect, the $6s^2$ valence electrons of thallium are poorly shielded by the intervening $4f$ and $5d$ electrons and therefore strongly resist participation in bonding, stabilizing the $+1$ oxidation state over the $+3$ state.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "(A) is false but (R) is true."
+      },
+      "correct_answer": "A",
+      "solution": "In heavy $p$-block elements of Period 6 ($\\text{Tl}$, $\\text{Pb}$, $\\text{Bi}$), the intervening filled $4f^{14}$ and $5d^{10}$ subshells provide very poor shielding of the nucleus. Consequently, the outermost $6s^2$ electrons experience a strong effective nuclear charge and remain largely inert in bonding (**inert pair effect**). Hence, for thallium, the $+1$ oxidation state ($\\text{TlCl}$) is far more stable than $+3$ ($\\text{TlCl}_3$; $E^\\circ(\\text{Tl}^{3+}/\\text{Tl}^{+}) = +1.25\\text{ V}$). Because $\\text{Tl}^{3+}$ readily gains two electrons to become stable $\\text{Tl}^{+}$, $\\text{TlCl}_3$ acts as a strong oxidizing agent.\n\nBoth (A) and (R) are true and (R) correctly explains (A). Hence, option **(A)** is correct.",
+      "confidence_pct": 84
+    },
+    {
+      "q_no": 9,
+      "type": "MCQ",
+      "nta_unit": "d- and f-Block Elements",
+      "chapter": "d- and f-Block Elements",
+      "topic": "Structure of Dichromate, Lanthanoid Contraction & Aqueous Redox Stability",
+      "archetype": "Single Correct Conceptual",
+      "rotation_watch": "Cr₂O₇²⁻/MnO₄⁻ structure & Ce⁴⁺/Eu²⁺ redox ↔ Spin-only BM of 3d ions & Acidic/amphoteric oxides (V₂O₅, CrO₃, Mn₂O₇)",
+      "nta_trap": "Assuming all 8 Cr–O bonds in Cr₂O₇²⁻ are equivalent by resonance, overlooking the 2 longer bridging Cr–O–Cr bonds (179 pm vs 163 pm terminal).",
+      "difficulty": "Medium",
+      "target_time_sec": 80,
+      "question_text": "Which of the following statements regarding $d$- and $f$-block elements is **INCORRECT**?",
+      "options": {
+        "A": "In aqueous solution, $\\text{Cu}^{2+}$ is more stable than $\\text{Cu}^{+}$ because the large negative hydration enthalpy of $\\text{Cu}^{2+}$ compensates for the high second ionization enthalpy of $\\text{Cu}$.",
+        "B": "$\\text{Ce}^{4+}$ acts as a strong oxidizing agent in aqueous solution, whereas $\\text{Eu}^{2+}$ acts as a strong reducing agent.",
+        "C": "In the dichromate ion ($\\text{Cr}_2\\text{O}_7^{2-}$), all eight $\\text{Cr}-\\text{O}$ bond lengths are equal due to complete resonance delocalization.",
+        "D": "Zirconium ($\\text{Zr}$) and hafnium ($\\text{Hf}$) possess almost identical atomic radii due to lanthanoid contraction."
+      },
+      "correct_answer": "C",
+      "solution": "Checking each NCERT statement:\n\n- **(A) Correct:** $\\text{Cu}^+$ disproportionates in aqueous solution ($2\\text{Cu}^+ \\rightarrow \\text{Cu}^{2+} + \\text{Cu}$) because $\\Delta_{\\text{hyd}}H^\\circ(\\text{Cu}^{2+})$ is far more negative than that of $\\text{Cu}^+$, more than compensating for $\\text{IE}_2(\\text{Cu})$.\n- **(B) Correct:** The most stable oxidation state for lanthanoids is $+3$. Thus, $\\text{Ce}^{4+}$ ($[\\text{Xe}]4f^0$) readily gains $1\\,e^-$ to form $\\text{Ce}^{3+}$ (strong oxidizer), while $\\text{Eu}^{2+}$ ($[\\text{Xe}]4f^7$) readily loses $1\\,e^-$ to form $\\text{Eu}^{3+}$ (strong reducer).\n- **(C) INCORRECT:** $\\text{Cr}_2\\text{O}_7^{2-}$ consists of two $\\text{CrO}_4$ tetrahedra sharing one corner oxygen atom ($\\angle\\text{Cr}-\\text{O}-\\text{Cr} = 126^\\circ$). The **six terminal** $\\text{Cr}-\\text{O}$ bonds are equivalent ($163\\text{ pm}$), whereas the **two bridging** $\\text{Cr}-\\text{O}$ bonds are significantly longer ($179\\text{ pm}$).\n- **(D) Correct:** Poor shielding by $4f^{14}$ electrons causes lanthanoid contraction, making $4d$/$5d$ pairs like $\\text{Zr}$ ($160\\text{ pm}$) and $\\text{Hf}$ ($159\\text{ pm}$) nearly identical in radius.\n\nHence, option **(C)** is correct.",
+      "confidence_pct": 86
+    },
+    {
+      "q_no": 10,
+      "type": "MCQ",
+      "nta_unit": "Principles Related to Practical Chemistry",
+      "chapter": "Qualitative Salt Analysis",
+      "topic": "Group II & Group III Cation Separation & Amphoteric Hydroxide Test",
+      "archetype": "Single Correct Conceptual",
+      "rotation_watch": "Group II/III cation separation & common-ion effect ↔ Chromyl chloride test (fails for HgCl₂/AgCl) & Brown ring complex [Fe(H₂O)₅(NO)]²⁺",
+      "nta_trap": "Precipitating FeS in acidic medium (forgetting H⁺ suppresses S²⁻ via common-ion effect) or assuming Fe(OH)₃ dissolves in excess NaOH instead of amphoteric Al(OH)₃.",
+      "difficulty": "Medium",
+      "target_time_sec": 95,
+      "question_text": "An aqueous solution of a salt mixture contains $\\text{Fe}^{3+}$, $\\text{Al}^{3+}$, and $\\text{Cu}^{2+}$ ions. On passing $\\text{H}_2\\text{S}$ gas through the solution acidified with dilute $\\text{HCl}$, a black precipitate **P** separates out. The filtrate is boiled to expel $\\text{H}_2\\text{S}$, treated with a few drops of conc. $\\text{HNO}_3$ and heated, and then solid $\\text{NH}_4\\text{Cl}$ followed by excess $\\text{NH}_4\\text{OH}$ is added to yield two precipitates **Q** and **R**. When the mixture of **Q** and **R** is warmed with excess aqueous $\\text{NaOH}$, **Q** dissolves to form a soluble complex **S**, while **R** remains insoluble. Identify **P**, **R**, and **S**, respectively:",
+      "options": {
+        "A": "$\\text{FeS}$, $\\text{Al(OH)}_3$, $[\\text{Fe(OH)}_4]^{-}$",
+        "B": "$\\text{CuS}$, $\\text{Fe(OH)}_3$, $[\\text{Al(OH)}_4]^{-}$",
+        "C": "$\\text{CuS}$, $\\text{Al(OH)}_3$, $[\\text{Fe(OH)}_4]^{-}$",
+        "D": "$\\text{FeS}$, $\\text{Cu(OH)}_2$, $[\\text{Al(OH)}_4]^{-}$"
+      },
+      "correct_answer": "B",
+      "solution": "Tracing the systematic Group II and Group III qualitative analysis:\n\n1. **Acidic $\\text{H}_2\\text{S}$ (Group II):** Dilute $\\text{HCl}$ suppresses ionization of $\\text{H}_2\\text{S}$ (common-ion effect), keeping $[\\text{S}^{2-}]$ low so only Group II sulphides with very small $K_{sp}$ precipitate. Thus, black **$\\text{CuS}$ (P)** precipitates. ($\\text{Fe}^{3+}$ is reduced to $\\text{Fe}^{2+}$ by $\\text{H}_2\\text{S}$; boiling expels $\\text{H}_2\\text{S}$ and conc. $\\text{HNO}_3$ re-oxidizes $\\text{Fe}^{2+}$ to $\\text{Fe}^{3+}$.)\n2. **$\\text{NH}_4\\text{Cl} + \\text{NH}_4\\text{OH}$ (Group III):** Low $[\\text{OH}^{-}]$ selectively precipitates white gelatinous **$\\text{Al(OH)}_3$ (Q)** and reddish-brown **$\\text{Fe(OH)}_3$ (R)**.\n3. **Excess aqueous $\\text{NaOH}$:** Amphoteric $\\text{Al(OH)}_3$ (**Q**) dissolves to form the soluble aluminate complex **$[\\text{Al(OH)}_4]^{-}$ (S)**, whereas basic $\\text{Fe(OH)}_3$ (**R**) stays insoluble.\n\nTherefore, **P** $= \\text{CuS}$, **R** $= \\text{Fe(OH)}_3$, **S** $= [\\text{Al(OH)}_4]^{-}$. Hence, option **(B)** is correct.",
+      "confidence_pct": 80
+    },
+    {
+      "q_no": 11,
+      "type": "MCQ",
+      "nta_unit": "Purification and Characterisation of Organic Compounds",
+      "chapter": "Purification & Organic Analysis",
+      "topic": "Lassaigne's Tests & Distillation Purification Methods",
+      "archetype": "Match List-I with List-II",
+      "rotation_watch": "Lassaigne's tests & distillation methods ↔ Kjeldahl estimation (fails for nitro/azo/ring-N) & Carius halogen/S stoichiometry",
+      "nta_trap": "Swapping reduced-pressure distillation (glycerol) with steam distillation (o-/p-nitrophenol), or mixing up Prussian blue ([Fe4[Fe(CN)6]3]) with blood-red ([Fe(SCN)]²⁺).",
+      "difficulty": "Easy",
+      "target_time_sec": 85,
+      "question_text": "Match **List-I** (Purification / Qualitative test) with **List-II** (Method / Observation):\n\n| List-I | List-II |\n| :--- | :--- |\n| (A) Lassaigne's extract of an organic compound containing both $\\text{N}$ and $\\text{S}$ treated with $\\text{FeSO}_4$ and conc. $\\text{H}_2\\text{SO}_4$ | (I) Steam distillation |\n| (B) Recovery of glycerol from spent-lye in the soap industry | (II) Violet colour due to $[\\text{Fe(CN)}_5\\text{NOS}]^{4-}$ |\n| (C) Separation of *o*-nitrophenol and *p*-nitrophenol | (III) Blood-red colour due to $[\\text{Fe(SCN)}]^{2+}$ |\n| (D) Lassaigne's extract containing $\\text{S}^{2-}$ treated with sodium nitroprusside | (IV) Distillation under reduced pressure |\n\nChoose the correct answer from the options given below:",
+      "options": {
+        "A": "A-III, B-IV, C-I, D-II",
+        "B": "A-II, B-IV, C-I, D-III",
+        "C": "A-III, B-I, C-IV, D-II",
+        "D": "A-IV, B-III, C-I, D-II"
+      },
+      "correct_answer": "A",
+      "solution": "Direct NCERT verification of each match:\n\n- **(A) → (III):** When both $\\text{N}$ and $\\text{S}$ are present, sodium fusion produces $\\text{NaSCN}$ (thiocyanate). With $\\text{Fe}^{3+}$ (formed in the $\\text{FeSO}_4$/acid test), it produces blood-red **$[\\text{Fe(SCN)}]^{2+}$** (not Prussian blue, which is for $\\text{N}$ alone).\n- **(B) → (IV):** Glycerol decomposes near its normal boiling point ($563\\text{ K}$), so it is separated from spent-lye by **distillation under reduced pressure**.\n- **(C) → (I):** *o*-Nitrophenol exhibits intramolecular H-bonding and is steam volatile, whereas *p*-nitrophenol forms intermolecular H-bonds and is less volatile; hence they are separated by **steam distillation**.\n- **(D) → (II):** $\\text{S}^{2-} + [\\text{Fe(CN)}_5\\text{NO}]^{2-} \\longrightarrow [\\text{Fe(CN)}_5\\text{NOS}]^{4-}$ (**violet colour**).\n\nThus: **A-III, B-IV, C-I, D-II**. Option **(A)** is correct.",
+      "confidence_pct": 87
+    },
+    {
+      "q_no": 12,
+      "type": "MCQ",
+      "nta_unit": "Some Basic Principles of Organic Chemistry",
+      "chapter": "General Organic Chemistry (GOC)",
+      "topic": "Acidity of Substituted Phenols & Hückel Aromaticity",
+      "archetype": "Statement I & II",
+      "rotation_watch": "Phenol acidity & aromaticity ↔ Amine basicity (gas vs aqueous phase) & Carbocation/SIR steric effects",
+      "nta_trap": "Placing m-nitrophenol below phenol (forgetting the −I effect of −NO₂ still stabilizes the phenoxide at meta position!), or calling cyclobutadiene non-aromatic instead of anti-aromatic.",
+      "difficulty": "Medium",
+      "target_time_sec": 85,
+      "question_text": "Given below are two statements:\n\n**Statement I:** The decreasing order of acidic strength is: picric acid $>$ *p*-nitrophenol $>$ phenol $>$ *p*-methoxyphenol $>$ *m*-nitrophenol.\n\n**Statement II:** Tropylium cation ($\\text{C}_7\\text{H}_7^{+}$) and cyclopentadienyl anion ($\\text{C}_5\\text{H}_5^{-}$) are both aromatic ($6\\pi$ electrons), whereas cyclobutadiene ($\\text{C}_4\\text{H}_4$) is anti-aromatic ($4\\pi$ electrons).\n\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "options": {
+        "A": "Both Statement I and Statement II are correct.",
+        "B": "Both Statement I and Statement II are incorrect.",
+        "C": "Statement I is correct but Statement II is incorrect.",
+        "D": "Statement I is incorrect but Statement II is correct."
+      },
+      "correct_answer": "D",
+      "solution": "- **Statement I is incorrect:** Although $-\\text{NO}_2$ cannot exert a $-M$ effect from the *meta* position, it still exerts a strong electron-withdrawing **$-I$ effect**, which stabilizes the *m*-nitrophenoxide ion relative to unsubstituted phenoxide. Meanwhile, *p*-methoxyphenol is less acidic than phenol due to $+M$ destabilization of its phenoxide ion. Thus, the true decreasing acidity order is:\n  **picric acid $>$ *p*-nitrophenol $>$ *m*-nitrophenol $>$ phenol $>$ *p*-methoxyphenol** (approximate $\\text{p}K_a$: $0.4 < 7.1 < 8.4 < 10.0 < 10.2$).\n\n- **Statement II is correct:** All three species are cyclic, planar, and completely conjugated. $\\text{C}_7\\text{H}_7^+$ ($6\\pi\\,e^-$) and $\\text{C}_5\\text{H}_5^-$ ($6\\pi\\,e^-$) obey Hückel's $(4n+2)\\pi$ rule ($n=1$) and are **aromatic**. Cyclobutadiene ($\\text{C}_4\\text{H}_4$) has $4\\pi$ electrons ($4n$ rule, $n=1$) and is **anti-aromatic**.\n\nHence, option **(D)** is correct.",
+      "confidence_pct": 90
+    },
+    {
+      "q_no": 13,
+      "type": "MCQ",
+      "nta_unit": "Some Basic Principles of Organic Chemistry",
+      "chapter": "Isomerism",
+      "topic": "Stereoisomer Counting (Geometrical + Optical + Meso Forms)",
+      "archetype": "Single Correct Conceptual",
+      "rotation_watch": "Total stereoisomers & meso vs active ↔ R/S CIP priority assignment & Enol tautomerism content",
+      "nta_trap": "Counting the optically inactive meso isomer of 2,3-dichlorobutane as optically active (giving 4+3 = 7), or omitting E/Z isomerism across the alkene bond (giving 2+2 = 4).",
+      "difficulty": "Medium",
+      "target_time_sec": 95,
+      "question_text": "Let $x$ be the total number of stereoisomers (geometrical and optical) possible for $\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH(OH)}-\\text{CH}_3$, and let $y$ be the number of **optically active** stereoisomers possible for 2,3-dichlorobutane ($\\text{CH}_3-\\text{CH(Cl)}-\\text{CH(Cl)}-\\text{CH}_3$). The value of $(x + y)$ is:",
+      "options": {
+        "A": "$8$",
+        "B": "$7$",
+        "C": "$5$",
+        "D": "$6$"
+      },
+      "correct_answer": "D",
+      "solution": "1. **Finding $x$ for $\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH(OH)}-\\text{CH}_3$ (pent-3-en-2-ol):**\n   - The alkene unit shows geometrical isomerism (*cis*/*trans*, i.e., $Z$/$E$) since each doubly bonded carbon carries two distinct groups.\n   - Carbon-2 ($-\\text{CH(OH)}-$) is a chiral centre bonded to four different groups: $-\\text{H}, -\\text{OH}, -\\text{CH}_3, -\\text{CH=CHCH}_3$.\n   - Since the molecule is unsymmetrical ($n = 2$ stereogenic units), $x = 2^2 = \\mathbf{4}$: $(E,R)$, $(E,S)$, $(Z,R)$, $(Z,S)$.\n\n2. **Finding $y$ for 2,3-dichlorobutane:**\n   - This symmetric molecule has $2$ identically substituted chiral centres, giving **3** total stereoisomers: $(2R,3R)$, $(2S,3S)$ (enantiomeric pair — **optically active**), and $(2R,3S)$ (contains a plane of symmetry — ***meso***, **optically inactive**).\n   - Therefore, $y = \\mathbf{2}$ optically active stereoisomers.\n\nThus, $x + y = 4 + 2 = \\mathbf{6}$. Hence, option **(D)** is correct.",
+      "confidence_pct": 88
+    },
+    {
+      "q_no": 14,
+      "type": "MCQ",
+      "nta_unit": "Hydrocarbons",
+      "chapter": "Alkenes",
+      "topic": "Hydration Pathways (Acid-Catalyzed Rearrangement vs OM-DM vs HBO)",
+      "archetype": "Multi-step Organic Sequence",
+      "rotation_watch": "Acid hydration vs OM-DM vs HBO ↔ Reductive ozonolysis (O₃, Zn/H₂O) & HBr ± peroxide (Kharasch effect)",
+      "nta_trap": "Forgetting the 1,2-hydride shift in dil. H₂SO₄ hydration of 3-methylbut-1-ene, or swapping Markovnikov OM-DM with anti-Markovnikov HBO.",
+      "difficulty": "Medium",
+      "target_time_sec": 90,
+      "question_text": "3-Methylbut-1-ene, $(\\text{CH}_3)_2\\text{CH}-\\text{CH}=\\text{CH}_2$, is subjected separately to three hydration protocols:\n\n1. $\\text{H}_2\\text{O} / \\text{dil. H}_2\\text{SO}_4 \\longrightarrow \\mathbf{X}$ (major)\n2. (i) $\\text{Hg(OAc)}_2,\\ \\text{THF–H}_2\\text{O}$, (ii) $\\text{NaBH}_4 \\longrightarrow \\mathbf{Y}$ (major)\n3. (i) $\\text{B}_2\\text{H}_6/\\text{THF}$, (ii) $\\text{H}_2\\text{O}_2/\\text{OH}^{-} \\longrightarrow \\mathbf{Z}$ (major)\n\nIdentify **X**, **Y**, and **Z**, respectively:",
+      "options": {
+        "A": "2-methylbutan-2-ol, 3-methylbutan-2-ol, 3-methylbutan-1-ol",
+        "B": "3-methylbutan-2-ol, 2-methylbutan-2-ol, 3-methylbutan-1-ol",
+        "C": "2-methylbutan-2-ol, 3-methylbutan-1-ol, 3-methylbutan-2-ol",
+        "D": "3-methylbutan-2-ol, 3-methylbutan-2-ol, 3-methylbutan-1-ol"
+      },
+      "correct_answer": "A",
+      "solution": "Comparing the three distinct mechanisms on $(\\text{CH}_3)_2\\text{CH}-\\text{CH}=\\text{CH}_2$:\n\n1. **Acid-catalyzed hydration ($\\mathbf{X}$):** Protonation yields the secondary carbocation $(\\text{CH}_3)_2\\text{CH}-\\overset{+}{\\text{C}}\\text{H}-\\text{CH}_3$, which undergoes a rapid **1,2-hydride shift** to form the more stable tertiary carbocation $(\\text{CH}_3)_2\\overset{+}{\\text{C}}-\\text{CH}_2\\text{CH}_3$. Water capture gives **2-methylbutan-2-ol**.\n2. **Oxymercuration–Demercuration ($\\mathbf{Y}$):** Proceeds through a cyclic mercurinium ion with **no carbocation rearrangement** and gives **Markovnikov** addition → **3-methylbutan-2-ol**.\n3. **Hydroboration–Oxidation ($\\mathbf{Z}$):** Proceeds via a concerted *syn*-addition with **no rearrangement** and gives **anti-Markovnikov** addition → **3-methylbutan-1-ol**.\n\nHence, option **(A)** is correct.",
+      "confidence_pct": 91
+    },
+    {
+      "q_no": 15,
+      "type": "MCQ",
+      "nta_unit": "Hydrocarbons",
+      "chapter": "Aromatic Hydrocarbons",
+      "topic": "Friedel–Crafts Acylation/Alkylation Rearrangement, Clemmensen Reduction & Cumene Process",
+      "archetype": "Multi-step Organic Sequence",
+      "rotation_watch": "Friedel–Crafts rearrangement + Cumene ↔ Alkynes (Lindlar vs Birch reduction, Hg²⁺/H⁺ hydration) & Directive influence in nitration",
+      "nta_trap": "Assuming CH₃CH₂CH₂Cl/AlCl₃ yields n-propylbenzene directly without 1°→2° carbocation rearrangement to cumene, or reversing P and Q.",
+      "difficulty": "Medium",
+      "target_time_sec": 105,
+      "question_text": "Consider the following two reaction sequences starting from benzene:\n\n**Sequence 1:** $\\text{C}_6\\text{H}_6 \\xrightarrow[\\text{anhyd. AlCl}_3]{\\text{CH}_3\\text{CH}_2\\text{COCl}} \\mathbf{A} \\xrightarrow[\\text{conc. HCl}]{\\text{Zn–Hg}} \\mathbf{P}$ (major)\n\n**Sequence 2:** $\\text{C}_6\\text{H}_6 \\xrightarrow[\\text{anhyd. AlCl}_3]{\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{Cl}} \\mathbf{Q}$ (major) $\\xrightarrow[\\text{(ii) }\\text{H}_3\\text{O}^{+}]{\\text{(i) }\\text{O}_2} \\mathbf{R} + \\mathbf{S}$\n\nIdentify **P**, **Q**, **R**, and **S**, respectively:",
+      "options": {
+        "A": "isopropylbenzene, *n*-propylbenzene, phenol, propanone",
+        "B": "*n*-propylbenzene, isopropylbenzene, phenol, propanone",
+        "C": "*n*-propylbenzene, isopropylbenzene, benzoic acid, ethanal",
+        "D": "*n*-propylbenzene, *n*-propylbenzene, phenol, propanal"
+      },
+      "correct_answer": "B",
+      "solution": "- **Sequence 1:** Friedel–Crafts acylation with propanoyl chloride generates the resonance-stabilized acylium ion ($\\text{CH}_3\\text{CH}_2\\overset{+}{\\text{C}}=\\text{O}$), which does **not** rearrange, yielding **propiophenone (A)**. Clemmensen reduction ($\\text{Zn–Hg/conc. HCl}$) reduces the keto group to $-\\text{CH}_2-$, giving ***n*-propylbenzene (P)**.\n\n- **Sequence 2:** Friedel–Crafts alkylation with 1-chloropropane initially generates the $1^\\circ$ *n*-propyl carbocation, which rearranges via a 1,2-hydride shift to the more stable $2^\\circ$ isopropyl carbocation. Attack on benzene gives **isopropylbenzene / cumene (Q)** as the major product.\n\n- Aerial oxidation of cumene produces cumene hydroperoxide, which undergoes acid-catalyzed rearrangement/cleavage to yield **phenol (R)** and **propanone / acetone (S)**.\n\nHence, option **(B)** is correct.",
+      "confidence_pct": 89
+    },
+    {
+      "q_no": 16,
+      "type": "MCQ",
+      "nta_unit": "Organic Compounds Containing Halogens",
+      "chapter": "Haloalkanes & Haloarenes",
+      "topic": "Substituent Electronic Effects on Benzylic S_N1 Solvolysis",
+      "archetype": "Single Correct Conceptual",
+      "rotation_watch": "S_N1 benzylic solvolysis (p-OMe vs m-OMe) ↔ S_N2 steric hindrance & Walden inversion + Ambident nucleophiles (KCN vs AgCN)",
+      "nta_trap": "Placing m-methoxybenzyl chloride (II) ahead of unsubstituted benzyl chloride (III) by forgetting that −OCH₃ has NO +M effect at the meta position and acts purely via electron-withdrawing −I effect.",
+      "difficulty": "Hard",
+      "target_time_sec": 95,
+      "question_text": "Consider the following substituted benzyl chlorides:\n\n- **(I)** $p\\text{-CH}_3\\text{O}-\\text{C}_6\\text{H}_4-\\text{CH}_2\\text{Cl}$\n- **(II)** $m\\text{-CH}_3\\text{O}-\\text{C}_6\\text{H}_4-\\text{CH}_2\\text{Cl}$\n- **(III)** $\\text{C}_6\\text{H}_5-\\text{CH}_2\\text{Cl}$\n- **(IV)** $p\\text{-O}_2\\text{N}-\\text{C}_6\\text{H}_4-\\text{CH}_2\\text{Cl}$\n\nThe correct **decreasing order** of their reactivity towards $S_N1$ solvolysis (in aqueous ethanol) is:",
+      "options": {
+        "A": "$\\text{I} > \\text{II} > \\text{III} > \\text{IV}$",
+        "B": "$\\text{I} > \\text{III} > \\text{IV} > \\text{II}$",
+        "C": "$\\text{I} > \\text{III} > \\text{II} > \\text{IV}$",
+        "D": "$\\text{III} > \\text{I} > \\text{II} > \\text{IV}$"
+      },
+      "correct_answer": "C",
+      "solution": "The rate of $S_N1$ solvolysis is governed by the stability of the intermediate benzylic carbocation ($\\text{Ar}-\\overset{+}{\\text{C}}\\text{H}_2$):\n\n- **(I) $p\\text{-OCH}_3$:** Strong electron-donating **$+M$** effect ($+M \\gg -I$) directly delocalizes the positive charge onto the methoxy oxygen atom (extra complete-octet resonance structure) → **most stable carbocation (fastest)**.\n- **(III) Unsubstituted $-\\text{H}$:** Baseline benzyl carbocation stabilized by ring resonance.\n- **(II) $m\\text{-OCH}_3$:** From the *meta* position, $-\\text{OCH}_3$ **cannot donate by resonance ($+M = 0$)**; it exerts only its electron-withdrawing **$-I$** effect, which slightly **destabilizes** the carbocation relative to (III)!\n- **(IV) $p\\text{-NO}_2$:** Exerts strong **$-M$ and $-I$** withdrawal, severely destabilizing the carbocation → **slowest**.\n\nTherefore, the decreasing reactivity order is **$\\text{I} > \\text{III} > \\text{II} > \\text{IV}$**. Hence, option **(C)** is correct.",
+      "confidence_pct": 85
+    },
+    {
+      "q_no": 17,
+      "type": "MCQ",
+      "nta_unit": "Organic Compounds Containing Oxygen",
+      "chapter": "Aldehydes, Ketones & Carboxylic Acids",
+      "topic": "Tollens'/Fehling's Distinction, Aldol vs Cannizzaro & Iodoform Test",
+      "archetype": "Statement I & II",
+      "rotation_watch": "Aldol vs Cannizzaro & Iodoform ↔ Cross-Cannizzaro (HCHO + PhCHO), Wolff–Kishner/Clemmensen & Carboxylic acid acidity",
+      "nta_trap": "Assuming aromatic aldehydes (benzaldehyde) respond to Fehling's solution just like Tollens' reagent, or forgetting that ethanal (CH₃CHO) is the ONLY aldehyde giving a positive iodoform test.",
+      "difficulty": "Medium",
+      "target_time_sec": 85,
+      "question_text": "Given below are two statements:\n\n**Statement I:** Benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$) gives a positive Fehling's test (red precipitate of $\\text{Cu}_2\\text{O}$) and undergoes self-aldol condensation in dilute aqueous $\\text{NaOH}$.\n\n**Statement II:** Pentan-3-one ($\\text{CH}_3\\text{CH}_2\\text{COCH}_2\\text{CH}_3$) gives a yellow precipitate of $\\text{CHI}_3$ on warming with $\\text{I}_2/\\text{NaOH}$, whereas ethanal ($\\text{CH}_3\\text{CHO}$) does not respond to the iodoform test.\n\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "options": {
+        "A": "Both Statement I and Statement II are correct.",
+        "B": "Both Statement I and Statement II are incorrect.",
+        "C": "Statement I is correct but Statement II is incorrect.",
+        "D": "Statement I is incorrect but Statement II is correct."
+      },
+      "correct_answer": "B",
+      "solution": "- **Statement I is incorrect** on both counts: Aromatic aldehydes like benzaldehyde do **not** reduce the weaker Fehling's reagent (they do give a positive Tollens' silver-mirror test). Furthermore, benzaldehyde lacks any $\\alpha$-hydrogen, so in concentrated alkali it undergoes the **Cannizzaro reaction**, not aldol condensation.\n\n- **Statement II is incorrect** on both counts: The iodoform test requires a $\\text{CH}_3\\text{CO}-$ (or $\\text{CH}_3\\text{CH(OH)}-$) unit. Pentan-3-one ($\\text{CH}_3\\text{CH}_2\\text{COCH}_2\\text{CH}_3$) lacks this unit and gives a **negative** iodoform test. Ethanal ($\\text{CH}_3\\text{CHO}$) possesses a $\\text{CH}_3\\text{CO}-$ group and gives a **positive** yellow $\\text{CHI}_3$ precipitate.\n\nHence, option **(B)** is correct.",
+      "confidence_pct": 92
+    },
+    {
+      "q_no": 18,
+      "type": "MCQ",
+      "nta_unit": "Organic Compounds Containing Oxygen",
+      "chapter": "Alcohols, Phenols & Ethers",
+      "topic": "Cleavage of Unsymmetrical Ethers with Anhydrous HI (S_N1 vs S_N2)",
+      "archetype": "Assertion-Reason",
+      "rotation_watch": "Ether HI cleavage (S_N1 vs S_N2, anisole → PhOH + CH₃I) ↔ Reimer–Tiemann, Kolbe reaction & Phenol bromination (CS₂ vs H₂O)",
+      "nta_trap": "Mechanically assigning I⁻ to the less hindered methyl carbon for ALL unsymmetrical ethers, missing the S_N1 switch when a tertiary alkyl group is bonded to oxygen.",
+      "difficulty": "Medium",
+      "target_time_sec": 80,
+      "question_text": "Given below are two statements: one is labelled as **Assertion (A)** and the other is labelled as **Reason (R)**.\n\n**Assertion (A):** Reaction of *tert*-butyl methyl ether, $(\\text{CH}_3)_3\\text{C}-\\text{O}-\\text{CH}_3$, with one equivalent of cold anhydrous $\\text{HI}$ gives *tert*-butyl alcohol and methyl iodide ($\\text{CH}_3\\text{I}$) as the major products.\n\n**Reason (R):** Upon protonation of an unsymmetrical ether containing a tertiary alkyl group bonded to oxygen, C–O cleavage proceeds via an $S_N1$ pathway because the departure of the alcohol generates a stable tertiary carbocation.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+      "options": {
+        "A": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+        "C": "(A) is true but (R) is false.",
+        "D": "(A) is false but (R) is true."
+      },
+      "correct_answer": "D",
+      "solution": "- **Assertion (A) is false:** In the reaction $(\\text{CH}_3)_3\\text{C}-\\text{O}-\\text{CH}_3 + \\text{HI}$ (anhydrous, 1 equiv.), the protonated ether breaks at the $3^\\circ$ carbon–oxygen bond to form the stable *tert*-butyl carbocation $(\\text{CH}_3)_3\\text{C}^+$ and $\\text{CH}_3\\text{OH}$. Subsequent nucleophilic attack by $\\text{I}^-$ gives ***tert*-butyl iodide, $(\\text{CH}_3)_3\\text{C}-\\text{I}$, and methanol ($\\text{CH}_3\\text{OH}$)** — NOT *tert*-butyl alcohol and $\\text{CH}_3\\text{I}$! (Note: $S_N2$ cleavage placing $\\text{I}^-$ on the smaller group applies to $1^\\circ$/$2^\\circ$ alkyl ethers.)\n\n- **Reason (R) is true:** Formation of the stable $3^\\circ$ carbocation drives the cleavage through the **$S_N1$ mechanism**.\n\nHence, option **(D)** is correct.",
+      "confidence_pct": 90
+    },
+    {
+      "q_no": 19,
+      "type": "MCQ",
+      "nta_unit": "Biomolecules",
+      "chapter": "Biomolecules",
+      "topic": "Glycosidic Linkages, Reducing Sugars & RNA Structure",
+      "archetype": "Match List-I with List-II",
+      "rotation_watch": "Carbohydrates & RNA vs DNA ↔ Zwitterion/isoelectric point, essential amino acids & Vitamin deficiency diseases",
+      "nta_trap": "Marking sucrose as a reducing sugar or confusing α(1→4) maltose linkage with β(1→4) cellulose / lactose linkage.",
+      "difficulty": "Easy",
+      "target_time_sec": 75,
+      "question_text": "Match **List-I** (Biomolecule) with **List-II** (Characteristic structural / chemical feature):\n\n| List-I | List-II |\n| :--- | :--- |\n| (A) Sucrose | (I) Reducing disaccharide with an $\\alpha(1\\rightarrow 4)$ glycosidic linkage between two $\\alpha\\text{-D-}$-glucose units |\n| (B) Maltose | (II) Nucleic acid containing $\\beta\\text{-D-}$-ribose sugar and uracil instead of thymine |\n| (C) Cellulose | (III) Non-reducing disaccharide linking $\\text{C}_1$ of $\\alpha\\text{-D-}$-glucose to $\\text{C}_2$ of $\\beta\\text{-D-}$-fructose |\n| (D) RNA | (IV) Linear polysaccharide of $\\beta\\text{-D-}$-glucose units joined by $\\beta(1\\rightarrow 4)$ glycosidic linkages |\n\nChoose the correct answer from the options given below:",
+      "options": {
+        "A": "A-III, B-IV, C-I, D-II",
+        "B": "A-I, B-III, C-IV, D-II",
+        "C": "A-III, B-I, C-IV, D-II",
+        "D": "A-III, B-I, C-II, D-IV"
+      },
+      "correct_answer": "C",
+      "solution": "Exact structural verification (NCERT Biomolecules):\n\n- **(A) Sucrose → (III):** Both reducing hemiacetal/hemiketal carbons ($\\text{C}_1$ of $\\alpha$-D-glucose and $\\text{C}_2$ of $\\beta$-D-fructose) are tied up in the glycosidic linkage, making sucrose **non-reducing** (shows mutarotation = NO).\n- **(B) Maltose → (I):** Linked via $\\alpha(1\\rightarrow 4)$ between two $\\alpha$-D-glucose units; retains one free hemiacetal group at $\\text{C}_1$ of the second ring → **reducing sugar**.\n- **(C) Cellulose → (IV):** Unbranched linear polymer of $\\beta$-D-glucose with $\\beta(1\\rightarrow 4)$ glycosidic bonds.\n- **(D) RNA → (II):** Contains $\\beta$-D-ribose (2'-OH present) and bases A, G, C, and **uracil** (DNA has 2'-deoxy-D-ribose and thymine).\n\nThus: **A-III, B-I, C-IV, D-II**. Option **(C)** is correct.",
+      "confidence_pct": 92
+    },
+    {
+      "q_no": 20,
+      "type": "MCQ",
+      "nta_unit": "Organic Compounds Containing Nitrogen",
+      "chapter": "Amines & Diazonium Salts",
+      "topic": "Hofmann Bromamide Degradation, Diazotization, H₃PO₂ Reduction & Balz–Schiemann",
+      "archetype": "Multi-step Organic Sequence",
+      "rotation_watch": "Hofmann bromamide + Diazonium (H₃PO₂/HBF₄) ↔ Gabriel phthalimide (fails for aryl halides), Hinsberg test & Amine basicity (Et: 2° > 1° > 3° aq.)",
+      "nta_trap": "Confusing H₃PO₂/H₂O (gives benzene) with warm H₂O (gives phenol), or forgetting that Hofmann bromamide drops one carbon atom (aniline, not benzylamine).",
+      "difficulty": "Medium",
+      "target_time_sec": 90,
+      "question_text": "Consider the following reaction sequence starting from benzamide:\n\n$$\\text{C}_6\\text{H}_5\\text{CONH}_2 \\xrightarrow{\\text{Br}_2 / \\text{NaOH}} \\mathbf{P} \\xrightarrow[273\\text{--}278\\text{ K}]{\\text{NaNO}_2 / \\text{HCl}} \\mathbf{Q}$$\n\nThe intermediate **Q** is split into two portions:\n- $\\mathbf{Q} + \\text{H}_3\\text{PO}_2 + \\text{H}_2\\text{O} \\longrightarrow \\mathbf{R}$ (major)\n- $\\mathbf{Q} \\xrightarrow{\\text{(i) }\\text{HBF}_4,\\ \\text{(ii) }\\Delta} \\mathbf{S}$ (major)\n\nIdentify **P**, **R**, and **S**, respectively:",
+      "options": {
+        "A": "benzylamine, benzene, fluorobenzene",
+        "B": "aniline, benzene, fluorobenzene",
+        "C": "aniline, phenol, fluorobenzene",
+        "D": "aniline, benzene, chlorobenzene"
+      },
+      "correct_answer": "B",
+      "solution": "Step-by-step identification:\n\n1. **Hofmann bromamide degradation:** $\\text{C}_6\\text{H}_5\\text{CONH}_2 + \\text{Br}_2 + 4\\text{NaOH} \\rightarrow \\mathbf{C_6H_5NH_2\\ (P)}$ $+ \\text{Na}_2\\text{CO}_3 + 2\\text{NaBr} + 2\\text{H}_2\\text{O}$ (one carbon is lost as carbonate, forming **aniline**).\n2. **Diazotization ($0\\text{--}5^\\circ\\text{C}$):** Aniline converts to **benzenediazonium chloride**, $\\text{C}_6\\text{H}_5\\text{N}_2^{+}\\text{Cl}^{-}$ (**Q**).\n3. **Reduction by hypophosphorous acid ($\\text{H}_3\\text{PO}_2$):** $\\text{C}_6\\text{H}_5\\text{N}_2^{+}\\text{Cl}^{-} + \\text{H}_3\\text{PO}_2 + \\text{H}_2\\text{O} \\rightarrow \\mathbf{C_6H_6\\ (R)} + \\text{N}_2 + \\text{H}_3\\text{PO}_3 + \\text{HCl}$ (**benzene**; note that warm water *without* $\\text{H}_3\\text{PO}_2$ gives phenol).\n4. **Balz–Schiemann reaction:** $\\text{C}_6\\text{H}_5\\text{N}_2^{+}\\text{Cl}^{-} + \\text{HBF}_4 \\rightarrow \\text{C}_6\\text{H}_5\\text{N}_2^{+}\\text{BF}_4^{-} \\xrightarrow{\\Delta} \\mathbf{C_6H_5F\\ (S)} + \\text{BF}_3 + \\text{N}_2$ (**fluorobenzene**).\n\nHence, option **(B)** is correct.",
+      "confidence_pct": 93
+    },
+    {
+      "q_no": 21,
+      "type": "NVQ",
+      "nta_unit": "Some Basic Concepts in Chemistry",
+      "chapter": "Mole Concept & Stoichiometry",
+      "topic": "Limiting Reagent, Percentage Purity & Gas Volume at STP",
+      "archetype": "Integer Numerical",
+      "rotation_watch": "Limiting reagent + % purity stoichiometry ↔ Molarity/molality conversion & Empirical/molecular formula",
+      "nta_trap": "Using 10 g directly (ignoring 80% purity), failing to identify HCl as the limiting reagent (using 0.08 mol CaCO₃ → 1792 mL), or forgetting the 2:1 HCl:CaCO₃ ratio.",
+      "difficulty": "Easy",
+      "target_time_sec": 110,
+      "question_text": "A $10.0\\text{ g}$ sample of impure limestone containing $80\\%$ pure $\\text{CaCO}_3$ by mass (with inert impurities) is treated with $200\\text{ mL}$ of $0.5\\text{ M}$ aqueous $\\text{HCl}$ according to the balanced equation:\n\n$$\\text{CaCO}_3(s) + 2\\text{HCl}(aq) \\longrightarrow \\text{CaCl}_2(aq) + \\text{H}_2\\text{O}(l) + \\text{CO}_2(g)$$\n\nCalculate the volume (in $\\text{mL}$) of dry $\\text{CO}_2$ gas liberated at STP. (Given: molar mass of $\\text{CaCO}_3 = 100\\text{ g mol}^{-1}$; molar volume of an ideal gas at STP $= 22.4\\text{ L mol}^{-1}$)",
+      "options": null,
+      "correct_answer": "1120",
+      "solution": "1. Moles of pure $\\text{CaCO}_3$:\n   $$m(\\text{CaCO}_3) = 10.0 \\times 0.80 = 8.0\\text{ g} \\implies n(\\text{CaCO}_3) = \\frac{8.0}{100} = 0.08\\text{ mol}$$\n2. Moles of $\\text{HCl}$:\n   $$n(\\text{HCl}) = 0.200\\text{ L} \\times 0.5\\text{ mol L}^{-1} = 0.10\\text{ mol}$$\n3. Limiting reagent check: $0.08\\text{ mol}\\ \\text{CaCO}_3$ requires $2 \\times 0.08 = 0.16\\text{ mol}\\ \\text{HCl}$, which exceeds the $0.10\\text{ mol}$ available. Thus, **$\\text{HCl}$ is the limiting reagent**.\n4. Moles and volume of $\\text{CO}_2$ formed:\n   $$n(\\text{CO}_2) = \\frac{1}{2} n(\\text{HCl}) = 0.05\\text{ mol}$$\n   $$V(\\text{CO}_2) = 0.05 \\times 22.4\\text{ L} = 1.12\\text{ L} = \\mathbf{1120}\\text{ mL}$$",
+      "confidence_pct": 88
+    },
+    {
+      "q_no": 22,
+      "type": "NVQ",
+      "nta_unit": "Chemical Thermodynamics",
+      "chapter": "Thermochemistry",
+      "topic": "Relation between ΔH and ΔU (Bomb Calorimeter Combustion)",
+      "archetype": "Integer Numerical",
+      "rotation_watch": "ΔH = ΔU + Δn_g RT (bomb calorimeter) ↔ Hess's law / bond enthalpy & Reversible vs irreversible work (w = −nRT ln(V₂/V₁))",
+      "nta_trap": "Taking H₂O as gas (Δn_g = 0 → 1406), reversing the sign of Δn_g RT (giving 1401), or forgetting to convert J to kJ.",
+      "difficulty": "Medium",
+      "target_time_sec": 120,
+      "question_text": "The complete combustion of $1\\text{ mol}$ of ethene gas at $300\\text{ K}$ in a bomb calorimeter (constant volume) releases $1406\\text{ kJ}$ of heat:\n\n$$\\text{C}_2\\text{H}_4(g) + 3\\text{O}_2(g) \\longrightarrow 2\\text{CO}_2(g) + 2\\text{H}_2\\text{O}(l)$$\n\nCalculate the magnitude of the standard enthalpy of combustion, $|\\Delta H_c^\\circ|$ (in $\\text{kJ mol}^{-1}$), of ethene at $300\\text{ K}$ to the nearest integer. (Given: $R = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1}$)",
+      "options": null,
+      "correct_answer": "1411",
+      "solution": "At constant volume, heat released equals $-\\Delta U$:\n$$\\Delta U = -1406\\text{ kJ mol}^{-1}$$\n\nCounting **only gaseous** stoichiometric moles (water is liquid!):\n$$\\Delta n_g = n_g(\\text{products}) - n_g(\\text{reactants}) = 2 - (1 + 3) = -2\\text{ mol}$$\n\nApplying $\\Delta H = \\Delta U + \\Delta n_g RT$:\n$$\\Delta n_g RT = (-2) \\times 8.314 \\times 300\\text{ J mol}^{-1} = -4988.4\\text{ J mol}^{-1} \\approx -4.99\\text{ kJ mol}^{-1}$$\n$$\\Delta H_c^\\circ = -1406 - 4.99 = -1410.99\\text{ kJ mol}^{-1}$$\n\nMagnitude rounded to the nearest integer: **$\\mathbf{1411}$** $\\text{kJ mol}^{-1}$. (Note: using $R = \\frac{25}{3}\\text{ J mol}^{-1}\\text{ K}^{-1}$ gives $\\Delta n_g RT = -5\\text{ kJ}$ exactly, also yielding $1411$.)",
+      "confidence_pct": 86
+    },
+    {
+      "q_no": 23,
+      "type": "NVQ",
+      "nta_unit": "Equilibrium",
+      "chapter": "Ionic Equilibrium",
+      "topic": "Solubility Product (Ksp) & Common-Ion Effect in Buffered Solution",
+      "archetype": "Integer Numerical",
+      "rotation_watch": "Ksp common-ion effect with buffered pH ↔ Kp/Kc with α & Henderson–Hasselbalch buffer pH / salt hydrolysis",
+      "nta_trap": "Writing Ksp = s³ instead of 4s³ for Mg(OH)₂ in pure water, forgetting pOH = 14 − pH, or failing to square [OH⁻] = 10⁻³ M in the buffer expression.",
+      "difficulty": "Medium",
+      "target_time_sec": 125,
+      "question_text": "The solubility product constant ($K_{sp}$) of $\\text{Mg(OH)}_2$ at $298\\text{ K}$ is $4.0 \\times 10^{-12}\\text{ mol}^3\\text{ L}^{-3}$. Let $s_0$ be its molar solubility in pure water, and let $s$ be its molar solubility in an aqueous solution buffered at $\\text{pH} = 11$. Calculate the exact value of the ratio $\\dfrac{s_0}{s}$.",
+      "options": null,
+      "correct_answer": "25",
+      "solution": "1. **Solubility in pure water ($s_0$):**\n   $$\\text{Mg(OH)}_2(s) \\rightleftharpoons \\text{Mg}^{2+}(aq) + 2\\text{OH}^{-}(aq)$$\n   $$K_{sp} = (s_0)(2s_0)^2 = 4s_0^3 = 4.0 \\times 10^{-12} \\implies s_0^3 = 1.0 \\times 10^{-12} \\implies s_0 = 1.0 \\times 10^{-4}\\text{ mol L}^{-1}$$\n\n2. **Solubility in a buffer of $\\text{pH} = 11$ ($s$):**\n   At $298\\text{ K}$, $\\text{pOH} = 14 - 11 = 3 \\implies [\\text{OH}^{-}] = 10^{-3}\\text{ mol L}^{-1}$ (held constant by the buffer).\n   $$K_{sp} = [\\text{Mg}^{2+}][\\text{OH}^{-}]^2 = s \\cdot (10^{-3})^2 = 4.0 \\times 10^{-12} \\implies s = 4.0 \\times 10^{-6}\\text{ mol L}^{-1}$$\n\n3. **Required ratio:**\n   $$\\frac{s_0}{s} = \\frac{1.0 \\times 10^{-4}}{4.0 \\times 10^{-6}} = \\mathbf{25}$$",
+      "confidence_pct": 87
+    },
+    {
+      "q_no": 24,
+      "type": "NVQ",
+      "nta_unit": "Chemical Kinetics",
+      "chapter": "Chemical Kinetics",
+      "topic": "First-Order Gas-Phase Decomposition (Pressure–Time Kinetics)",
+      "archetype": "Integer Numerical",
+      "rotation_watch": "1st-order gas-phase pressure-time ↔ 2nd-order / zero-order integrated rate laws & Arrhenius activation energy (Ea from k₂/k₁)",
+      "nta_trap": "Assuming zero-order linearity (adding another +80 mmHg → 260), or miswriting total pressure as P₀ + x instead of P₀ + 2x (since Δn_g = +2).",
+      "difficulty": "Medium",
+      "target_time_sec": 125,
+      "question_text": "A first-order gas-phase decomposition reaction proceeds at constant temperature and volume as:\n\n$$\\text{A}(g) \\longrightarrow 2\\text{B}(g) + \\text{C}(g)$$\n\nInitially, only pure $\\text{A}(g)$ is present at a pressure of $100\\text{ mmHg}$. After $20\\text{ minutes}$, the total pressure of the reaction mixture is $180\\text{ mmHg}$. Calculate the total pressure (in $\\text{mmHg}$) of the gaseous mixture after $40\\text{ minutes}$ from the start of the reaction.",
+      "options": null,
+      "correct_answer": "228",
+      "solution": "Setting up partial pressures (since $P \\propto n$ at constant $T, V$):\n- At $t = 0$: $P_A = 100,\\ P_B = 0,\\ P_C = 0 \\implies P_0 = 100\\text{ mmHg}$.\n- At time $t$: $P_A = 100 - x,\\ P_B = 2x,\\ P_C = x \\implies P_t = (100 - x) + 2x + x = 100 + 2x$.\n\n1. At $t = 20\\text{ min}$: $P_{20} = 180 = 100 + 2x_{20} \\implies x_{20} = 40\\text{ mmHg}$, so $P_A(20) = 100 - 40 = 60\\text{ mmHg}$.\n\n2. For a **first-order** reaction, equal time intervals produce the same fractional decay ($e^{-k\\cdot 20} = 60/100 = 0.6$):\n   $$P_A(40) = P_A(20) \\times \\frac{P_A(20)}{P_A(0)} = 60 \\times \\frac{60}{100} = 36\\text{ mmHg}$$\n   (No logarithm rounding error needed!)\n\n3. Therefore $x_{40} = 100 - 36 = 64\\text{ mmHg}$, and the total pressure at $t = 40\\text{ min}$ is:\n   $$P_{40} = 100 + 2(64) = \\mathbf{228}\\text{ mmHg}$$",
+      "confidence_pct": 89
+    },
+    {
+      "q_no": 25,
+      "type": "NVQ",
+      "nta_unit": "Redox Reactions and Electrochemistry",
+      "chapter": "Electrochemistry",
+      "topic": "Faraday's First Law of Electrolysis with Current Efficiency",
+      "archetype": "Integer Numerical",
+      "rotation_watch": "Faraday's 1st law + current efficiency ↔ Nernst equation (E_cell / ΔG° / K_eq) & Series cells (Faraday's 2nd law)",
+      "nta_trap": "Ignoring the 80% current efficiency (→ 3175 mg), using n = 1 instead of n = 2 for Cu²⁺ (→ 5080 mg), or reporting grams (2.54) instead of milligrams (2540).",
+      "difficulty": "Medium",
+      "target_time_sec": 120,
+      "question_text": "An aqueous solution of $\\text{CuSO}_4$ is electrolyzed for $32\\text{ minutes}$ and $10\\text{ seconds}$ using a steady current of $5.0\\text{ A}$ between inert platinum electrodes. If the current efficiency for copper deposition at the cathode is $80\\%$, calculate the mass of copper deposited at the cathode in **milligrams ($\\text{mg}$)**. (Given: atomic mass of $\\text{Cu} = 63.5\\text{ g mol}^{-1}$; $1\\text{ F} = 96500\\text{ C mol}^{-1}$)",
+      "options": null,
+      "correct_answer": "2540",
+      "solution": "1. Total time and total charge passed:\n   $$t = 32 \\times 60 + 10 = 1930\\text{ s}$$\n   $$Q_{\\text{total}} = I \\times t = 5.0 \\times 1930 = 9650\\text{ C} = 0.10\\text{ F}$$\n\n2. Effective charge used for $\\text{Cu}$ deposition ($80\\%$ efficiency):\n   $$Q_{\\text{eff}} = 0.80 \\times 0.10\\text{ F} = 0.08\\text{ F}$$\n\n3. Cathode half-reaction: $\\text{Cu}^{2+}(aq) + 2e^{-} \\longrightarrow \\text{Cu}(s)$ ($n = 2$):\n   $$n(\\text{Cu}) = \\frac{0.08}{2} = 0.04\\text{ mol}$$\n   $$m(\\text{Cu}) = 0.04 \\times 63.5 = 2.54\\text{ g} = \\mathbf{2540}\\text{ mg}$$",
+      "confidence_pct": 88
+    }
+  ],
+  "study_blueprint": [
+    {
+      "unit": "Coordination Compounds",
+      "tier": 1,
+      "pred_2027_pct": 7.97,
+      "exp_q_per_shift": 1.99,
+      "y2024_pct": 8.7,
+      "y2025_pct": 6.7,
+      "y2026_pct": 8.4,
+      "trend": "rising",
+      "nvq_risk": "Medium",
+      "study_hours": 15,
+      "predicted_topics": [
+        "VBT Hybridization, Geometry & Spin-Only Magnetic Moment",
+        "Crystal Field Theory (Δₒ vs P, CFSE, Colour & Spectrochemical Series)",
+        "Metal Carbonyls & Synergic π-Back Bonding",
+        "Structural, Geometrical (cis/trans, fac/mer) & Optical Isomerism",
+        "Werner's Theory, Stability Constants & Organometallic Applications"
+      ],
+      "predicted_subtopics": [
+        "sp³ vs dsp² in Ni(0)/Ni(II) ([Ni(CO)₄], [NiCl₄]²⁻, [Ni(CN)₄]²⁻)",
+        "d²sp³ vs sp³d² in Co(III)/Fe(II)/Fe(III)/Cr(III) complexes",
+        "CFSE of d¹–d¹⁰ strong/weak field octahedral & tetrahedral (Δₜ = 4/9 Δₒ)",
+        "Unpaired electrons, μ = √(n(n+2)) BM & ligand-field colour order",
+        "C–O vs M–C bond order/IR stretching shift in metal carbonyls",
+        "Isomer count of [M(AA)₂B₂], [M(AA)₃], [MA₃B₃], linkage/ionization/hydrate isomers"
+      ],
+      "key_trap": "Assuming [Ni(CN)₄]²⁻ and [Ni(CO)₄] share the same hybridization because both have μ = 0 BM, or miscounting unpaired electrons in low-spin d⁴ (2, not 0) and d⁵ (1)."
+    },
+    {
+      "unit": "Organic Compounds Containing Oxygen",
+      "tier": 1,
+      "pred_2027_pct": 7.61,
+      "exp_q_per_shift": 1.9,
+      "y2024_pct": 7.3,
+      "y2025_pct": 7.6,
+      "y2026_pct": 7.6,
+      "trend": "steady",
+      "nvq_risk": "Low",
+      "study_hours": 18,
+      "predicted_topics": [
+        "Aldol, Cross-Aldol, Cannizzaro & Cross-Cannizzaro Reactions",
+        "Nucleophilic Addition & Distinguishing Tests (Tollens', Fehling's, Iodoform, 2,4-DNP)",
+        "Phenol Reactions (Reimer–Tiemann, Kolbe, Bromination, Coupling) & Acidity",
+        "Williamson Ether Synthesis & Cleavage with Anhydrous HI",
+        "Carboxylic Acid Acidity, HVZ & Alcohol Oxidation/Dehydration"
+      ],
+      "predicted_subtopics": [
+        "Aromatic aldehydes fail Fehling's test but pass Tollens' test",
+        "Iodoform test positive for CH₃CO– and CH₃CH(OH)– (including ethanal, ethanol)",
+        "S_N1 vs S_N2 cleavage of unsymmetrical ethers with HI (3° alkyl & anisole cases)",
+        "Phenol + Br₂/CS₂ (mono) vs Br₂/H₂O (2,4,6-tribromophenol); PCC vs KMnO₄/CrO₃",
+        "Substituted benzoic acid/phenol pKa order (ortho effect, −M vs −I)",
+        "Clemmensen vs Wolff–Kishner selectivity for acid/base-sensitive substrates"
+      ],
+      "key_trap": "Applying S_N2 rule to tert-butyl methyl ether + HI (actually gives (CH₃)₃CI + CH₃OH via S_N1) or assuming benzaldehyde gives a red Cu₂O precipitate with Fehling's reagent."
+    },
+    {
+      "unit": "Redox Reactions and Electrochemistry",
+      "tier": 1,
+      "pred_2027_pct": 6.66,
+      "exp_q_per_shift": 1.66,
+      "y2024_pct": 6.8,
+      "y2025_pct": 7.6,
+      "y2026_pct": 5.7,
+      "trend": "falling",
+      "nvq_risk": "High",
+      "study_hours": 14,
+      "predicted_topics": [
+        "Nernst Equation, Cell EMF, ΔG° = −nFE° & Equilibrium Constant",
+        "Faraday's Laws of Electrolysis & Current Efficiency",
+        "Kohlrausch's Law, Molar Conductivity (Λm = 1000κ/C) & Ostwald Dilution",
+        "Redox Titration (KMnO₄/K₂Cr₂O₇), n-Factor & Disproportionation",
+        "Products of Electrolysis, Concentration Cells & Batteries/Fuel Cells"
+      ],
+      "predicted_subtopics": [
+        "E_cell sensitivity to [H⁺] (pH) and pressure with 0.059/n log Q",
+        "Unit traps between S cm⁻¹ and S m⁻¹ in κ → Λm and Λm → Ka",
+        "Current efficiency factor & series cells (equivalent mass ratio)",
+        "MnO₄⁻ n-factor in acidic (5), neutral/faintly alkaline (3), strongly alkaline (1)",
+        "Disproportionation of H₂O₂, Cl₂, P₄, Cu⁺, MnO₄²⁻ and comproportionation",
+        "Fuel cell (H₂–O₂) reactions and lead storage battery charging/discharging"
+      ],
+      "key_trap": "Forgetting n = 2 for Cu²⁺/SO₄²⁻ stoichiometry, ignoring % current efficiency, or using the wrong n-factor for KMnO₄ in neutral vs acidic medium."
+    },
+    {
+      "unit": "Some Basic Principles of Organic Chemistry",
+      "tier": 1,
+      "pred_2027_pct": 6.14,
+      "exp_q_per_shift": 1.54,
+      "y2024_pct": 1.8,
+      "y2025_pct": 9.6,
+      "y2026_pct": 5.5,
+      "trend": "falling",
+      "nvq_risk": "Medium",
+      "study_hours": 16,
+      "predicted_topics": [
+        "Electronic Effects (Inductive, Resonance, Hyperconjugation, SIR/SIP)",
+        "Acidity & Basicity Comparisons (Phenols, Acids, Amines, Carbanions)",
+        "Aromaticity, Anti-aromaticity & Carbocation/Carbanion/Radical Stability",
+        "Stereoisomerism (Optical Activity, Meso, Enantiomers, Diastereomers, E/Z, R/S)",
+        "Structural Isomerism, Tautomerism (Enol Content) & IUPAC Nomenclature"
+      ],
+      "predicted_subtopics": [
+        "Hückel (4n+2)π vs 4nπ rules for ions (C₃H₃⁺, C₅H₅⁻, C₇H₇⁺, C₄H₄)",
+        "Number of hyperconjugating α-H atoms vs steric stability of alkenes",
+        "Total stereoisomer count for symmetric (meso) vs unsymmetric molecules",
+        "m- vs p-substituent acidity/basicity (−I only at meta position)",
+        "High enol content in 1,3-dicarbonyls (intramolecular H-bonding) & phenol",
+        "Stability of intermediates with back-bonding (CH₃OCH₂⁺) & bridgehead anti-Bredt"
+      ],
+      "key_trap": "Counting the optically inactive meso isomer as optically active, or forgetting that −OCH₃/−NO₂ lose resonance effects at the meta position."
+    },
+    {
+      "unit": "Hydrocarbons",
+      "tier": 1,
+      "pred_2027_pct": 6.07,
+      "exp_q_per_shift": 1.52,
+      "y2024_pct": 3.9,
+      "y2025_pct": 7.0,
+      "y2026_pct": 6.3,
+      "trend": "falling",
+      "nvq_risk": "Low",
+      "study_hours": 14,
+      "predicted_topics": [
+        "Alkene Addition Pathways (Acid Hydration, OM–DM, HBO, HBr ± Peroxide)",
+        "Reductive & Oxidative Ozonolysis and Baeyer's Reagent / Hot KMnO₄",
+        "Electrophilic Aromatic Substitution (Friedel–Crafts Rearrangement, Directing Rules)",
+        "Alkynes (Acidity, Lindlar vs Birch Reduction, Hydration with HgSO₄/H₂SO₄)",
+        "Alkanes (Conformations, Free-Radical Halogenation Selectivity, Aromatization)"
+      ],
+      "predicted_subtopics": [
+        "1,2-hydride / 1,2-methyl shift in H⁺/H₂O vs no rearrangement in OM–DM & HBO",
+        "Peroxide (Kharasch) effect works ONLY for HBr, never for HCl or HI",
+        "Friedel–Crafts alkylation fails on strongly deactivated rings (–NO₂) & aniline",
+        "Cumene synthesis via 1°→2° rearrangement followed by O₂/H₃O⁺ → phenol + acetone",
+        "cis-Alkene (Lindlar/H₂, Pd-BaSO₄) vs trans-alkene (Na/liq. NH₃)",
+        "Newman projections (gauche vs anti stability in ethylene glycol vs butane)"
+      ],
+      "key_trap": "Applying the peroxide effect to HCl/HI, forgetting carbocation rearrangement in acid hydration or Friedel–Crafts alkylation, or mixing up Lindlar (cis) vs Birch (trans)."
+    },
+    {
+      "unit": "Chemical Bonding and Molecular Structure",
+      "tier": 1,
+      "pred_2027_pct": 5.7,
+      "exp_q_per_shift": 1.42,
+      "y2024_pct": 4.3,
+      "y2025_pct": 7.2,
+      "y2026_pct": 5.1,
+      "trend": "falling",
+      "nvq_risk": "Low",
+      "study_hours": 12,
+      "predicted_topics": [
+        "Molecular Orbital Theory (s–p Mixing, Bond Order, Length, Paramagnetism)",
+        "VSEPR Shapes, Lone Pairs & Bent's Rule (PF₃Cl₂, SF₄, ClF₃, XeF₂/XeF₄/XeF₆)",
+        "Dipole Moment Comparisons & Hydrogen Bonding (Intramolecular vs Intermolecular)",
+        "Fajans' Rules (Covalent Character) & Formal Charge / Lattice Energy",
+        "Resonance, Bond Angle Trends & Back Bonding (BF₃, N(SiH₃)₃)"
+      ],
+      "predicted_subtopics": [
+        "O₂, O₂⁺, O₂⁻, O₂²⁻, N₂, N₂⁺, NO, CN⁻, CO bond order & stability comparisons",
+        "s–p mixing cutoff between N₂ (π2p < σ2p) and O₂ (σ2p < π2p)",
+        "Bent's rule: electronegative atoms prefer axial positions in TBP (PCl₃F₂)",
+        "Zero vs non-zero dipole moments (BF₃, SF₄, XeF₄, NH₃ vs NF₃, cis/trans)",
+        "Lone pair–lone pair repulsion driving bond angles (H₂O > H₂S; NH₃ > PH₃)"
+      ],
+      "key_trap": "Thinking O₂'s s–p mixing ordering causes its paramagnetism, or putting F atoms equatorially in PCl₃F₂ (violating Bent's rule)."
+    },
+    {
+      "unit": "Solutions",
+      "tier": 1,
+      "pred_2027_pct": 5.46,
+      "exp_q_per_shift": 1.37,
+      "y2024_pct": 7.1,
+      "y2025_pct": 4.7,
+      "y2026_pct": 5.1,
+      "trend": "steady",
+      "nvq_risk": "High",
+      "study_hours": 10,
+      "predicted_topics": [
+        "Colligative Properties with van 't Hoff Factor (ΔTf, ΔTb, π = iCRT, RLVP)",
+        "Degree of Association (Dimerization) & Dissociation from ΔTf / ΔTb / π",
+        "Raoult's Law, Vapor-Phase Composition (y_A) & Azeotropes",
+        "Ideal vs Non-Ideal Solutions (+ve / −ve Deviations, ΔH_mix, ΔV_mix)",
+        "Henry's Law (KH Units, Gas Solubility) & Concentration Conversions"
+      ],
+      "predicted_subtopics": [
+        "i = 1 + (n−1)α for dissociation vs i = 1 − α(1 − 1/n) for association",
+        "Vapor-phase mole fraction y_A = (x_A P_A°)/P_total (distinct from liquid x_A)",
+        "Minimum-boiling (+ve dev., ethanol+acetone) vs maximum-boiling (−ve dev., HCl+H₂O)",
+        "Isotonic / hypertonic / hypotonic calculations & molar mass of polymers via π",
+        "Higher KH means lower gas solubility at fixed pressure and temperature"
+      ],
+      "key_trap": "Using i = 1 − α instead of i = 1 − α/2 for dimerizing carboxylic acids in benzene, or reporting liquid-phase x_A when vapor-phase y_A is asked."
+    },
+    {
+      "unit": "Atomic Structure",
+      "tier": 1,
+      "pred_2027_pct": 5.37,
+      "exp_q_per_shift": 1.34,
+      "y2024_pct": 4.8,
+      "y2025_pct": 5.4,
+      "y2026_pct": 5.5,
+      "trend": "steady",
+      "nvq_risk": "High",
+      "study_hours": 10,
+      "predicted_topics": [
+        "Bohr Model (r_n, v_n, E_n, Z-scaling) & Rydberg Spectral Line Series",
+        "Quantum Numbers, Radial/Angular Nodes & Probability Density Curves (4πr²ψ²)",
+        "Photoelectric Effect, Work Function, Stopping Potential & de Broglie Wavelength",
+        "Heisenberg Uncertainty Principle & Orbital Angular Momentum (√(l(l+1))ħ)",
+        "Aufbau, Pauli, Hund Rules & Electronic Configurations (Cr, Cu, Ions)"
+      ],
+      "predicted_subtopics": [
+        "Total nodes = n − 1, radial nodes = n − l − 1, angular nodes = l",
+        "Max spectral lines from n₂ → n₁: (n₂ − n₁)(n₂ − n₁ + 1)/2",
+        "Series limit (shortest λ: n₂ = ∞) vs first line (longest λ: n₂ = n₁ + 1)",
+        "de Broglie λ = h/√(2mqV) ratios for proton, deuteron, α-particle, electron",
+        "Sign/unit conversions between eV, J, nm, Å, and hc ≈ 1240 eV·nm"
+      ],
+      "key_trap": "Forgetting Z² scaling in He⁺/Li²⁺ Rydberg energies, confusing total nodes (n−1) with radial nodes (n−l−1), or subtracting 4s electrons last when forming 3d cation configurations."
+    },
+    {
+      "unit": "Some Basic Concepts in Chemistry",
+      "tier": 2,
+      "pred_2027_pct": 5.06,
+      "exp_q_per_shift": 1.26,
+      "y2024_pct": 6.2,
+      "y2025_pct": 4.5,
+      "y2026_pct": 4.8,
+      "trend": "steady",
+      "nvq_risk": "High",
+      "study_hours": 10,
+      "predicted_topics": [
+        "Limiting Reagent, Percentage Purity, Percentage Yield & Sequential Reactions",
+        "Molarity, Molality, Mole Fraction, % w/w, % w/v & Density Interconversions",
+        "Empirical / Molecular Formula & Eudiometry / Combustion Analysis",
+        "Significant Figures, Dilution/Mixing (M₁V₁ + M₂V₂) & Laws of Chemical Combination",
+        "POAC (Principle of Atom Conservation) & Equivalent Concept Bridges"
+      ],
+      "predicted_subtopics": [
+        "M = (10 × d × % w/w) / M_solute; molality from molarity & density",
+        "Limiting reagent via moles ÷ stoichiometric coefficient",
+        "STP molar volume check (22.4 L at 1 atm vs 22.7 L at 1 bar — follow stated value)",
+        "Sequential yield compounding (Y_total = Y₁ × Y₂) & unreacted excess mass",
+        "Rounding & significant figures in mixed addition/multiplication steps"
+      ],
+      "key_trap": "Skipping % purity before limiting-reagent comparison, or using solution mass instead of solvent mass in the molality denominator."
+    },
+    {
+      "unit": "d- and f-Block Elements",
+      "tier": 2,
+      "pred_2027_pct": 4.95,
+      "exp_q_per_shift": 1.24,
+      "y2024_pct": 5.5,
+      "y2025_pct": 4.9,
+      "y2026_pct": 4.6,
+      "trend": "steady",
+      "nvq_risk": "Low",
+      "study_hours": 9,
+      "predicted_topics": [
+        "K₂Cr₂O₇ & KMnO₄ Preparation, Structures, pH Equilibria & Redox Reactions",
+        "3d Electrode Potential Anomalies (E° Cu²⁺/Cu, Mn³⁺/Mn²⁺, Cr³⁺/Cr²⁺, Fe³⁺/Fe²⁺)",
+        "Lanthanoid Contraction, Zr/Hf Pair & Actinoid Oxidation States",
+        "Lanthanoid/Actinoid Redox (Ce⁴⁺, Eu²⁺, Yb²⁺, Tb⁴⁺) & Colour/Magnetism",
+        "Catalytic Activity, Interstitial Compounds, Alloys & Oxide Acidity Trends"
+      ],
+      "predicted_subtopics": [
+        "Cr₂O₇²⁻ has 6 terminal (163 pm) + 2 longer bridging (179 pm) Cr–O bonds (126°)",
+        "Chromate (yellow, basic) ↔ Dichromate (orange, acidic) interconversion",
+        "Oxide character shifts: CrO (basic) → Cr₂O₃ (amphoteric) → CrO₃ (acidic)",
+        "Paramagnetism of fⁿ ions & why Zn/Cd/Hg are non-transition (d¹⁰ in 0 and +2)",
+        "Highest oxidation states stabilized by F and O (Mn₂O₇, OsO₄, CrF₆)"
+      ],
+      "key_trap": "Assuming all 8 Cr–O bonds in Cr₂O₇²⁻ are equal, or overlooking that Cu⁺ disproportionates spontaneously in water due to Δ_hydH° of Cu²⁺."
+    },
+    {
+      "unit": "Equilibrium",
+      "tier": 2,
+      "pred_2027_pct": 4.93,
+      "exp_q_per_shift": 1.23,
+      "y2024_pct": 5.0,
+      "y2025_pct": 4.0,
+      "y2026_pct": 5.5,
+      "trend": "rising",
+      "nvq_risk": "High",
+      "study_hours": 13,
+      "predicted_topics": [
+        "Solubility Product (Ksp), Common-Ion Effect & Selective Precipitation",
+        "Kp vs Kc (Kp = Kc(RT)^Δn_g), Degree of Dissociation (α) & Le Chatelier's Principle",
+        "Buffer Solutions (Henderson–Hasselbalch) & Acid–Base Titrations",
+        "Salt Hydrolysis (Kh, h, pH for weak-acid/strong-base, weak-weak salts)",
+        "pH of Polyprotic/Mixture/Ultra-Dilute Acids (10⁻⁸ M HCl)"
+      ],
+      "predicted_subtopics": [
+        "Binary/ternary/quaternary Ksp forms (s², 4s³, 27s⁴) & buffered pH solubility",
+        "Exact Kp derivation from α for PCl₅, N₂O₄, 2NH₃, 2HI dissociations",
+        "pH of weak acid + weak base salt independent of concentration: 7 + ½(pKa − pKb)",
+        "Maximum buffer capacity when [salt]/[acid] = 1 (pH = pKa)",
+        "ΔG = ΔG° + RT ln Q; effect of inert gas at constant V vs constant P"
+      ],
+      "key_trap": "Writing Ksp = s³ instead of 4s³ for M(OH)₂, forgetting Kw contribution for 10⁻⁸ M HCl (pH ≈ 6.98, never 8), or ignoring inert gas pressure conditions."
+    },
+    {
+      "unit": "Chemical Thermodynamics",
+      "tier": 2,
+      "pred_2027_pct": 4.85,
+      "exp_q_per_shift": 1.21,
+      "y2024_pct": 5.9,
+      "y2025_pct": 3.7,
+      "y2026_pct": 5.1,
+      "trend": "rising",
+      "nvq_risk": "High",
+      "study_hours": 12,
+      "predicted_topics": [
+        "First Law, ΔH = ΔU + Δn_g RT & Bomb Calorimeter Calculations",
+        "Work in Isothermal/Adiabatic Reversible vs Irreversible Processes",
+        "Hess's Law, Enthalpies of Formation/Combustion/Bond Dissociation",
+        "Entropy Change (ΔS_sys, ΔS_surr, ΔS_total) & Gibbs Energy Spontaneity",
+        "ΔG° = −RT ln K & Ellingham / Temperature Crossover (T = ΔH/ΔS)"
+      ],
+      "predicted_subtopics": [
+        "Physical state check for H₂O(l) vs H₂O(g) in Δn_g calculations",
+        "Chemistry sign convention: w = −P_extΔV (compression positive, expansion negative)",
+        "ΔH_rxn = ΣBE(reactants) − ΣBE(products) vs ΣΔHf°(products) − ΣΔHf°(reactants)",
+        "Spontaneity matrix for all four (±ΔH, ±ΔS) sign combinations",
+        "Adiabatic reversible (TV^(γ−1) = const) vs irreversible temperature/work comparison"
+      ],
+      "key_trap": "Reversing the bond-enthalpy subtraction formula (products − reactants instead of reactants − products) or counting liquid H₂O inside Δn_g."
+    },
+    {
+      "unit": "Chemical Kinetics",
+      "tier": 2,
+      "pred_2027_pct": 4.57,
+      "exp_q_per_shift": 1.14,
+      "y2024_pct": 4.3,
+      "y2025_pct": 3.4,
+      "y2026_pct": 5.5,
+      "trend": "rising",
+      "nvq_risk": "High",
+      "study_hours": 10,
+      "predicted_topics": [
+        "First-Order Kinetics (Gas-Phase Pressure–Time, t₉₉.₉/t₅₀ Ratios, Titration Data)",
+        "Zero-Order, Second-Order & Pseudo-First-Order Rate Laws / Units of k",
+        "Arrhenius Equation (Ea from log(k₂/k₁), Slope/Intercept Plots, Catalyst Effect)",
+        "Parallel & Sequential First-Order Concept + Collision Theory",
+        "Order vs Molecularity & Initial-Rates Method"
+      ],
+      "predicted_subtopics": [
+        "First-order half-life independent of [A]₀; t₉₉.₉ ≈ 10 t₅₀, t₇₅ = 2 t₅₀, t₉₉ = 2 t₉₀",
+        "Gas pressure formula k = (2.303/t) log((n−1)P₀ / (nP₀ − Pₜ)) for A → nB",
+        "Arrhenius ln k vs 1/T slope = −Ea/R; catalyst lowers Ea without changing ΔH",
+        "Unit of k = (mol L⁻¹)^(1−n) s⁻¹ instantly identifies reaction order",
+        "Zero-order t₅₀ = [A]₀/(2k), complete reaction time = [A]₀/k"
+      ],
+      "key_trap": "Treating first-order pressure growth as linear (zero-order) or confusing stoichiometry of P_t = P₀ + (n−1)x when n ≠ 2."
+    },
+    {
+      "unit": "Organic Compounds Containing Nitrogen",
+      "tier": 2,
+      "pred_2027_pct": 4.46,
+      "exp_q_per_shift": 1.12,
+      "y2024_pct": 4.8,
+      "y2025_pct": 2.5,
+      "y2026_pct": 5.7,
+      "trend": "rising",
+      "nvq_risk": "Low",
+      "study_hours": 11,
+      "predicted_topics": [
+        "Diazonium Salt Reactions (Sandmeyer, Gattermann, Balz–Schiemann, H₃PO₂, Coupling)",
+        "Amine Basicity (Gas vs Aqueous Phase, Inductive + Solvation + Steric Balance)",
+        "Hofmann Bromamide Degradation & Gabriel Phthalimide Synthesis",
+        "Distinguishing Tests: Hinsberg (PhSO₂Cl), Carbylamine & Nitrous Acid",
+        "Electrophilic Substitution on Aniline (Acetylation Protection, Meta-Nitration Anomaly)"
+      ],
+      "predicted_subtopics": [
+        "Aqueous pKb/basicity: Et₂NH > Et₃N > EtNH₂ > NH₃ vs Me₂NH > MeNH₂ > Me₃N > NH₃",
+        "Direct nitration of aniline yields 47% m-nitroaniline via anilinium ion formation",
+        "Aniline fails Friedel–Crafts reaction (forms Lewis acid–base adduct with AlCl₃)",
+        "Gabriel phthalimide yields ONLY 1° aliphatic amines (fails for aryl/tert-alkyl)",
+        "Hinsberg product solubility: 1° (soluble in KOH), 2° (insoluble), 3° (no reaction)"
+      ],
+      "key_trap": "Predicting benzene → phenol instead of benzene with H₃PO₂/H₂O on diazonium salt, or forgetting the ethyl vs methyl 3°/1° flip in aqueous basicity."
+    },
+    {
+      "unit": "p-Block Elements",
+      "tier": 2,
+      "pred_2027_pct": 4.24,
+      "exp_q_per_shift": 1.06,
+      "y2024_pct": 9.1,
+      "y2025_pct": 5.0,
+      "y2026_pct": 3.8,
+      "trend": "falling",
+      "nvq_risk": "Low",
+      "study_hours": 7,
+      "predicted_topics": [
+        "Inert Pair Effect & Oxidation State Trends (Groups 13–18)",
+        "Anomalous First-Row Behaviour (N/O/F/B/C) & pπ–pπ vs dπ–pπ Bonding",
+        "Bond Enthalpy Anomalies (F–F < Cl–Cl, N–N < P–P, O–O < S–S)",
+        "Catenation, Allotropy (C, P, S) & Hydride/Halide/Oxide Acid–Base Trends",
+        "Lewis Acidity (BF₃ < BCl₃ < BBr₃) & Hydrolysis Mechanisms (SiCl₄, NCl₃, PCl₃)"
+      ],
+      "predicted_subtopics": [
+        "Structural cap (~4.0% weightage since 2025): prioritize general trends over deleted industrial processes",
+        "Oxidation state stability: Tl⁺ > Tl³⁺, Pb²⁺ > Pb⁴⁺, Bi³⁺ > Bi⁵⁺",
+        "Hydride b.p. & reducing power: HF > HI > HBr > HCl; H₂O > H₂Te > H₂Se > H₂S",
+        "pπ–pπ back-bonding reduces Lewis acidity of BF₃ compared to BBr₃/BI₃",
+        "Max covalency of 2nd-period elements limited to 4 (absence of d-orbitals)"
+      ],
+      "key_trap": "Over-investing 15–20 hours in permanently trimmed p-block compound memorization instead of mastering core general trends, or reversing BF₃ vs BBr₃ Lewis acidity."
+    },
+    {
+      "unit": "Biomolecules",
+      "tier": 2,
+      "pred_2027_pct": 3.9,
+      "exp_q_per_shift": 0.97,
+      "y2024_pct": 3.7,
+      "y2025_pct": 3.0,
+      "y2026_pct": 4.6,
+      "trend": "rising",
+      "nvq_risk": "Medium",
+      "study_hours": 7,
+      "predicted_topics": [
+        "Carbohydrates: Reducing vs Non-Reducing, Mutarotation, Glycosidic Bonds & Anomers",
+        "Amino Acids: Essential List, Zwitterion, Isoelectric Point & Peptide Linkages",
+        "Proteins: 1°/2° (α-helix, β-sheet)/3°/4° Structures & Denaturation",
+        "Nucleic Acids: DNA vs RNA (Sugars, Bases, Chargaff's Rule, Phosphodiester Bond)",
+        "Vitamins (Fat/Water-Soluble, Deficiency Diseases) & Hormones"
+      ],
+      "predicted_subtopics": [
+        "Sucrose (non-reducing, α1–β2) vs Maltose (α1–4), Lactose (β1–4), Cellulose (β1–4)",
+        "Glucose chemical reactions (Br₂/H₂O, HNO₃, HI, Ac₂O, NH₂OH, HCN)",
+        "Amylose (water-soluble, α1–4 linear) vs Amylopectin (insoluble, α1–4 & α1–6 branched)",
+        "Essential amino acids (PVT TIM HALL mnemonic) & acidic/basic/neutral side chains",
+        "Water-soluble (B-complex except B₁₂ storage, C) vs fat-soluble (A, D, E, K)"
+      ],
+      "key_trap": "Calling sucrose a reducing sugar or mutarotating, or mixing up α- and β-glycosidic linkages between starch (amylose/amylopectin) and cellulose."
+    },
+    {
+      "unit": "Classification of Elements and Periodicity",
+      "tier": 3,
+      "pred_2027_pct": 3.87,
+      "exp_q_per_shift": 0.97,
+      "y2024_pct": 3.7,
+      "y2025_pct": 3.7,
+      "y2026_pct": 4.0,
+      "trend": "steady",
+      "nvq_risk": "Low",
+      "study_hours": 5,
+      "predicted_topics": [
+        "Ionization Enthalpy Anomalies (Be > B, N > O, Ga > Al, Tl > In, IE₂ of Na/Mg)",
+        "Electron Gain Enthalpy Anomalies (Cl > F, S > O, Noble Gas Positive Δ_egH)",
+        "Isoelectronic Ionic Radii & Covalent/Metallic Radius Trends",
+        "Oxide Character (Acidic, Basic, Amphoteric, Neutral: CO, NO, N₂O)",
+        "Electronegativity Scales & Diagonal Relationships (Li–Mg, Be–Al, B–Si)"
+      ],
+      "predicted_subtopics": [
+        "Δ_egH order: Cl > F > Br > I and S > Se > Te > O (magnitude)",
+        "Amphoteric oxides: Al₂O₃, ZnO, SnO/SnO₂, PbO/PbO₂, BeO, As₂O₃, Ga₂O₃",
+        "IE₂ spike when breaking noble-gas core (IE₂ of Na > Mg; IE₂ of O > N)",
+        "Screening effect order s > p > d > f driving Period 4/6 irregularities",
+        "IUPAC systematic naming for elements Z > 100 (e.g., Unnilquadium)"
+      ],
+      "key_trap": "Forgetting N has higher IE₁ than O while O has higher IE₂ than N, or assuming F has the most negative electron gain enthalpy."
+    },
+    {
+      "unit": "Purification and Characterisation of Organic Compounds",
+      "tier": 3,
+      "pred_2027_pct": 3.72,
+      "exp_q_per_shift": 0.93,
+      "y2024_pct": 3.0,
+      "y2025_pct": 3.7,
+      "y2026_pct": 4.0,
+      "trend": "steady",
+      "nvq_risk": "Medium",
+      "study_hours": 5,
+      "predicted_topics": [
+        "Distillation Methods (Simple, Fractional, Reduced Pressure, Steam) & Chromatography",
+        "Lassaigne's Test Colours & Chemistry (N, S, N+S, Halogens)",
+        "Kjeldahl & Dumas Quantitative Estimation of Nitrogen",
+        "Carius Estimation of Halogens, Sulphur & Phosphorus",
+        "Sublimation, Differential Extraction & Rf Value Calculations"
+      ],
+      "predicted_subtopics": [
+        "Blood-red [Fe(SCN)]²⁺ (N+S), Prussian blue (N), violet [Fe(CN)₅NOS]⁴⁻ (S)",
+        "Kjeldahl fails for –NO₂, azo (–N=N–), and ring-N (pyridine) compounds",
+        "Steam distillation for o-/p-nitrophenol; reduced pressure for glycerol",
+        "%N (Kjeldahl) = 1.4 × M × V_eq / w; Dumas = (28/22400) × V_STP / w × 100",
+        "Acidifying Lassaigne's extract with conc. HNO₃ before AgNO₃ removes CN⁻/S²⁻"
+      ],
+      "key_trap": "Applying Kjeldahl's formula to nitrobenzene or pyridine, or forgetting the stoichiometric factor (×2 for dibasic H₂SO₄) in acid-back-titration."
+    },
+    {
+      "unit": "Organic Compounds Containing Halogens",
+      "tier": 3,
+      "pred_2027_pct": 2.46,
+      "exp_q_per_shift": 0.61,
+      "y2024_pct": 2.3,
+      "y2025_pct": 3.2,
+      "y2026_pct": 1.9,
+      "trend": "falling",
+      "nvq_risk": "Low",
+      "study_hours": 7,
+      "predicted_topics": [
+        "S_N1 vs S_N2 Reactivity Orders, Stereochemistry & Solvent Effects",
+        "Ambident Nucleophiles (KCN vs AgCN, KNO₂ vs AgNO₂)",
+        "β-Elimination (E2 Anti-Periplanar, Saytzeff vs Hofmann Products)",
+        "Haloarenes (Low S_N Reactivity, Dow's Process, S_NAr with –NO₂)",
+        "Finkelstein, Swarts, Wurtz/Wurtz–Fittig & Grignard Reagent Reactions"
+      ],
+      "predicted_subtopics": [
+        "Benzylic S_N1 order: p-OCH₃ > H > m-OCH₃ > p-NO₂ (meta −I effect)",
+        "Polar protic favors S_N1; polar aprotic (DMSO, DMF, acetone) favors S_N2",
+        "Racemization with slight inversion excess in S_N1; 100% Walden inversion in S_N2",
+        "Aryl halides unreactive to Aq. AgNO₃; bridgehead halides unreactive to both S_N1/S_N2",
+        "Polyhalogen environmental facts (DDT, freons, CHCl₃ → phosgene)"
+      ],
+      "key_trap": "Putting m-methoxybenzyl chloride ahead of benzyl chloride in S_N1 rate, or writing cyanide (R–CN) as major product with AgCN."
+    },
+    {
+      "unit": "Principles Related to Practical Chemistry",
+      "tier": 3,
+      "pred_2027_pct": 1.99,
+      "exp_q_per_shift": 0.5,
+      "y2024_pct": 1.8,
+      "y2025_pct": 2.7,
+      "y2026_pct": 1.5,
+      "trend": "falling",
+      "nvq_risk": "Low",
+      "study_hours": 5,
+      "predicted_topics": [
+        "Cation Group Analysis (Groups I–V Group Reagents & Confirmatory Tests)",
+        "Anion Confirmatory Tests (Chromyl Chloride, Brown Ring, Layer Test, CO₃²⁻/SO₃²⁻)",
+        "Redox Titration Indicators (Self-indicator KMnO₄, Starch for Iodometry, Oxalic Acid)",
+        "Preparation & Properties of Mohr's Salt, Potash Alum, Acetanilide, Iodoform",
+        "Flame Test Colours & Borax Bead / Functional Group Bench Tests"
+      ],
+      "predicted_subtopics": [
+        "Group III reagent NH₄Cl + NH₄OH suppresses [OH⁻] so Mg(OH)₂/Mn(OH)₂ stay soluble",
+        "Chromyl chloride test fails for covalent chlorides (HgCl₂, AgCl, PbCl₂, SnCl₂)",
+        "Brown ring complex [Fe(H₂O)₅(NO)]²⁺ (Fe in +1, NO⁺; μ = √15 BM)",
+        "ZnS/MnS precipitate in Group IV (basic H₂S), CuS/PbS/CdS in Group II (acidic H₂S)",
+        "Mohr's salt vs KMnO₄ titration needs dil. H₂SO₄ (never HCl or HNO₃)"
+      ],
+      "key_trap": "Using HCl instead of dil. H₂SO₄ in KMnO₄ titrations (KMnO₄ oxidizes Cl⁻ to Cl₂!), or reporting Fe as +2 instead of +1 in the brown-ring complex."
+    }
+  ]
+}

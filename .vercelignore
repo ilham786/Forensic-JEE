@@ -1,0 +1,16 @@
+.git
+assets
+README.md
+LICENSE
+**/scripts
+**/*.py
+**/*.md
+JEE_Backtest_2020_2025/papers
+JEE_Backtest_2020_2025/analysis
+JEE_Backtest_2020_2025/comparison
+JEE_Backtest_2020_2025/prediction
+JEE_Backtest_2026_v2/actual_2026_LOCKED
+JEE_Backtest_2026_v2/comparison
+JEE_Backtest_2026_v2/lessons
+JEE_Backtest_2026_v2/prediction
+JEE_2027_Command_Center/data

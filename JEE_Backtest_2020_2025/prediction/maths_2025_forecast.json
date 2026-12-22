@@ -1,0 +1,609 @@
+{
+  "subject": "maths",
+  "model_version": "blind_empirical_bayes_2020_2024_v1",
+  "exam_pattern_2025": {
+    "total_questions": 25,
+    "section_a_mcq": 20,
+    "section_b_compulsory_integer": 5,
+    "optional_choice_in_section_b": false,
+    "syllabus_regime": "post-2024 rationalized (same as 2024; deleted Mathematical Reasoning, Mathematical Induction, Heights & Distances, 3D Planes, Rolle/LMVT)"
+  },
+  "data_basis": "100% blind forecast derived strictly from JEE Main 2020-2024 empirical question data (109 shifts, 3,143 total Maths questions: 400 in 2020, 762 in 2021, 673 in 2022, 710 in 2023, 598 in 2024; ~99.7% text-complete in 2024 with 598/600 questions across 20 shifts, ~99% overall). Key structural findings: (1) Post-rationalization deletions removed 4.49% of 2020-2023 weight (mathematical-reasoning 3.38%, height-and-distance 0.83%, standalone logarithm 0.28%), which redistributed in 2024 to differential-equations (4.79%->6.19%), straight-lines (2.44%->4.01%), definite-integration (6.40%->7.19%), vector-algebra (5.07%->5.85%), area-under-the-curves (2.95%->3.68%), functions (3.06%->3.68%), sets-and-relations (2.00%->2.68%), differentiation (1.41%->2.51%), and trigonometric-functions-and-equations (0.04%->1.34%). (2) Eight chapters achieved 20/20 shift presence in 2024: 3d-geometry, definite-integration, matrices-and-determinants, differential-equations, vector-algebra, sequences-and-series, probability, and area-under-the-curves. (3) Methodology: 65% post-rationalization 2024 share + 35% renormalized 2020-2023 retained-only share, combined with an explicit 20 MCQ + 5 NVQ decomposition using empirical-Bayes shrunk chapter NVQ% (global retained NVQ=32.45%, pseudocount m=30). Halving Section B from 10->5 NVQs slightly trims high-NVQ chapters (P&C 59.7%, Binomial 49.7%, Statistics 43.5%, Sets 40.3%, Seq&Ser 40.1%) relative to low-NVQ MCQ-heavy chapters (Trig Ratios 14.7%, ITF 15.5%, Ellipse 17.5%, Probability 20.0%, Straight Lines 23.3%, AOD 24.4%, DE 25.8%). All 25 blueprint slots represent the exact Joint-Poisson optimal multiplicity allocation (4 double-slot chapters + 17 single-slot chapters = 21 distinct chapters), and Q21-Q25 match the exact Top-5 E[NVQ] chapters. Confidence % values reflect calibrated exact topic+type single-shift probability (mean ~40.8%, ~10.2 expected exact topic hits; chapter-level expectation higher at ~16-18/25).",
+  "chapter_weight_forecast": [
+    {
+      "chapter": "3d-geometry",
+      "expected_q_per_shift": 1.86,
+      "confidence_range": [
+        1.11,
+        2.61
+      ],
+      "trend_2020_2024": "Counts 17/54/50/72/43 (tot 236); Sh%20-23=7.58% -> Sh%24=7.19%; Pres(24)=20/20; NVQ%=32.6%; slope=+0.89/yr",
+      "rationale": "Retained #1 rank in 2024 (43 Qs, 20/20 shifts) despite deletion of 3D Planes (54->0). Weight shifted almost entirely to lines-in-space (36/43 Qs in 2024, 1.80/shift) plus direction cosines/ratios (5/43). Strongest candidate for 2 Qs (1 MCQ + 1 NVQ) on a 25-Q shift."
+    },
+    {
+      "chapter": "definite-integration",
+      "expected_q_per_shift": 1.76,
+      "confidence_range": [
+        1.03,
+        2.49
+      ],
+      "trend_2020_2024": "Counts 20/58/46/39/43 (tot 206); Sh%20-23=6.40% -> Sh%24=7.19%; Pres(24)=20/20; NVQ%=31.6%; slope=+0.23/yr",
+      "rationale": "Consistently top-2/3 across 2020-2024 and rose from 6.40% to 7.19% in 2024 (20/20 shifts). Dominated by properties-of-definite-integration (34/43 in 2024) and newton-lebnitz-rule (7/43, 42.9% NVQ). 31.6% NVQ keeps both MCQ and NVQ exposure strong."
+    },
+    {
+      "chapter": "matrices-and-determinants",
+      "expected_q_per_shift": 1.79,
+      "confidence_range": [
+        1.05,
+        2.53
+      ],
+      "trend_2020_2024": "Counts 31/61/46/47/40 (tot 225); Sh%20-23=7.27% -> Sh%24=6.69%; Pres(24)=20/20; NVQ%=28.4%; slope=-0.35/yr",
+      "rationale": "Evergreen pillar (20/20 shifts in 2024, 225 Qs total). Minor dip (-0.35/yr) reflects NCERT trimming elementary determinant operations (properties-of-determinants fell 11->3 in 2024), offset by linear-system solutions (15/40), adjoint-of-a-matrix (0->6), and trace-of-a-matrix (1->4). Low-moderate NVQ% (28.4%) cushions 30->25 cut."
+    },
+    {
+      "chapter": "differential-equations",
+      "expected_q_per_shift": 1.49,
+      "confidence_range": [
+        0.82,
+        2.16
+      ],
+      "trend_2020_2024": "Counts 16/42/39/25/37 (tot 159); Sh%20-23=4.79% -> Sh%24=6.19%; Pres(24)=20/20; NVQ%=25.8%; slope=+0.24/yr",
+      "rationale": "Post-rationalization surge from 4.79% (2020-23) to 6.19% in 2024 (37 Qs, 20/20 shifts). Low NVQ% (25.8%) means the 20 MCQ + 5 NVQ pattern preserves a larger share of its questions. Split cleanly between separable/homogeneous (20/37) and first-order linear DEs (15/37)."
+    },
+    {
+      "chapter": "vector-algebra",
+      "expected_q_per_shift": 1.44,
+      "confidence_range": [
+        0.78,
+        2.1
+      ],
+      "trend_2020_2024": "Counts 16/37/28/48/35 (tot 164); Sh%20-23=5.07% -> Sh%24=5.85%; Pres(24)=20/20; NVQ%=28.7%; slope=+0.56/yr",
+      "rationale": "Rising trend (+0.56/yr; 5.07%->5.85% in 2024, 20/20 shifts). Cross product and its applications surged to 25/35 Qs (17/20 shifts) in 2024 while scalar triple product fell sharply (2/35 in 2024 vs 40 all-time) following 3D/vector rationalization."
+    },
+    {
+      "chapter": "sequences-and-series",
+      "expected_q_per_shift": 1.37,
+      "confidence_range": [
+        0.73,
+        2.01
+      ],
+      "trend_2020_2024": "Counts 27/37/35/39/34 (tot 172); Sh%20-23=5.42% -> Sh%24=5.69%; Pres(24)=20/20; NVQ%=40.1%; slope=-0.15/yr",
+      "rationale": "High consistency (20/20 shifts in 2024, 172 total, steady ~5.5%). High historical NVQ% (40.1%, summation-of-series 55.6% NVQ in 2024) trims slightly under the 10->5 NVQ cut, yet remains a top-3 Section B integer target alongside AP/GP MCQs."
+    },
+    {
+      "chapter": "limits-continuity-and-differentiability",
+      "expected_q_per_shift": 1.22,
+      "confidence_range": [
+        0.61,
+        1.83
+      ],
+      "trend_2020_2024": "Counts 24/49/33/20/28 (tot 154); Sh%20-23=4.95% -> Sh%24=4.68%; Pres(24)=17/20; NVQ%=31.2%; slope=-0.62/yr",
+      "rationale": "Core calculus anchor (17/20 in 2024, 4.68%). Negative multi-year slope (-0.62/yr) reflects moderation from a 2021 peak (49 Qs), stabilizing around 20-28 Qs/yr. Continuity (9/28) and differentiability (7/28) dominate over algebraic limits."
+    },
+    {
+      "chapter": "application-of-derivatives",
+      "expected_q_per_shift": 1.14,
+      "confidence_range": [
+        0.55,
+        1.73
+      ],
+      "trend_2020_2024": "Counts 25/33/32/19/26 (tot 135); Sh%20-23=4.28% -> Sh%24=4.35%; Pres(24)=18/20; NVQ%=24.4%; slope=-0.55/yr",
+      "rationale": "Deletion of Tangent & Normal (29->0 in 2024) and Rolle/LMVT redirected nearly all weight to maxima-and-minima (14/26, 12/20 shifts) and monotonicity (9/26, 8/20 shifts). Low NVQ% (24.4%) preserves strong MCQ representation."
+    },
+    {
+      "chapter": "probability",
+      "expected_q_per_shift": 1.16,
+      "confidence_range": [
+        0.57,
+        1.75
+      ],
+      "trend_2020_2024": "Counts 16/33/33/27/26 (tot 135); Sh%20-23=4.28% -> Sh%24=4.35%; Pres(24)=20/20; NVQ%=20.0%; slope=+0.02/yr",
+      "rationale": "Ultra-stable 20/20 presence in 2024 (~4.3% every period, slope +0.02/yr). Lowest NVQ% among major chapters (20.0% overall, 0% in 2024 for Bayes & P&C-probability), giving it a relative boost when MCQ slots stay at 20 while NVQs halve to 5."
+    },
+    {
+      "chapter": "complex-numbers",
+      "expected_q_per_shift": 1.01,
+      "confidence_range": [
+        0.46,
+        1.56
+      ],
+      "trend_2020_2024": "Counts 15/29/26/24/24 (tot 118); Sh%20-23=3.69% -> Sh%24=4.01%; Pres(24)=19/20; NVQ%=28.0%; slope=+0.01/yr",
+      "rationale": "Steady ~3.7-4.0% share (19/20 shifts in 2024, slope +0.01/yr). Algebra of complex numbers rose steadily (2->3->5->7->10 in 2024), complemented by coordinate-geometry locus problems (6/24) and modulus properties (4/24)."
+    },
+    {
+      "chapter": "straight-lines-and-pair-of-straight-lines",
+      "expected_q_per_shift": 0.91,
+      "confidence_range": [
+        0.39,
+        1.43
+      ],
+      "trend_2020_2024": "Counts 11/21/18/12/24 (tot 86); Sh%20-23=2.44% -> Sh%24=4.01%; Pres(24)=17/20; NVQ%=23.3%; slope=+0.14/yr",
+      "rationale": "Sharp 2024 jump from 2.44% (2020-23) to 4.01% (24 Qs, 17/20 shifts) after coordinate/calculus deletions; 65/35 shrinkage moderates noise to 0.91 Q/shift. Low NVQ% (23.3%) favors MCQ retention. Led by distance-of-a-point-from-a-line (1->6) and various forms (5)."
+    },
+    {
+      "chapter": "binomial-theorem",
+      "expected_q_per_shift": 1.01,
+      "confidence_range": [
+        0.46,
+        1.56
+      ],
+      "trend_2020_2024": "Counts 18/39/29/46/23 (tot 155); Sh%20-23=5.19% -> Sh%24=3.85%; Pres(24)=18/20; NVQ%=49.7%; slope=+0.01/yr",
+      "rationale": "65/35 blend tempers the 2023->2024 dip (46->23 Qs, 5.19%->3.85%), leaving ~1.01 Q/shift. Very high NVQ% (49.7%, general-term 60.0% NVQ in 2024) exposes it to the 10->5 NVQ reduction, though it remains a top-5 Section B integer archetype."
+    },
+    {
+      "chapter": "functions",
+      "expected_q_per_shift": 0.89,
+      "confidence_range": [
+        0.37,
+        1.41
+      ],
+      "trend_2020_2024": "Counts 9/21/21/27/22 (tot 100); Sh%20-23=3.06% -> Sh%24=3.68%; Pres(24)=17/20; NVQ%=30.0%; slope=+0.39/yr",
+      "rationale": "Steady climb (+0.39/yr; 3.06%->3.68% in 2024, 17/20 shifts). Well balanced across composite functions (6/22), classification one-one/onto (5/22), range (4/22), and domain (4/22), with moderate 30.0% NVQ rate."
+    },
+    {
+      "chapter": "area-under-the-curves",
+      "expected_q_per_shift": 0.84,
+      "confidence_range": [
+        0.4,
+        1.34
+      ],
+      "trend_2020_2024": "Counts 11/17/21/26/22 (tot 97); Sh%20-23=2.95% -> Sh%24=3.68%; Pres(24)=20/20; NVQ%=39.2%; slope=+0.33/yr",
+      "rationale": "100% shift presence in 2024 (20/20 shifts, rising +0.33/yr to 3.68%). Almost exclusively area-bounded-between-the-curves (93/97 all-time, 22/22 in 2024). Elevated NVQ% (39.2% all, 45.5% in 2024) trims slightly from 1.10/30 to 0.84/25."
+    },
+    {
+      "chapter": "permutations-and-combinations",
+      "expected_q_per_shift": 0.84,
+      "confidence_range": [
+        0.34,
+        1.34
+      ],
+      "trend_2020_2024": "Counts 16/24/21/47/21 (tot 129); Sh%20-23=4.24% -> Sh%24=3.51%; Pres(24)=16/20; NVQ%=59.7%; slope=+0.25/yr",
+      "rationale": "High variance (21 in 2022, 47 in 2023, 21 in 2024; 16/20 shifts in 2024). Highest NVQ% of all retained chapters (59.7% all-time), so halving Section B from 10->5 NVQs pulls expected count down to 0.84/shift while keeping it top-4 for integer slots."
+    },
+    {
+      "chapter": "circle",
+      "expected_q_per_shift": 0.82,
+      "confidence_range": [
+        0.32,
+        1.32
+      ],
+      "trend_2020_2024": "Counts 9/28/24/19/20 (tot 100); Sh%20-23=3.14% -> Sh%24=3.34%; Pres(24)=18/20; NVQ%=34.0%; slope=+0.12/yr",
+      "rationale": "Reliable coordinate anchor (18/20 in 2024, 3.14%->3.34%, slope +0.12/yr). Shifted toward basic-theorems-of-a-circle (5/20, 100% MCQ in 2024) and common tangents/position (3/20) as pure tangent-normal problems moderated."
+    },
+    {
+      "chapter": "quadratic-equation-and-inequalities",
+      "expected_q_per_shift": 0.81,
+      "confidence_range": [
+        0.31,
+        1.31
+      ],
+      "trend_2020_2024": "Counts 18/25/25/22/18 (tot 108); Sh%20-23=3.54% -> Sh%24=3.01%; Pres(24)=17/20; NVQ%=33.3%; slope=-0.32/yr",
+      "rationale": "Mildly softening (-0.32/yr; 3.54%->3.01% in 2024, 17/20 shifts). Centered strongly on relation-between-roots-and-coefficients (9/18 in 2024, 77.8% MCQ), plus modulus equations (4/18, 100% NVQ in 2024)."
+    },
+    {
+      "chapter": "sets-and-relations",
+      "expected_q_per_shift": 0.6,
+      "confidence_range": [
+        0.17,
+        1.03
+      ],
+      "trend_2020_2024": "Counts 9/10/12/20/16 (tot 67); Sh%20-23=2.00% -> Sh%24=2.68%; Pres(24)=15/20; NVQ%=40.3%; slope=+0.24/yr",
+      "rationale": "Consistent post-2022 growth (+0.24/yr; 2.00%->2.68% in 2024, 15/20 shifts). Bifurcated between equivalence/RST checks (7/16, 100% MCQ in 2024) and counting relations/subsets (7/16, 71.4% NVQ in 2024)."
+    },
+    {
+      "chapter": "statistics",
+      "expected_q_per_shift": 0.63,
+      "confidence_range": [
+        0.19,
+        1.07
+      ],
+      "trend_2020_2024": "Counts 15/20/13/22/15 (tot 85); Sh%20-23=2.75% -> Sh%24=2.51%; Pres(24)=15/20; NVQ%=43.5%; slope=-0.20/yr",
+      "rationale": "Consistent 15/20 shifts in 2024 (~2.5-2.75% share). Dominated by variance/SD/mean-deviation (78/85 all-time, 14/15 in 2024). High historical NVQ% (43.5%) nudges expectation to 0.63/25, though 2024 saw 64.3% MCQ."
+    },
+    {
+      "chapter": "differentiation",
+      "expected_q_per_shift": 0.55,
+      "confidence_range": [
+        0.14,
+        0.96
+      ],
+      "trend_2020_2024": "Counts 10/4/9/13/15 (tot 51); Sh%20-23=1.41% -> Sh%24=2.51%; Pres(24)=13/20; NVQ%=27.5%; slope=+0.13/yr",
+      "rationale": "Jumped from 1.41% (2020-23) to 2.51% in 2024 (15 Qs, 13/20 shifts), led by successive-differentiation (5/15) and methods-of-differentiation (5/15). Blended 65/35 gives 0.55 Q/shift (~43% single-shift presence)."
+    },
+    {
+      "chapter": "parabola",
+      "expected_q_per_shift": 0.58,
+      "confidence_range": [
+        0.16,
+        1.0
+      ],
+      "trend_2020_2024": "Counts 11/18/23/19/12 (tot 83); Sh%20-23=2.79% -> Sh%24=2.01%; Pres(24)=9/20; NVQ%=33.7%; slope=-0.12/yr",
+      "rationale": "Highest-weight conic historically (83 total) and in 2024 (12 Qs, 2.01%), though appearing in only 9/20 shifts due to conic rotation. Combined Conics (parabola+ellipse+hyperbola) expects 1.44 Qs/shift (~78-84% chance of >=1 conic per shift)."
+    },
+    {
+      "chapter": "hyperbola",
+      "expected_q_per_shift": 0.44,
+      "confidence_range": [
+        0.08,
+        0.8
+      ],
+      "trend_2020_2024": "Counts 8/9/15/9/11 (tot 52); Sh%20-23=1.61% -> Sh%24=1.84%; Pres(24)=10/20; NVQ%=36.5%; slope=-0.02/yr",
+      "rationale": "Stable ~1.6-1.8% share (10/20 shifts in 2024, slope -0.02/yr). Reoriented post-2024 to basic-definition-and-parametric-representation (8/11 in 2024; eccentricity & foci triangle area) as normal-to-hyperbola dropped to 0."
+    },
+    {
+      "chapter": "inverse-trigonometric-functions",
+      "expected_q_per_shift": 0.42,
+      "confidence_range": [
+        0.06,
+        0.78
+      ],
+      "trend_2020_2024": "Counts 3/17/20/10/8 (tot 58); Sh%20-23=1.96% -> Sh%24=1.34%; Pres(24)=8/20; NVQ%=15.5%; slope=+0.04/yr",
+      "rationale": "Moderated from 2021-22 peak (17, 20) to 10 (2023) and 8 (2024, 8/20 shifts). Very low NVQ% (15.5%) helps preserve MCQ odds (~0.42 Q/shift), split between principal-value (4/8) and properties (3/8)."
+    },
+    {
+      "chapter": "ellipse",
+      "expected_q_per_shift": 0.42,
+      "confidence_range": [
+        0.07,
+        0.77
+      ],
+      "trend_2020_2024": "Counts 9/16/12/12/8 (tot 57); Sh%20-23=1.93% -> Sh%24=1.34%; Pres(24)=8/20; NVQ%=17.5%; slope=-0.22/yr",
+      "rationale": "Declining slope (-0.22/yr; 1.93%->1.34%, 8/20 shifts in 2024) as tangent-to-ellipse (18->0) and normal-to-ellipse (5->0) dropped. Nearly all 2024 weight sits in basic-definition/eccentricity/parametric problems (5/8, 100% MCQ)."
+    },
+    {
+      "chapter": "indefinite-integrals",
+      "expected_q_per_shift": 0.34,
+      "confidence_range": [
+        0.02,
+        0.66
+      ],
+      "trend_2020_2024": "Counts 9/10/4/9/8 (tot 40); Sh%20-23=1.26% -> Sh%24=1.34%; Pres(24)=8/20; NVQ%=25.0%; slope=-0.19/yr",
+      "rationale": "Low standalone frequency (~1.3% every period, 8/20 shifts in 2024) since integration is tested heavily inside Definite Integration and DEs. Driven by integration-by-substitution (6/8 in 2024)."
+    },
+    {
+      "chapter": "trigonometric-functions-and-equations",
+      "expected_q_per_shift": 0.22,
+      "confidence_range": [
+        0.0,
+        0.48
+      ],
+      "trend_2020_2024": "Counts 0/1/0/0/8 (tot 9); Sh%20-23=0.04% -> Sh%24=1.34%; Pres(24)=8/20; NVQ%=33.3%; slope=+0.26/yr",
+      "rationale": "Sharp 2024 anomaly: rose from 0,1,0,0 (2020-23) to 8 Qs (8/20 shifts, 1.34%) in 2024—likely absorbing Height & Distance deletions or reclassification from Trig Ratios. 65/35 blend conservatively projects 0.22 Q/shift (combined trig = 0.52 Q/shift)."
+    },
+    {
+      "chapter": "trigonometric-ratio-and-identites",
+      "expected_q_per_shift": 0.3,
+      "confidence_range": [
+        0.0,
+        0.6
+      ],
+      "trend_2020_2024": "Counts 5/9/7/6/7 (tot 34); Sh%20-23=1.06% -> Sh%24=1.17%; Pres(24)=7/20; NVQ%=14.7%; slope=-0.05/yr",
+      "rationale": "Steady low-weight chapter (1.06%->1.17%, 7/20 shifts in 2024). Low NVQ% (14.7%) gives slight MCQ edge. Frequently serves as an algebraic ingredient inside calculus and equations."
+    },
+    {
+      "chapter": "properties-of-triangle",
+      "expected_q_per_shift": 0.14,
+      "confidence_range": [
+        0.0,
+        0.35
+      ],
+      "trend_2020_2024": "Counts 1/6/1/2/4 (tot 14); Sh%20-23=0.39% -> Sh%24=0.67%; Pres(24)=4/20; NVQ%=35.7%; slope=+0.03/yr",
+      "rationale": "Minimal standalone presence (14 total; 4/20 shifts in 2024 via cosine-rule 2/2 and triangle centers 2/2). Although classical Solution of Triangles is de-emphasized, basic cosine-rule/triangle-center geometry retains small residual weight (0.14 Q/shift)."
+    }
+  ],
+  "deleted_chapters_predicted_zero": [
+    {
+      "chapter": "mathematical-reasoning",
+      "historical_total_2020_2024": 86,
+      "count_2024": 0,
+      "reason": "Explicitly deleted in the post-2024 rationalized JEE Main syllabus; dropped from 16/24/23/23 (3.38% share) to 0/20 shifts in 2024. Predicted 0 in 2025."
+    },
+    {
+      "chapter": "height-and-distance",
+      "historical_total_2020_2024": 21,
+      "count_2024": 0,
+      "reason": "Explicitly deleted in the post-2024 rationalized JEE Main syllabus; dropped from 4/8/7/2 (0.83% share) to 0/20 shifts in 2024. Predicted 0 in 2025."
+    },
+    {
+      "chapter": "mathematical-induction",
+      "historical_total_2020_2024": 0,
+      "count_2024": 0,
+      "reason": "Explicitly deleted in the post-2024 rationalized JEE Main syllabus (already absent as a standalone tag in 2020-2024). Predicted 0 in 2025."
+    },
+    {
+      "chapter": "logarithm",
+      "historical_total_2020_2024": 7,
+      "count_2024": 0,
+      "reason": "Not a standalone syllabus unit; appeared only 1/2/0/4/0 (0/20 shifts in 2024) as standalone questions. Retained only as an algebraic helper inside Functions/Calculus/Equations."
+    }
+  ],
+  "deleted_subtopics_predicted_near_zero": [
+    {
+      "chapter": "3d-geometry",
+      "subtopic": "plane-in-space",
+      "historical_total_2020_2024": 54,
+      "count_2024": 0,
+      "reason": "3D Planes deleted in post-2024 syllabus; fell from 54 total to 0 in 2024 (lines-and-plane also fell from 89 in 2020-23 to 2 residual items in 2024)."
+    },
+    {
+      "chapter": "application-of-derivatives",
+      "subtopic": "tangent-and-normal",
+      "historical_total_2020_2024": 29,
+      "count_2024": 0,
+      "reason": "Tangent & Normal deleted in post-2024 syllabus; dropped from 29 total to 0 in 2024."
+    },
+    {
+      "chapter": "limits-continuity-and-differentiability",
+      "subtopic": "rolle-theorem-and-lagrange-mean-value-theorem",
+      "historical_total_2020_2024": 0,
+      "count_2024": 0,
+      "reason": "Rolle's and Lagrange's Mean Value Theorems explicitly deleted in the post-2024 rationalized syllabus."
+    },
+    {
+      "chapter": "ellipse",
+      "subtopic": "tangent-to-ellipse & normal-to-ellipse",
+      "historical_total_2020_2024": 23,
+      "count_2024": 0,
+      "reason": "Both dropped to 0 in 2024 (18->0 tangents, 5->0 normals); normal-to-hyperbola also dropped 8->0."
+    },
+    {
+      "chapter": "hyperbola",
+      "subtopic": "normal-to-hyperbola",
+      "historical_total_2020_2024": 8,
+      "count_2024": 0,
+      "reason": "Dropped to 0 in 2024 alongside conic-tangent/normal syllabus rationalization."
+    }
+  ],
+  "predicted_paper_25q": [
+    {
+      "q_no": 1,
+      "type": "mcq",
+      "chapter": "3d-geometry",
+      "topic": "lines-in-space",
+      "exact_archetype_or_formula": "Mirror image / foot of perpendicular of a point P(x0,y0,z0) in a symmetric-form line (x-x1)/a = (y-y1)/b = (z-z1)/c, OR point on line at distance d from P forming a triangle; linear combination of image coordinates.",
+      "sample_predicted_stem": "If the mirror image of the point P(2, -1, 5) in the line (x - 1)/2 = (y + 2)/1 = (z - 3)/2 is (alpha, beta, gamma), then 9(alpha + beta + gamma) is equal to:",
+      "confidence_pct": 85,
+      "reasoning": "3D Geometry is #1 overall (20/20 shifts in 2024, Exp25=1.86) and lines-in-space alone appeared in 20/20 shifts with 36 Qs (1.80/shift in 2024) after 3D Planes were removed. Exact mirror-image/distance-on-line stem pattern is the dominant 2024 MCQ template."
+    },
+    {
+      "q_no": 2,
+      "type": "mcq",
+      "chapter": "definite-integration",
+      "topic": "properties-of-definite-integration",
+      "exact_archetype_or_formula": "King's property int_a^b f(x)dx = int_a^b f(a+b-x)dx or trigonometric even-power / reflection symmetry yielding a*pi + b*sqrt(3) with rational a, b, asking for p*a + q*b.",
+      "sample_predicted_stem": "If int_0^{pi/2} (sin^4 x + cos^4 x) / (1 + e^{x - pi/4}) dx = a*pi + b, where a and b are rational numbers, then 16a + 4b is equal to:",
+      "confidence_pct": 82,
+      "reasoning": "Definite Integration is tied #1 in 2024 (43 Qs, 20/20 shifts, Exp25=1.76), and properties-of-definite-integration represents 163/206 Qs all-time and 34/43 Qs (19/20 shifts) in 2024. The a*pi + b*sqrt(3) rational-combination MCQ format recurs heavily."
+    },
+    {
+      "q_no": 3,
+      "type": "mcq",
+      "chapter": "matrices-and-determinants",
+      "topic": "solutions-of-system-of-linear-equations-in-two-or-three-variables-using-determinants-and-matrices",
+      "exact_archetype_or_formula": "Cramer's rule for a 3x3 linear system with two parameters (lambda, mu): Delta = 0 and Delta_1 = Delta_2 = Delta_3 = 0 for infinitely many solutions (or Delta_i != 0 for no solution), asking for a linear/product expression in parameters.",
+      "sample_predicted_stem": "If the system of equations x + 2y - z = 4, 2x + 3y + lambda*z = 7, and 4x + 7y + 2z = mu has infinitely many solutions, then 2*lambda + mu is equal to:",
+      "confidence_pct": 62,
+      "reasoning": "Matrices & Determinants is #2 in Exp25 (1.79, 20/20 shifts in 2024). Linear-system solvability is the #1 topic (81/225 all-time, 15/40 in 2024, 15/20 shifts, 73.3% MCQ in 2024)."
+    },
+    {
+      "q_no": 4,
+      "type": "mcq",
+      "chapter": "matrices-and-determinants",
+      "topic": "adjoint-of-a-matrix",
+      "exact_archetype_or_formula": "Determinant of nested adjoints and scalar multiples for an n x n matrix: |adj(adj(kA))| = k^{n(n-1)^2} |A|^{(n-1)^2}, adj(AB) = adj(B)adj(A), and A*adj(A) = |A|I (alternate: trace-of-a-matrix identity).",
+      "sample_predicted_stem": "Let A be a 3 x 3 invertible matrix such that |A| = 3 and B = 2*adj(adj(A)). Then the value of |adj(2B)| is equal to:",
+      "confidence_pct": 32,
+      "reasoning": "Second slot for Matrices & Determinants (Exp25=1.79; P(X>=2)=53.4%). Following NCERT's removal of elementary determinant row/col operations, properties-of-determinants fell 11->3 while adjoint-of-a-matrix surged 0->0->0->2->6 (6/20 shifts in 2024, 66.7% MCQ) and trace-of-a-matrix rose 1->4."
+    },
+    {
+      "q_no": 5,
+      "type": "mcq",
+      "chapter": "differential-equations",
+      "topic": "solution-of-differential-equations-by-method-of-separation-variables-and-homogeneous",
+      "exact_archetype_or_formula": "Variable-separable, substitution (u = ax + by), or homogeneous (y = vx) first-order ODE with initial condition y(x0) = y0, evaluating a nonlinear expression in y(x1).",
+      "sample_predicted_stem": "Let y = y(x) be the solution of the differential equation dy/dx = (x + y)^2 + (x + y) - 1, with y(0) = 1. Then the value of (1 + y(1))/(2 + y(1)) is:",
+      "confidence_pct": 58,
+      "reasoning": "Differential Equations surged to 6.19% in 2024 (37 Qs, 20/20 shifts, Exp25=1.49, 74.2% MCQ). Separable/homogeneous ODEs are the #1 topic (77/159 all-time, 20/37 in 2024, 15/20 shifts)."
+    },
+    {
+      "q_no": 6,
+      "type": "mcq",
+      "chapter": "differential-equations",
+      "topic": "linear-differential-equations",
+      "exact_archetype_or_formula": "First-order linear ODE dy/dx + P(x)y = Q(x) (or dx/dy + P(y)x = Q(y)) solved via integrating factor IF = exp(int P(x)dx), finding y(x1) or parameter from initial/asymptotic condition.",
+      "sample_predicted_stem": "Let y = y(x) be the solution of the differential equation (1 + x^2) dy/dx + 2xy = 4x^2 + 3 with y(0) = 1. Then 6*y(1) is equal to:",
+      "confidence_pct": 50,
+      "reasoning": "Second slot for Differential Equations (Exp25=1.49; P(X>=2)=43.9%). Linear ODEs appeared in 12/20 shifts in 2024 (15/37 Qs, 66.7% MCQ) and together with separable/homogeneous cover 90% of the chapter."
+    },
+    {
+      "q_no": 7,
+      "type": "mcq",
+      "chapter": "vector-algebra",
+      "topic": "vector-or-cross-product-of-two-vectors-and-its-applications",
+      "exact_archetype_or_formula": "Vector equation involving iterated cross products c = ((a x b) x b) x b or solving c x b = a x b with c.d = k to recover vector c, its magnitude |c|^2, or angle/projection.",
+      "sample_predicted_stem": "Let a = 2i - j + k, b = i + 2j - k, and c be a vector such that b x c = b x a and c.(a + b) = 8. Then |c|^2 is equal to:",
+      "confidence_pct": 68,
+      "reasoning": "Vector Algebra is #5 in Exp25 (1.44, 20/20 shifts in 2024, +0.56/yr). Cross product & applications jumped to 25/35 Qs (17/20 shifts, 72% MCQ in 2024) as scalar triple product dropped to 2/35."
+    },
+    {
+      "q_no": 8,
+      "type": "mcq",
+      "chapter": "probability",
+      "topic": "classical-defininition-of-probability",
+      "exact_archetype_or_formula": "Classical probability on a discrete integer set {1,...,N} or ordered pairs (x,y) with inclusion-exclusion for divisibility / inequality conditions |x - y| > k.",
+      "sample_predicted_stem": "An integer is chosen at random from the integers 1, 2, 3, ..., 60. The probability that the chosen integer is divisible by at least one of 3, 5, and 8 is:",
+      "confidence_pct": 32,
+      "reasoning": "Probability has 20/20 shift presence in 2024 (Exp25=1.16) and the lowest NVQ% among major chapters (20.0%), giving it a strong MCQ advantage in 2025's 20+5 format. Classical probability is its #1 topic (34/135 all-time, 7/26 in 2024, 85.7% MCQ); backups are Bayes (4/20, 0% NVQ) and conditional probability (4/20)."
+    },
+    {
+      "q_no": 9,
+      "type": "mcq",
+      "chapter": "limits-continuity-and-differentiability",
+      "topic": "continuity",
+      "exact_archetype_or_formula": "Piecewise function continuity at x = x0 combining algebraic/modulus factorization, trigonometric sin(u)/u, or 1^infty exponential limit exp(lim g(x)(f(x)-1)) to determine unknown parameters (a, b).",
+      "sample_predicted_stem": "Let f(x) = { a*(1 - cos(4x))/x^2 for x < 0; b for x = 0; ((1 + 3x)/(1 + x))^(2/x) for x > 0 } be continuous at x = 0. Then the value of log_e(8a) + log_e(b) is equal to:",
+      "confidence_pct": 38,
+      "reasoning": "LCD has Exp25=1.22 (17/20 shifts in 2024). Continuity is the #1 topic in 2024 (9/28 Qs, 9/20 shifts, 77.8% MCQ), outranking differentiability (7/28, 42.9% NVQ) and trig limits (5/28, 60% NVQ) specifically for MCQ slots."
+    },
+    {
+      "q_no": 10,
+      "type": "mcq",
+      "chapter": "application-of-derivatives",
+      "topic": "maxima-and-minima",
+      "exact_archetype_or_formula": "Finding local extrema / points of maxima-minima or intervals of increase/decrease for an explicit function (polynomial + fractional power or trig) or composite g(x) given sign of f''(x) > 0.",
+      "sample_predicted_stem": "Let g(x) = 2*f(x/2) + f(6 - x), where f''(x) > 0 for all x in (0, 6). If g is strictly decreasing in (0, alpha) and strictly increasing in (alpha, 6), then 3*alpha is equal to:",
+      "confidence_pct": 50,
+      "reasoning": "AOD has Exp25=1.14 (18/20 shifts in 2024, 75.6% MCQ). With Tangent & Normal (29->0) and Rolle/LMVT deleted, maxima-and-minima absorbed the bulk of AOD (14/26 Qs, 12/20 shifts, 71.4% MCQ in 2024)."
+    },
+    {
+      "q_no": 11,
+      "type": "mcq",
+      "chapter": "complex-numbers",
+      "topic": "algebra-of-complex-numbers",
+      "exact_archetype_or_formula": "Algebraic simplification using z + z_bar = 2Re(z), z - z_bar = 2i*Im(z) combined with circle locus |z - z0| = r to find extrema of |z|, OR roots of unity (x^2 + x + 1 = 0) powers.",
+      "sample_predicted_stem": "Let S = { z in C : |z - 2| = 2 and (z + z_bar) + i(z - z_bar) = 4 }. If z1 and z2 in S achieve the maximum and minimum values of |z| respectively, then |z1|^2 + |z2|^2 is equal to:",
+      "confidence_pct": 40,
+      "reasoning": "Complex Numbers is 19/20 in 2024 (Exp25=1.01, 72% MCQ). algebra-of-complex-numbers climbed monotonically every year (2->3->5->7->10 Qs, 9/20 shifts, 70% MCQ in 2024) and frequently bridges with coordinate geometry locus (6/20)."
+    },
+    {
+      "q_no": 12,
+      "type": "mcq",
+      "chapter": "straight-lines-and-pair-of-straight-lines",
+      "topic": "distance-of-a-point-from-a-line",
+      "exact_archetype_or_formula": "Perpendicular distance |ax0 + by0 + c|/sqrt(a^2 + b^2), reflection/foot of perpendicular of a point across a line, or line at prescribed distance forming a triangle with coordinate axes/vertices.",
+      "sample_predicted_stem": "If the perpendicular distance of the point P(alpha, 2) from the line 3x - 4y + 5 = 0 is 3 units and the line 4x + 3y - 30 = 0 passes through the foot of the perpendicular from P to the first line, then the value of alpha is:",
+      "confidence_pct": 25,
+      "reasoning": "Straight Lines jumped 12->24 Qs in 2024 (17/20 shifts, Exp25=0.91, 76.7% MCQ). distance-of-a-point-from-a-line jumped from 1 Q/yr (2020-23) to 6 Qs (5/20 shifts, 83.3% MCQ) in 2024; various-forms (5/20) and angle-between-two-lines (4/20) are key alternates."
+    },
+    {
+      "q_no": 13,
+      "type": "mcq",
+      "chapter": "functions",
+      "topic": "composite-functions",
+      "exact_archetype_or_formula": "Composition of rational/piecewise/trigonometric functions (f o g)(x) or functional relation a*f(x) + b*f(1/x) = h(x) followed by evaluating sum/derivative/invertibility (or one-one/onto check).",
+      "sample_predicted_stem": "Let f(x) = (x - 1)/(x + 1), x != -1, and g(x) = (x + 1)/(x - 1), x != 1. If h(x) = f(f(x)) + g(f(x)), then the number of elements in the set { x in R : h(x) = -5/2 } is:",
+      "confidence_pct": 28,
+      "reasoning": "Functions climbed steadily (+0.39/yr; 17/20 shifts in 2024, Exp25=0.89). composite-functions led 2024 with 6/22 Qs (6/20 shifts, 83.3% MCQ), closely followed by classification-of-functions (5/22), range (4/22), and domain (4/22)."
+    },
+    {
+      "q_no": 14,
+      "type": "mcq",
+      "chapter": "area-under-the-curves",
+      "topic": "area-bounded-between-the-curves",
+      "exact_archetype_or_formula": "Area enclosed between two parabolas / parabola and line / modulus curve and line using int_a^b (y_upper - y_lower) dx (or parametric parabola area optimization).",
+      "sample_predicted_stem": "The area (in sq. units) of the region bounded by the curves y = x^2 - 4x + 3 and y = |x - 1| is equal to:",
+      "confidence_pct": 58,
+      "reasoning": "Area Under the Curves has 20/20 presence in 2024 (Exp25=0.84; 54.5% MCQ in 2024) and is 95.9% concentrated in a single topic: area-bounded-between-the-curves (93/97 all-time, 22/22 in 2024)."
+    },
+    {
+      "q_no": 15,
+      "type": "mcq",
+      "chapter": "circle",
+      "topic": "basic-theorems-of-a-circle",
+      "exact_archetype_or_formula": "Circle center-radius geometry, chord-length/perpendicular-bisector theorem, orthogonal circles, or circle passing through intersection/touching coordinate axes to find center, radius, or area.",
+      "sample_predicted_stem": "A circle C passes through the points A(1, 2) and B(3, 4) and its center lies on the line 2x + y = 5. If a chord of C of length 4 units is bisected at the point P(h, k), then the locus of P is a circle of radius:",
+      "confidence_pct": 24,
+      "reasoning": "Circle appeared in 18/20 shifts in 2024 (Exp25=0.82, slope +0.12/yr). basic-theorems-of-a-circle was its #1 topic in 2024 with 5/20 Qs (5/20 shifts, 100% MCQ), ahead of common tangents (3/20) and tangent/chord-midpoint (2/20 each)."
+    },
+    {
+      "q_no": 16,
+      "type": "mcq",
+      "chapter": "quadratic-equation-and-inequalities",
+      "topic": "relation-between-roots-and-coefficients",
+      "exact_archetype_or_formula": "Vieta's formulas (alpha + beta = -b/a, alpha*beta = c/a) linked with Newton's recurrence a_n = p*alpha^n + q*beta^n or AP/GP coefficient condition, OR exponential/quadratic substitution (a + sqrt(b))^x + (a - sqrt(b))^x = C.",
+      "sample_predicted_stem": "Let alpha and beta be the roots of the equation x^2 - 5x + 2 = 0. If a_n = alpha^n + beta^n for n >= 1, then the value of (a_10 + 2*a_8) / a_9 is equal to:",
+      "confidence_pct": 38,
+      "reasoning": "Quadratic Equations appeared in 17/20 shifts in 2024 (Exp25=0.81). relation-between-roots-and-coefficients dominates (46/108 all-time, 9/18 in 2024, 9/20 shifts, 77.8% MCQ in 2024)."
+    },
+    {
+      "q_no": 17,
+      "type": "mcq",
+      "chapter": "statistics",
+      "topic": "calculation-of-standard-deviation,-variance-and-mean-deviation-of-grouped-and-ungrouped-data",
+      "exact_archetype_or_formula": "Shifted sums sum(x_i - alpha) and sum(x_i - beta)^2 to recover mean and variance sigma^2 = (1/n)sum(x_i^2) - mean^2, OR finding two missing observations (a, b) from mean/median & variance/mean-deviation.",
+      "sample_predicted_stem": "Consider 8 observations x1, x2, ..., x8 such that sum_{i=1}^8 (x_i - 3) = 16 and sum_{i=1}^8 (x_i - 6)^2 = 40. If the mean and variance of these observations are mu and sigma^2 respectively, then mu + 2*sigma^2 is equal to:",
+      "confidence_pct": 44,
+      "reasoning": "Statistics appeared in 15/20 shifts in 2024 (Exp25=0.63, 64.3% MCQ in 2024). Ultra-concentrated: 78/85 all-time (91.8%) and 14/15 in 2024 are standard-deviation/variance/mean-deviation problems using shifted-sum formulas."
+    },
+    {
+      "q_no": 18,
+      "type": "mcq",
+      "chapter": "sets-and-relations",
+      "topic": "symmetric,-transitive-and-reflexive-properties",
+      "exact_archetype_or_formula": "Evaluating two binary relations R1, R2 on R, N x N, or power set P(S) for reflexive, symmetric, transitive, and equivalence properties (Statement/option matching).",
+      "sample_predicted_stem": "Let R1 and R2 be two relations on N x N defined by (a, b) R1 (c, d) <=> a*d = b*c and (a, b) R2 (c, d) <=> a + c = b + d. Then:",
+      "confidence_pct": 28,
+      "reasoning": "Sets & Relations grew +0.24/yr to 16 Qs (15/20 shifts in 2024, Exp25=0.60). symmetric,-transitive-and-reflexive-properties is 100% MCQ in 2024 (7/7 MCQ, 7/20 shifts), cleanly separating it from counting-relations (71.4% NVQ)."
+    },
+    {
+      "q_no": 19,
+      "type": "mcq",
+      "chapter": "parabola",
+      "topic": "chord-of-parabola",
+      "exact_archetype_or_formula": "Focal chord / double ordinate / chord with given midpoint (T = S1) on y^2 = 4ax, finding length, ratio of focal segments, or locus of midpoint/intersection with line.",
+      "sample_predicted_stem": "Let P(at^2, 2at) be a point on the parabola y^2 = 8x such that the focal chord through P has length 18 units. If the chord intersects the parabola again at Q, then the square of the distance between the midpoint of PQ and the focus is:",
+      "confidence_pct": 18,
+      "reasoning": "Conic Sections combined (parabola + ellipse + hyperbola) expect 1.44 Qs/shift (~78-84% chance of >=1 conic in a shift). Parabola is the top single conic (Exp25=0.58, 83 total, 12 in 2024) and chord-of-parabola led 2024 (4/12 Qs); note hyperbola basic-definition (8/11 in 2024, 7/20 shifts) is a strong conic rival."
+    },
+    {
+      "q_no": 20,
+      "type": "mcq",
+      "chapter": "differentiation",
+      "topic": "successive-differentiation",
+      "exact_archetype_or_formula": "Implicit/parametric/composite second-order derivative d^2y/dx^2 or derivative recurrence at a specified point x = x0 (often paired with inverse-trig or exp/trig substitution).",
+      "sample_predicted_stem": "If y = (tan^{-1} x)^2 for all x in R, then the value of (1 + x^2)^2 * y''(x) + 2x(1 + x^2) * y'(x) is equal to:",
+      "confidence_pct": 18,
+      "reasoning": "Differentiation rose sharply from 1.41% (2020-23) to 2.51% in 2024 (15 Qs, 13/20 shifts, Exp25=0.55). successive-differentiation grew 1->0->2->5->5 (60% MCQ in 2024), tied with methods-of-differentiation (5/15, 80% MCQ). Selected by Joint Poisson optimization over a 2nd vector slot (0.425 vs 0.422)."
+    },
+    {
+      "q_no": 21,
+      "type": "integer",
+      "chapter": "3d-geometry",
+      "topic": "lines-in-space",
+      "exact_archetype_or_formula": "Shortest distance between two skew lines r = a1 + lambda*b1 and r = a2 + mu*b2: d = |(a2 - a1).(b1 x b2)| / |b1 x b2|, reporting scaled integer k*d^2.",
+      "sample_predicted_stem": "Let d be the shortest distance between the lines (x - 1)/2 = (y + 1)/1 = (z - 2)/(-2) and (x - 3)/1 = (y - 1)/(-2) = z/2. Then 65*d^2 is equal to __________. [Verified ans: 36]",
+      "confidence_pct": 42,
+      "reasoning": "#1 Section B NVQ expectation (E[NVQ]=0.375). lines-in-space had 14 integer Qs across 20 shifts in 2024 (38.9% NVQ) and averages 1.80 Qs/shift—making a second lines-in-space question in Section B the single highest-probability numerical slot."
+    },
+    {
+      "q_no": 22,
+      "type": "integer",
+      "chapter": "definite-integration",
+      "topic": "newton-lebnitz-rule-of-differentiation",
+      "exact_archetype_or_formula": "Differentiating an integral-defined function F(g(x)) = int_a^{g(x)} h(t)f(t)dt using Newton-Leibniz rule d/dx[F(g(x))] = h(g(x))f(g(x))g'(x) to extract f(u) and evaluate a finite sum sum_{r=1}^N f(r).",
+      "sample_predicted_stem": "Let f: (0, inf) -> R be a continuous function and F(x) = int_0^x t*f(t) dt. If F(x^2) = x^6 + x^8 for all x > 0, then sum_{r=1}^5 f(r) is equal to __________. [Verified ans: 265]",
+      "confidence_pct": 20,
+      "reasoning": "#2 Section B NVQ expectation (E[NVQ]=0.344). newton-lebnitz-rule had 7/20 shifts and 42.9% NVQ in 2024 (both top sample stems in 2024 were [integer]). Covers the chapter's #2 topic alongside Q2's properties-of-definite-integration (note: a 2nd properties-of-definite-integration NVQ also has ~30-35% chance)."
+    },
+    {
+      "q_no": 23,
+      "type": "integer",
+      "chapter": "sequences-and-series",
+      "topic": "summation-of-series",
+      "exact_archetype_or_formula": "Telescoping partial-fraction summation (method of differences) such as 2k/(k^4 + k^2 + 1) = 1/(k^2 - k + 1) - 1/(k^2 + k + 1), or double sum sum_{k=1}^n S_k yielding an exact integer parameter.",
+      "sample_predicted_stem": "If sum_{k=1}^{10} k / (k^4 + k^2 + 1) = m / 111, where m is a positive integer, then m is equal to __________. [Verified ans: 55]",
+      "confidence_pct": 28,
+      "reasoning": "#3 Section B NVQ expectation (E[NVQ]=0.342; overall chapter 20/20 in 2024, Exp25=1.37). summation-of-series is 72/172 all-time and jumped to 55.6% NVQ in 2024 (5 integer Qs out of 9)."
+    },
+    {
+      "q_no": 24,
+      "type": "integer",
+      "chapter": "permutations-and-combinations",
+      "topic": "number-of-combinations",
+      "exact_archetype_or_formula": "Counting non-negative integer solutions to linear Diophantine equations x + ay + bz = N (iterating over largest-coefficient variable z and summing floor counts), or constrained selection/distribution.",
+      "sample_predicted_stem": "The number of elements in the set S = { (x, y, z) : x, y, z in Z, x + 2y + 3z = 30, x, y, z >= 0 } is equal to __________. [Verified ans: 91]",
+      "confidence_pct": 25,
+      "reasoning": "#4 Section B NVQ expectation (E[NVQ]=0.323). P&C carries the highest NVQ% of any retained Maths chapter (59.7% all-time), and number-of-combinations led 2024 (9/21 Qs, 8/20 shifts, 44.4% NVQ) with linear-Diophantine counting as a signature integer stem."
+    },
+    {
+      "q_no": 25,
+      "type": "integer",
+      "chapter": "binomial-theorem",
+      "topic": "problems-based-on-binomial-co-efficient-and-collection-of-binomial-co-efficient",
+      "exact_archetype_or_formula": "Weighted binomial-coefficient sum using r*C(n,r) = n*C(n-1,r-1) and r(r-1)*C(n,r) = n(n-1)*C(n-2,r-2) (alternate: general-term independent of x / divisibility remainder).",
+      "sample_predicted_stem": "If sum_{r=0}^{10} (r^2 + 3r + 1) * C(10, r) = alpha * 2^8, then alpha is equal to __________. [Verified ans: 174]",
+      "confidence_pct": 26,
+      "reasoning": "#5 Section B NVQ expectation (E[NVQ]=0.319). Binomial Theorem has 49.7% NVQ all-time; binomial-coefficient problems led 2024 (11/23 Qs, 9/20 shifts, 45.5% NVQ), while general-term had 60.0% NVQ (5/20 shifts) and is the top alternate."
+    }
+  ]
+}

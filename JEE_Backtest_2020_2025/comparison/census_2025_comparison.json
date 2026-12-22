@@ -1,0 +1,671 @@
+{
+  "physics": {
+    "metrics_analyst_blind": {
+      "mae_pts": 1.66,
+      "rmse_pts": 2.14,
+      "pearson_r": 0.703,
+      "spearman_rho": 0.725,
+      "top_8_overlap": "6/8"
+    },
+    "metrics_statistical_model": {
+      "mae_pts": 1.86,
+      "rmse_pts": 2.35,
+      "pearson_r": 0.63,
+      "spearman_rho": 0.716,
+      "top_8_overlap": "7/8"
+    },
+    "metrics_naive_repeat_2024": {
+      "mae_pts": 1.75,
+      "rmse_pts": 2.45,
+      "pearson_r": 0.586,
+      "spearman_rho": 0.689,
+      "top_8_overlap": "6/8"
+    },
+    "units": [
+      {
+        "unit": "Optics",
+        "actual_2025_q": 63,
+        "actual_2025_pct": 13.3,
+        "actual_2024_pct": 6.3,
+        "predicted_analyst_pct": 8.8,
+        "predicted_stat_pct": 7.85,
+        "err_analyst_pts": -4.5,
+        "err_naive_2024_pts": -7.0,
+        "yoy_swing_24_to_25": 7.0
+      },
+      {
+        "unit": "Electrostatics",
+        "actual_2025_q": 51,
+        "actual_2025_pct": 10.7,
+        "actual_2024_pct": 6.5,
+        "predicted_analyst_pct": 7.4,
+        "predicted_stat_pct": 6.48,
+        "err_analyst_pts": -3.3,
+        "err_naive_2024_pts": -4.2,
+        "yoy_swing_24_to_25": 4.2
+      },
+      {
+        "unit": "Properties of Solids and Liquids",
+        "actual_2025_q": 43,
+        "actual_2025_pct": 9.1,
+        "actual_2024_pct": 8.2,
+        "predicted_analyst_pct": 6.2,
+        "predicted_stat_pct": 7.26,
+        "err_analyst_pts": -2.9,
+        "err_naive_2024_pts": -0.9,
+        "yoy_swing_24_to_25": 0.9
+      },
+      {
+        "unit": "Rotational Motion",
+        "actual_2025_q": 31,
+        "actual_2025_pct": 6.5,
+        "actual_2024_pct": 5.2,
+        "predicted_analyst_pct": 5.0,
+        "predicted_stat_pct": 5.09,
+        "err_analyst_pts": -1.5,
+        "err_naive_2024_pts": -1.3,
+        "yoy_swing_24_to_25": 1.3
+      },
+      {
+        "unit": "Magnetic Effects of Current and Magnetism",
+        "actual_2025_q": 30,
+        "actual_2025_pct": 6.3,
+        "actual_2024_pct": 6.5,
+        "predicted_analyst_pct": 5.4,
+        "predicted_stat_pct": 5.75,
+        "err_analyst_pts": -0.9,
+        "err_naive_2024_pts": 0.2,
+        "yoy_swing_24_to_25": -0.2
+      },
+      {
+        "unit": "Physics and Measurement",
+        "actual_2025_q": 29,
+        "actual_2025_pct": 6.1,
+        "actual_2024_pct": 5.0,
+        "predicted_analyst_pct": 7.2,
+        "predicted_stat_pct": 7.24,
+        "err_analyst_pts": 1.1,
+        "err_naive_2024_pts": -1.1,
+        "yoy_swing_24_to_25": 1.1
+      },
+      {
+        "unit": "Atoms and Nuclei",
+        "actual_2025_q": 23,
+        "actual_2025_pct": 4.8,
+        "actual_2024_pct": 6.5,
+        "predicted_analyst_pct": 6.6,
+        "predicted_stat_pct": 7.87,
+        "err_analyst_pts": 1.8,
+        "err_naive_2024_pts": 1.7,
+        "yoy_swing_24_to_25": -1.7
+      },
+      {
+        "unit": "Current Electricity",
+        "actual_2025_q": 22,
+        "actual_2025_pct": 4.6,
+        "actual_2024_pct": 8.3,
+        "predicted_analyst_pct": 7.2,
+        "predicted_stat_pct": 5.74,
+        "err_analyst_pts": 2.6,
+        "err_naive_2024_pts": 3.7,
+        "yoy_swing_24_to_25": -3.7
+      },
+      {
+        "unit": "Kinematics",
+        "actual_2025_q": 22,
+        "actual_2025_pct": 4.6,
+        "actual_2024_pct": 6.8,
+        "predicted_analyst_pct": 4.8,
+        "predicted_stat_pct": 5.06,
+        "err_analyst_pts": 0.2,
+        "err_naive_2024_pts": 2.2,
+        "yoy_swing_24_to_25": -2.2
+      },
+      {
+        "unit": "Thermodynamics",
+        "actual_2025_q": 22,
+        "actual_2025_pct": 4.6,
+        "actual_2024_pct": 2.8,
+        "predicted_analyst_pct": 4.59,
+        "predicted_stat_pct": 4.67,
+        "err_analyst_pts": -0.01,
+        "err_naive_2024_pts": -1.8,
+        "yoy_swing_24_to_25": 1.8
+      },
+      {
+        "unit": "Oscillations and Waves",
+        "actual_2025_q": 21,
+        "actual_2025_pct": 4.4,
+        "actual_2024_pct": 4.5,
+        "predicted_analyst_pct": 4.0,
+        "predicted_stat_pct": 5.25,
+        "err_analyst_pts": -0.4,
+        "err_naive_2024_pts": 0.1,
+        "yoy_swing_24_to_25": -0.1
+      },
+      {
+        "unit": "Dual Nature of Matter and Radiation",
+        "actual_2025_q": 19,
+        "actual_2025_pct": 4.0,
+        "actual_2024_pct": 4.2,
+        "predicted_analyst_pct": 3.8,
+        "predicted_stat_pct": 4.3,
+        "err_analyst_pts": -0.2,
+        "err_naive_2024_pts": 0.2,
+        "yoy_swing_24_to_25": -0.2
+      },
+      {
+        "unit": "Work, Energy and Power",
+        "actual_2025_q": 19,
+        "actual_2025_pct": 4.0,
+        "actual_2024_pct": 3.5,
+        "predicted_analyst_pct": 1.8,
+        "predicted_stat_pct": 2.5,
+        "err_analyst_pts": -2.2,
+        "err_naive_2024_pts": -0.5,
+        "yoy_swing_24_to_25": 0.5
+      },
+      {
+        "unit": "Electromagnetic Induction and Alternating Currents",
+        "actual_2025_q": 18,
+        "actual_2025_pct": 3.8,
+        "actual_2024_pct": 7.5,
+        "predicted_analyst_pct": 7.2,
+        "predicted_stat_pct": 7.52,
+        "err_analyst_pts": 3.4,
+        "err_naive_2024_pts": 3.7,
+        "yoy_swing_24_to_25": -3.7
+      },
+      {
+        "unit": "Electronic Devices",
+        "actual_2025_q": 18,
+        "actual_2025_pct": 3.8,
+        "actual_2024_pct": 3.2,
+        "predicted_analyst_pct": 4.2,
+        "predicted_stat_pct": 0.9,
+        "err_analyst_pts": 0.4,
+        "err_naive_2024_pts": -0.6,
+        "yoy_swing_24_to_25": 0.6
+      },
+      {
+        "unit": "Gravitation",
+        "actual_2025_q": 13,
+        "actual_2025_pct": 2.7,
+        "actual_2024_pct": 3.2,
+        "predicted_analyst_pct": 4.4,
+        "predicted_stat_pct": 5.24,
+        "err_analyst_pts": 1.7,
+        "err_naive_2024_pts": 0.5,
+        "yoy_swing_24_to_25": -0.5
+      },
+      {
+        "unit": "Kinetic Theory of Gases",
+        "actual_2025_q": 12,
+        "actual_2025_pct": 2.5,
+        "actual_2024_pct": 2.8,
+        "predicted_analyst_pct": 2.81,
+        "predicted_stat_pct": 2.86,
+        "err_analyst_pts": 0.31,
+        "err_naive_2024_pts": 0.3,
+        "yoy_swing_24_to_25": -0.3
+      },
+      {
+        "unit": "Laws of Motion",
+        "actual_2025_q": 9,
+        "actual_2025_pct": 1.9,
+        "actual_2024_pct": 4.7,
+        "predicted_analyst_pct": 6.0,
+        "predicted_stat_pct": 4.96,
+        "err_analyst_pts": 4.1,
+        "err_naive_2024_pts": 2.8,
+        "yoy_swing_24_to_25": -2.8
+      },
+      {
+        "unit": "Electromagnetic Waves",
+        "actual_2025_q": 7,
+        "actual_2025_pct": 1.5,
+        "actual_2024_pct": 2.5,
+        "predicted_analyst_pct": 2.6,
+        "predicted_stat_pct": 3.46,
+        "err_analyst_pts": 1.1,
+        "err_naive_2024_pts": 1.0,
+        "yoy_swing_24_to_25": -1.0
+      },
+      {
+        "unit": "Experimental Skills",
+        "actual_2025_q": 3,
+        "actual_2025_pct": 0.6,
+        "actual_2024_pct": 1.8,
+        "predicted_analyst_pct": 0.0,
+        "predicted_stat_pct": 0.0,
+        "err_analyst_pts": -0.6,
+        "err_naive_2024_pts": 1.2,
+        "yoy_swing_24_to_25": -1.2
+      }
+    ]
+  },
+  "chemistry": {
+    "metrics_analyst_blind": {
+      "mae_pts": 1.12,
+      "rmse_pts": 1.46,
+      "pearson_r": 0.743,
+      "spearman_rho": 0.589,
+      "top_8_overlap": "6/8"
+    },
+    "metrics_statistical_model": {
+      "mae_pts": 2.03,
+      "rmse_pts": 2.55,
+      "pearson_r": 0.421,
+      "spearman_rho": 0.489,
+      "top_8_overlap": "5/8"
+    },
+    "metrics_naive_repeat_2024": {
+      "mae_pts": 1.79,
+      "rmse_pts": 2.49,
+      "pearson_r": 0.212,
+      "spearman_rho": 0.426,
+      "top_8_overlap": "4/8"
+    },
+    "units": [
+      {
+        "unit": "Some Basic Principles of Organic Chemistry",
+        "actual_2025_q": 57,
+        "actual_2025_pct": 9.6,
+        "actual_2024_pct": 1.8,
+        "predicted_analyst_pct": 7.4,
+        "predicted_stat_pct": 4.39,
+        "err_analyst_pts": -2.2,
+        "err_naive_2024_pts": -7.8,
+        "yoy_swing_24_to_25": 7.8
+      },
+      {
+        "unit": "Organic Compounds Containing Oxygen",
+        "actual_2025_q": 45,
+        "actual_2025_pct": 7.6,
+        "actual_2024_pct": 7.3,
+        "predicted_analyst_pct": 9.4,
+        "predicted_stat_pct": 4.1,
+        "err_analyst_pts": 1.8,
+        "err_naive_2024_pts": -0.3,
+        "yoy_swing_24_to_25": 0.3
+      },
+      {
+        "unit": "Redox Reactions and Electrochemistry",
+        "actual_2025_q": 45,
+        "actual_2025_pct": 7.6,
+        "actual_2024_pct": 6.8,
+        "predicted_analyst_pct": 7.4,
+        "predicted_stat_pct": 9.34,
+        "err_analyst_pts": -0.2,
+        "err_naive_2024_pts": -0.8,
+        "yoy_swing_24_to_25": 0.8
+      },
+      {
+        "unit": "Chemical Bonding and Molecular Structure",
+        "actual_2025_q": 43,
+        "actual_2025_pct": 7.2,
+        "actual_2024_pct": 4.3,
+        "predicted_analyst_pct": 7.6,
+        "predicted_stat_pct": 9.5,
+        "err_analyst_pts": 0.4,
+        "err_naive_2024_pts": -2.9,
+        "yoy_swing_24_to_25": 2.9
+      },
+      {
+        "unit": "Hydrocarbons",
+        "actual_2025_q": 42,
+        "actual_2025_pct": 7.0,
+        "actual_2024_pct": 3.9,
+        "predicted_analyst_pct": 3.8,
+        "predicted_stat_pct": 0.87,
+        "err_analyst_pts": -3.2,
+        "err_naive_2024_pts": -3.1,
+        "yoy_swing_24_to_25": 3.1
+      },
+      {
+        "unit": "Coordination Compounds",
+        "actual_2025_q": 40,
+        "actual_2025_pct": 6.7,
+        "actual_2024_pct": 8.7,
+        "predicted_analyst_pct": 8.0,
+        "predicted_stat_pct": 10.38,
+        "err_analyst_pts": 1.3,
+        "err_naive_2024_pts": 2.0,
+        "yoy_swing_24_to_25": -2.0
+      },
+      {
+        "unit": "Atomic Structure",
+        "actual_2025_q": 32,
+        "actual_2025_pct": 5.4,
+        "actual_2024_pct": 4.8,
+        "predicted_analyst_pct": 4.2,
+        "predicted_stat_pct": 5.29,
+        "err_analyst_pts": -1.2,
+        "err_naive_2024_pts": -0.6,
+        "yoy_swing_24_to_25": 0.6
+      },
+      {
+        "unit": "p-Block Elements",
+        "actual_2025_q": 30,
+        "actual_2025_pct": 5.0,
+        "actual_2024_pct": 9.1,
+        "predicted_analyst_pct": 6.0,
+        "predicted_stat_pct": 6.48,
+        "err_analyst_pts": 1.0,
+        "err_naive_2024_pts": 4.1,
+        "yoy_swing_24_to_25": -4.1
+      },
+      {
+        "unit": "d- and f-Block Elements",
+        "actual_2025_q": 29,
+        "actual_2025_pct": 4.9,
+        "actual_2024_pct": 5.5,
+        "predicted_analyst_pct": 6.4,
+        "predicted_stat_pct": 7.56,
+        "err_analyst_pts": 1.5,
+        "err_naive_2024_pts": 0.6,
+        "yoy_swing_24_to_25": -0.6
+      },
+      {
+        "unit": "Solutions",
+        "actual_2025_q": 28,
+        "actual_2025_pct": 4.7,
+        "actual_2024_pct": 7.1,
+        "predicted_analyst_pct": 3.0,
+        "predicted_stat_pct": 3.59,
+        "err_analyst_pts": -1.7,
+        "err_naive_2024_pts": 2.4,
+        "yoy_swing_24_to_25": -2.4
+      },
+      {
+        "unit": "Some Basic Concepts in Chemistry",
+        "actual_2025_q": 27,
+        "actual_2025_pct": 4.5,
+        "actual_2024_pct": 6.2,
+        "predicted_analyst_pct": 4.4,
+        "predicted_stat_pct": 6.74,
+        "err_analyst_pts": -0.1,
+        "err_naive_2024_pts": 1.7,
+        "yoy_swing_24_to_25": -1.7
+      },
+      {
+        "unit": "Equilibrium",
+        "actual_2025_q": 24,
+        "actual_2025_pct": 4.0,
+        "actual_2024_pct": 5.0,
+        "predicted_analyst_pct": 4.0,
+        "predicted_stat_pct": 4.86,
+        "err_analyst_pts": 0.0,
+        "err_naive_2024_pts": 1.0,
+        "yoy_swing_24_to_25": -1.0
+      },
+      {
+        "unit": "Chemical Thermodynamics",
+        "actual_2025_q": 22,
+        "actual_2025_pct": 3.7,
+        "actual_2024_pct": 5.9,
+        "predicted_analyst_pct": 3.8,
+        "predicted_stat_pct": 4.67,
+        "err_analyst_pts": 0.1,
+        "err_naive_2024_pts": 2.2,
+        "yoy_swing_24_to_25": -2.2
+      },
+      {
+        "unit": "Classification of Elements and Periodicity",
+        "actual_2025_q": 22,
+        "actual_2025_pct": 3.7,
+        "actual_2024_pct": 3.7,
+        "predicted_analyst_pct": 4.2,
+        "predicted_stat_pct": 5.08,
+        "err_analyst_pts": 0.5,
+        "err_naive_2024_pts": 0.0,
+        "yoy_swing_24_to_25": 0.0
+      },
+      {
+        "unit": "Purification and Characterisation of Organic Compounds",
+        "actual_2025_q": 22,
+        "actual_2025_pct": 3.7,
+        "actual_2024_pct": 3.0,
+        "predicted_analyst_pct": 4.0,
+        "predicted_stat_pct": 4.08,
+        "err_analyst_pts": 0.3,
+        "err_naive_2024_pts": -0.7,
+        "yoy_swing_24_to_25": 0.7
+      },
+      {
+        "unit": "Chemical Kinetics",
+        "actual_2025_q": 20,
+        "actual_2025_pct": 3.4,
+        "actual_2024_pct": 4.3,
+        "predicted_analyst_pct": 3.4,
+        "predicted_stat_pct": 4.13,
+        "err_analyst_pts": 0.0,
+        "err_naive_2024_pts": 0.9,
+        "yoy_swing_24_to_25": -0.9
+      },
+      {
+        "unit": "Organic Compounds Containing Halogens",
+        "actual_2025_q": 19,
+        "actual_2025_pct": 3.2,
+        "actual_2024_pct": 2.3,
+        "predicted_analyst_pct": 4.0,
+        "predicted_stat_pct": 1.65,
+        "err_analyst_pts": 0.8,
+        "err_naive_2024_pts": -0.9,
+        "yoy_swing_24_to_25": 0.9
+      },
+      {
+        "unit": "Biomolecules",
+        "actual_2025_q": 18,
+        "actual_2025_pct": 3.0,
+        "actual_2024_pct": 3.7,
+        "predicted_analyst_pct": 4.4,
+        "predicted_stat_pct": 4.27,
+        "err_analyst_pts": 1.4,
+        "err_naive_2024_pts": 0.7,
+        "yoy_swing_24_to_25": -0.7
+      },
+      {
+        "unit": "Principles Related to Practical Chemistry",
+        "actual_2025_q": 16,
+        "actual_2025_pct": 2.7,
+        "actual_2024_pct": 1.8,
+        "predicted_analyst_pct": 0.0,
+        "predicted_stat_pct": 0.0,
+        "err_analyst_pts": -2.7,
+        "err_naive_2024_pts": -0.9,
+        "yoy_swing_24_to_25": 0.9
+      },
+      {
+        "unit": "Organic Compounds Containing Nitrogen",
+        "actual_2025_q": 15,
+        "actual_2025_pct": 2.5,
+        "actual_2024_pct": 4.8,
+        "predicted_analyst_pct": 4.6,
+        "predicted_stat_pct": 3.04,
+        "err_analyst_pts": 2.1,
+        "err_naive_2024_pts": 2.3,
+        "yoy_swing_24_to_25": -2.3
+      }
+    ]
+  },
+  "maths": {
+    "metrics_analyst_blind": {
+      "mae_pts": 0.86,
+      "rmse_pts": 1.21,
+      "pearson_r": 0.934,
+      "spearman_rho": 0.82,
+      "top_6_overlap": "5/6"
+    },
+    "metrics_statistical_model": {
+      "mae_pts": 0.95,
+      "rmse_pts": 1.34,
+      "pearson_r": 0.924,
+      "spearman_rho": 0.807,
+      "top_6_overlap": "4/6"
+    },
+    "metrics_naive_repeat_2024": {
+      "mae_pts": 1.99,
+      "rmse_pts": 2.76,
+      "pearson_r": 0.561,
+      "spearman_rho": 0.626,
+      "top_6_overlap": "4/6"
+    },
+    "units": [
+      {
+        "unit": "Co-ordinate Geometry",
+        "actual_2025_q": 92,
+        "actual_2025_pct": 15.3,
+        "actual_2024_pct": 10.1,
+        "predicted_analyst_pct": 12.68,
+        "predicted_stat_pct": 12.42,
+        "err_analyst_pts": -2.62,
+        "err_naive_2024_pts": -5.2,
+        "yoy_swing_24_to_25": 5.2
+      },
+      {
+        "unit": "Limit, Continuity and Differentiability",
+        "actual_2025_q": 72,
+        "actual_2025_pct": 12.0,
+        "actual_2024_pct": 6.9,
+        "predicted_analyst_pct": 11.64,
+        "predicted_stat_pct": 10.9,
+        "err_analyst_pts": -0.36,
+        "err_naive_2024_pts": -5.1,
+        "yoy_swing_24_to_25": 5.1
+      },
+      {
+        "unit": "Integral Calculus",
+        "actual_2025_q": 67,
+        "actual_2025_pct": 11.2,
+        "actual_2024_pct": 10.6,
+        "predicted_analyst_pct": 11.76,
+        "predicted_stat_pct": 11.84,
+        "err_analyst_pts": 0.56,
+        "err_naive_2024_pts": -0.6,
+        "yoy_swing_24_to_25": 0.6
+      },
+      {
+        "unit": "Complex Numbers and Quadratic Equations",
+        "actual_2025_q": 43,
+        "actual_2025_pct": 7.2,
+        "actual_2024_pct": 6.4,
+        "predicted_analyst_pct": 7.28,
+        "predicted_stat_pct": 7.09,
+        "err_analyst_pts": 0.08,
+        "err_naive_2024_pts": -0.8,
+        "yoy_swing_24_to_25": 0.8
+      },
+      {
+        "unit": "Sets, Relations and Functions",
+        "actual_2025_q": 43,
+        "actual_2025_pct": 7.2,
+        "actual_2024_pct": 6.7,
+        "predicted_analyst_pct": 5.96,
+        "predicted_stat_pct": 6.23,
+        "err_analyst_pts": -1.24,
+        "err_naive_2024_pts": -0.5,
+        "yoy_swing_24_to_25": 0.5
+      },
+      {
+        "unit": "Matrices and Determinants",
+        "actual_2025_q": 39,
+        "actual_2025_pct": 6.5,
+        "actual_2024_pct": 6.9,
+        "predicted_analyst_pct": 7.16,
+        "predicted_stat_pct": 6.83,
+        "err_analyst_pts": 0.66,
+        "err_naive_2024_pts": 0.4,
+        "yoy_swing_24_to_25": -0.4
+      },
+      {
+        "unit": "Sequence and Series",
+        "actual_2025_q": 39,
+        "actual_2025_pct": 6.5,
+        "actual_2024_pct": 6.9,
+        "predicted_analyst_pct": 5.48,
+        "predicted_stat_pct": 5.64,
+        "err_analyst_pts": -1.02,
+        "err_naive_2024_pts": 0.4,
+        "yoy_swing_24_to_25": -0.4
+      },
+      {
+        "unit": "Statistics and Probability",
+        "actual_2025_q": 39,
+        "actual_2025_pct": 6.5,
+        "actual_2024_pct": 5.9,
+        "predicted_analyst_pct": 7.16,
+        "predicted_stat_pct": 6.96,
+        "err_analyst_pts": 0.66,
+        "err_naive_2024_pts": -0.6,
+        "yoy_swing_24_to_25": 0.6
+      },
+      {
+        "unit": "Vector Algebra",
+        "actual_2025_q": 38,
+        "actual_2025_pct": 6.3,
+        "actual_2024_pct": 6.3,
+        "predicted_analyst_pct": 5.76,
+        "predicted_stat_pct": 5.84,
+        "err_analyst_pts": -0.54,
+        "err_naive_2024_pts": 0.0,
+        "yoy_swing_24_to_25": 0.0
+      },
+      {
+        "unit": "Differential Equations",
+        "actual_2025_q": 34,
+        "actual_2025_pct": 5.7,
+        "actual_2024_pct": 3.7,
+        "predicted_analyst_pct": 5.96,
+        "predicted_stat_pct": 5.76,
+        "err_analyst_pts": 0.26,
+        "err_naive_2024_pts": -2.0,
+        "yoy_swing_24_to_25": 2.0
+      },
+      {
+        "unit": "Three Dimensional Geometry",
+        "actual_2025_q": 27,
+        "actual_2025_pct": 4.5,
+        "actual_2024_pct": 9.9,
+        "predicted_analyst_pct": 7.44,
+        "predicted_stat_pct": 7.82,
+        "err_analyst_pts": 2.94,
+        "err_naive_2024_pts": 5.4,
+        "yoy_swing_24_to_25": -5.4
+      },
+      {
+        "unit": "Trigonometry",
+        "actual_2025_q": 27,
+        "actual_2025_pct": 4.5,
+        "actual_2024_pct": 3.6,
+        "predicted_analyst_pct": 4.32,
+        "predicted_stat_pct": 4.21,
+        "err_analyst_pts": -0.18,
+        "err_naive_2024_pts": -0.9,
+        "yoy_swing_24_to_25": 0.9
+      },
+      {
+        "unit": "Permutations and Combinations",
+        "actual_2025_q": 21,
+        "actual_2025_pct": 3.5,
+        "actual_2024_pct": 6.6,
+        "predicted_analyst_pct": 3.36,
+        "predicted_stat_pct": 4.01,
+        "err_analyst_pts": -0.14,
+        "err_naive_2024_pts": 3.1,
+        "yoy_swing_24_to_25": -3.1
+      },
+      {
+        "unit": "Binomial Theorem and Its Simple Applications",
+        "actual_2025_q": 19,
+        "actual_2025_pct": 3.2,
+        "actual_2024_pct": 6.0,
+        "predicted_analyst_pct": 4.04,
+        "predicted_stat_pct": 4.44,
+        "err_analyst_pts": 0.84,
+        "err_naive_2024_pts": 2.8,
+        "yoy_swing_24_to_25": -2.8
+      }
+    ]
+  }
+}

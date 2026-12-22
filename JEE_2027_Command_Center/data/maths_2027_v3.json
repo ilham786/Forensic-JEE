@@ -1,0 +1,913 @@
+{
+  "subject": "maths",
+  "version": "v3.0_all_7yr_2020_2026_to_2027",
+  "exam_target": "JEE Main 2027",
+  "total_questions": 25,
+  "mcq_count": 20,
+  "integer_count": 5,
+  "answer_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+  },
+  "total_target_time_minutes": 54.9,
+  "total_study_hours": 196,
+  "slot_allocation_summary": {
+    "Co-ordinate Geometry": 4,
+    "Integral Calculus": 3,
+    "Limit, Continuity and Differentiability": 2,
+    "Complex Numbers and Quadratic Equations": 2,
+    "Sets, Relations and Functions": 2,
+    "Sequence and Series": 2,
+    "Matrices and Determinants": 2,
+    "Statistics and Probability": 2,
+    "Three Dimensional Geometry": 1,
+    "Vector Algebra": 1,
+    "Trigonometry": 1,
+    "Differential Equations": 1,
+    "Permutations and Combinations": 1,
+    "Binomial Theorem and Its Simple Applications": 1
+  },
+  "slot_allocation_rationale": "26 desired raw slots (per rounded unit highlights) reconciled to exactly 25 by trimming Three Dimensional Geometry (1.62 exp Q/shift — lowest among the 2-slot units) from 2 -> 1 while keeping Co-ordinate Geometry = 4 (13.97%), Integral Calculus = 3 (11.19%), Statistics & Probability = 2 (covers both distinct chapters: Bayes + Stats NVQ), and Trigonometry = 1 (permanent Trig-Equations blindspot fix). 3D Foot/Image is preserved in Q16 rotation_watch and the 3D study_blueprint.",
+  "key_upgrades_v3": [
+    "All 14/14 official NTA Maths units covered with exact v3.0 7-year baseline weights synced verbatim from v3_baseline_2027.json.",
+    "Closed Round 2 CRITICAL Trigonometry blindspot (5/75 misses in 2026, ITF-only went 0/3): Q19 is a genuine Trigonometric Equation root-count problem with ITF & telescoping ratios in rotation_watch.",
+    "Closed Round 1 + Round 2 Co-ordinate Geometry blindspots (15.3% -> 15.4% actual; missed 3 Straight Lines Qs + Hyperbola): allocated 4 dedicated tangent-free slots — Straight Lines (Q12), Circle reflection/common chord (Q13), Parabola focal chord (Q14), and Confocal Ellipse + Hyperbola midpoint chord (Q15).",
+    "Preserved Integral Calculus (3 slots: Q9 King's property, Q10 algebraic pull-out indefinite, Q25 symmetric modulus-parabola area), Differential Equations dx/dy + P(y)x = Q(y) (Q11), and Statistics corrected-variance NVQ (Q23).",
+    "Clustered all 5 compulsory Section B Integer NVQs (Q21-Q25) strictly in the top-5 historical NVQ-propensity chapters: P&C (59.7%), Binomial (49.7%), Statistics (43.5%), Sequence & Series (40.1%), and Area Under Curves (39.2%).",
+    "100% NTA 2024-2027 rationalized-syllabus compliant: zero Planes, zero STP/VTP, zero Rolle/LMVT, zero Bernoulli/Binomial dist, zero dedicated conic tangent/normal drills, and every single mathematical solution verified numerically/symbolically in Python."
+  ],
+  "study_blueprint": [
+    {
+      "unit": "Co-ordinate Geometry",
+      "tier": 1,
+      "pred_2027_pct": 13.97,
+      "exp_q_per_shift": 3.49,
+      "y2024_pct": 10.1,
+      "y2025_pct": 15.3,
+      "y2026_pct": 15.4,
+      "trend": "steady",
+      "nvq_risk": "Moderate (~18-22%)",
+      "study_hours": 26,
+      "predicted_topics": [
+        "Straight Lines (triangle centres, reflections, angle bisectors)",
+        "Circles (centre-radius, reflection, common chord, orthogonal circles)",
+        "Parabola (focal chord, latus rectum, chord with given midpoint)",
+        "Ellipse & Hyperbola (confocal pairs, eccentricity, latus rectum, chord bisection)"
+      ],
+      "predicted_subtopics": [
+        "Altitudes/orthocentre to circumcentre & centroid (Euler line H, G, O)",
+        "Obtuse/acute angle bisectors & incentre from side equations/midpoints",
+        "Image of a circle in a line, common chord length & rhombus area",
+        "Focal chord length a(t1-t2)^2, t1*t2 = -1, vertex-focal-chord triangle area",
+        "Confocal ellipse-hyperbola shared foci (c = a_E*e_E = a_H*e_H) & T = S_1 midpoint chord",
+        "Guardrail: Exclude deleted dedicated conic tangent/normal formula drills (keep line-circle d=r only)"
+      ],
+      "key_trap": "Zero-slot Straight Lines & Hyperbola blindspots cost 4 Qs in 2026 (Co-ord held 15.3% -> 15.4% two straight years); confusing orthocentre H with circumcentre O, dropping t1*t2 = -1, or forgetting b^2 = c^2 - a^2 for hyperbola."
+    },
+    {
+      "unit": "Integral Calculus",
+      "tier": 1,
+      "pred_2027_pct": 11.19,
+      "exp_q_per_shift": 2.8,
+      "y2024_pct": 10.6,
+      "y2025_pct": 11.2,
+      "y2026_pct": 11.2,
+      "trend": "steady",
+      "nvq_risk": "High in AUC (39.2%), Low-Mod in Definite/Indefinite",
+      "study_hours": 22,
+      "predicted_topics": [
+        "Definite Integration (King's property, symmetry, Leibniz rule, GIF integrals)",
+        "Area Under Curves (two-curve regions, parabola + modulus/line)",
+        "Indefinite Integration (algebraic pull-out x^n substitution, e^x(f+f'), by parts)"
+      ],
+      "predicted_subtopics": [
+        "King's property on [0, pi] with x*(a + b sin x)/(1 + cos^2 x)",
+        "Leibniz differentiation of variable-limit integral equations",
+        "Piecewise / Greatest Integer Function [x] & |x| definite splitting",
+        "Pulling out highest power x^k from denominator to form exact d(u)/u^m",
+        "Symmetric even-curve areas (e.g., x^2 - a|x| vs c - x^2) & parabola-line regions"
+      ],
+      "key_trap": "Rock-solid 11.2% two-year flat pillar. Biggest traps: dropping the factor of 1/2 in 2I = pi*int, losing the integration constant C from I(0) or I(1), and forgetting to double symmetric area on [-a, a]."
+    },
+    {
+      "unit": "Limit, Continuity and Differentiability",
+      "tier": 1,
+      "pred_2027_pct": 8.95,
+      "exp_q_per_shift": 2.24,
+      "y2024_pct": 6.9,
+      "y2025_pct": 12.0,
+      "y2026_pct": 7.4,
+      "trend": "falling",
+      "nvq_risk": "Low-Moderate (~15-20%)",
+      "study_hours": 18,
+      "predicted_topics": [
+        "Limits (Maclaurin 0/0 multi-parameter, 1^inf form)",
+        "Continuity & Differentiability (piecewise, |x|, GIF, smoothing factor)",
+        "Application of Derivatives (local maxima/minima, monotonicity, critical points)",
+        "Differentiation (simplified inverse-trig/chain-rule derivatives)"
+      ],
+      "predicted_subtopics": [
+        "Taylor/Maclaurin expansions of ln(1+x), sin x, cos x, tan x, e^x to x^3/x^4",
+        "1^inf limits via exp(lim g(x)*(f(x)-1))",
+        "Factor smoothing: (x - a)|x - a| IS differentiable at x = a; cos|x| = cos x IS smooth at 0",
+        "Min/max of piecewise functions & number of points of non-differentiability",
+        "Derivative of simplified arctan((ax+b)/(c+dx)) (hit in Apr 2026!)",
+        "Guardrail: Exclude deleted Rolle's Theorem, LMVT, and tangent/normal AOD subtopics"
+      ],
+      "key_trap": "Pendulum damps 2025's 12.0% spike to 8.95% (~2.24 Q/shift). Classic traps: blindly marking every root inside |.| non-differentiable, thinking cos|x| has a cusp at 0, or stopping Maclaurin at x^2 when denominator is x^3."
+    },
+    {
+      "unit": "Complex Numbers and Quadratic Equations",
+      "tier": 1,
+      "pred_2027_pct": 7.46,
+      "exp_q_per_shift": 1.86,
+      "y2024_pct": 6.4,
+      "y2025_pct": 7.2,
+      "y2026_pct": 8.0,
+      "trend": "rising",
+      "nvq_risk": "Moderate (~20-25%)",
+      "study_hours": 15,
+      "predicted_topics": [
+        "Complex Plane Geometry (circles, perpendicular bisectors, Re/Im lines, two-circle intersection)",
+        "Quadratic Equations (Newton sums, Vieta relations, common roots, range/location of roots)"
+      ],
+      "predicted_subtopics": [
+        "Circle |z - z0| = r intersecting a line Re(w*conj(z)) = c or another circle |z| = R",
+        "Max/min of |z - z1| on a circle & argument locus (circle arc)",
+        "Newton recurrence a_{n+2} - S*a_{n+1} + P*a_n = 0 for a_n = alpha^n +/- beta^n",
+        "Signed coefficient matching (determining lambda from a_12 + lambda*a_10 = p*a_11)",
+        "Cube roots of unity omega identities & modulus-argument form"
+      ],
+      "key_trap": "Rising unit (6.4 -> 7.2 -> 8.0%). Watch sign flips in Re((1+i)conj(z)) = x+y vs Re((1+i)z) = x-y, and Vieta product sign lambda vs -lambda in Newton recurrence."
+    },
+    {
+      "unit": "Sets, Relations and Functions",
+      "tier": 1,
+      "pred_2027_pct": 7.17,
+      "exp_q_per_shift": 1.79,
+      "y2024_pct": 6.7,
+      "y2025_pct": 7.2,
+      "y2026_pct": 7.2,
+      "trend": "steady",
+      "nvq_risk": "Low-Moderate (~15-20%)",
+      "study_hours": 14,
+      "predicted_topics": [
+        "Sets & Relations (equivalence/reflexive/symmetric/transitive counting on finite sets)",
+        "Functions (one-one, onto, bijection, range, composite & functional equations)"
+      ],
+      "predicted_subtopics": [
+        "Bell-number / set-partition counting on {1,2,3,4,5} with pair inclusion/exclusion & block cap",
+        "Reflexive & transitive but not symmetric relations on {1,2,3}",
+        "Monotonicity check via f'(x) to classify cubic/rational maps as many-one vs one-one & onto vs into",
+        "Counting solutions of composite equations (f o g)(x) = c & counting onto functions via PIE",
+        "Linear functional equations f(x) + k*f(a - x) = g(x)"
+      ],
+      "key_trap": "Steady 7.2% two years flat. Traps: missing the 'at most k equivalence classes' cap, forgetting f(a)=f(b) double-root equality when checking onto vs one-one, and overlooking outer-branch preimages of |2x - 3|."
+    },
+    {
+      "unit": "Sequence and Series",
+      "tier": 2,
+      "pred_2027_pct": 7.06,
+      "exp_q_per_shift": 1.76,
+      "y2024_pct": 6.9,
+      "y2025_pct": 6.5,
+      "y2026_pct": 7.4,
+      "trend": "rising",
+      "nvq_risk": "High (40.1% — prime NVQ anchor)",
+      "study_hours": 14,
+      "predicted_topics": [
+        "AP, GP & AM-GM Identities (positive-term GP, AGP finite sums, common-term APs)",
+        "Telescoping Summation Series (partial fractions, Sophie Germain degree-4, radicals)"
+      ],
+      "predicted_subtopics": [
+        "Using a_m*a_n = a_p*a_q in GP combined with ratio filter (r > 1 vs 0 < r < 1)",
+        "Finite AGP sum sum_{k=1}^n k*r^{k-1} by multiply-by-r subtraction method",
+        "Sophie Germain telescoping k/(4k^4 + 1) = (1/4)[1/(2k^2-2k+1) - 1/(2k^2+2k+1)]",
+        "Coprime fraction reduction m/p with gcd(m,p)=1 returning m+p or p-m",
+        "Guardrail: Prefer telescoping/AP/GP/AM-GM over deleted standalone sum r^2, r^3 rote formulas"
+      ],
+      "key_trap": "Rising unit (6.5 -> 7.4%). Classic traps: choosing r = 1/2 instead of r = 2 when r > 1 is given, off-by-one term count in S - rS AGP subtraction, and forgetting to reduce m/p to lowest terms."
+    },
+    {
+      "unit": "Matrices and Determinants",
+      "tier": 2,
+      "pred_2027_pct": 6.84,
+      "exp_q_per_shift": 1.71,
+      "y2024_pct": 6.9,
+      "y2025_pct": 6.5,
+      "y2026_pct": 6.9,
+      "trend": "steady",
+      "nvq_risk": "Low-Moderate (~15%)",
+      "study_hours": 13,
+      "predicted_topics": [
+        "Adjoint, Inverse & Determinant Scaling (nested adj(adj(kA)), Cayley-Hamilton)",
+        "System of Linear Equations (Cramer's rule 3x3: unique, infinite, no solution)"
+      ],
+      "predicted_subtopics": [
+        "|k*A| = k^n |A| and |adj(A)| = |A|^{n-1} applied recursively with negative determinants",
+        "Matrix polynomial equations A^2 - tr(A)*A + det(A)*I = 0 for 2x2 & characteristic polynomial for 3x3",
+        "Symmetric/skew-symmetric trace & power identities",
+        "Quadratic-in-alpha det(A) = 0 giving two critical alpha values requiring rank/row-reduction check",
+        "Guardrail: Exclude deleted elementary row/column determinant-property proofs"
+      ],
+      "key_trap": "Rock-solid 6.84% anchor (20/20 shifts). Traps: dropping the minus sign on (-k)^3 for odd n=3, forgetting the inner scalar gets raised to n=3 BEFORE squaring inside adj(.), and assuming every root of Delta = 0 yields infinitely many solutions without checking Delta_i = 0 / rank(Aug)."
+    },
+    {
+      "unit": "Statistics and Probability",
+      "tier": 2,
+      "pred_2027_pct": 6.53,
+      "exp_q_per_shift": 1.63,
+      "y2024_pct": 5.9,
+      "y2025_pct": 6.5,
+      "y2026_pct": 6.7,
+      "trend": "steady",
+      "nvq_risk": "High in Stats (43.5%), Low in Prob",
+      "study_hours": 14,
+      "predicted_topics": [
+        "Statistics (corrected mean & variance, combined variance, mean deviation)",
+        "Probability (Bayes' theorem, conditional probability, total probability, independence)"
+      ],
+      "predicted_subtopics": [
+        "Wrong-entry replacement using sum(x_i^2) = n*(sigma^2 + x_bar^2) with multi-entry swaps",
+        "Linear transformation effect on mean and variance (Var(ax + b) = a^2 Var(x))",
+        "Unequal-prior Bayes' theorem (die/coin selection -> urn draw without replacement)",
+        "Set/inclusion-exclusion probability & conditional tree problems",
+        "Guardrail: Exclude deleted Bernoulli trials & Binomial Distribution"
+      ],
+      "key_trap": "Steady climb (5.9 -> 6.5 -> 6.7%). Traps: subtracting wrong entries from sigma^2 instead of sum(x_i^2), computing with-replacement probabilities when 'without replacement' is stated, and counting 1 as a prime number on a die."
+    },
+    {
+      "unit": "Three Dimensional Geometry",
+      "tier": 2,
+      "pred_2027_pct": 6.46,
+      "exp_q_per_shift": 1.62,
+      "y2024_pct": 9.9,
+      "y2025_pct": 4.5,
+      "y2026_pct": 6.1,
+      "trend": "rising",
+      "nvq_risk": "Low-Moderate (~15%)",
+      "study_hours": 12,
+      "predicted_topics": [
+        "Skew Lines & Shortest Distance (parametric inverse lambda recovery)",
+        "Foot & Image of a Perpendicular from a Point to a Line, Angle & Intersection"
+      ],
+      "predicted_subtopics": [
+        "SD = |(a2 - a1) . (b1 x b2)| / |b1 x b2| solving for all real parameter values via |.|",
+        "Coplanarity / intersection test via SD = 0 (without planes!)",
+        "Foot of perpendicular (t parameter -> orthogonal dot product = 0) & mirror image 2F - P",
+        "Reflection of a line & shortest segment endpoints between two skew lines",
+        "Guardrail: STRICTLY lines in 3D only — ALL plane equations are excluded (deleted syllabus)"
+      ],
+      "key_trap": "Rebounded 4.5 -> 6.1% (pred 6.46%, 1.62 Q/shift; trimmed to 1 paper slot to honor 25-Q cap while preserving Stats+Prob=2 and Co-ord=4, with Foot/Image in rotation_watch). Biggest trap: dropping the absolute value bars |.| and missing the second root of lambda!"
+    },
+    {
+      "unit": "Vector Algebra",
+      "tier": 2,
+      "pred_2027_pct": 5.92,
+      "exp_q_per_shift": 1.48,
+      "y2024_pct": 6.3,
+      "y2025_pct": 6.3,
+      "y2026_pct": 5.3,
+      "trend": "falling",
+      "nvq_risk": "Low-Moderate (~15%)",
+      "study_hours": 11,
+      "predicted_topics": [
+        "Dot Product, Cross Product, Lagrange's Identity & Projections",
+        "Coplanar Vector Construction (c = lambda*a + mu*b) & Sign Constraints"
+      ],
+      "predicted_subtopics": [
+        "Expressing a vector in span(a, b) with orthogonality (c.a = 0) and cross-magnitude |a x c|",
+        "Scalar & vector projection sign checks (obtuse vs acute angle with reference vector)",
+        "Lagrange's identity |a x b|^2 + (a . b)^2 = |a|^2 |b|^2",
+        "Area of triangle/parallelogram via (1/2)|a x b| and angle-bisector unit vectors",
+        "Guardrail: STRICTLY exclude deleted Scalar Triple Product (STP) & Vector Triple Product (VTP)"
+      ],
+      "key_trap": "Slightly easing (6.3 -> 6.3 -> 5.3%). Biggest trap: ignoring sign constraints (like c.b > 0) when taking square roots of lambda^2, or mixing up projection magnitude with signed projection."
+    },
+    {
+      "unit": "Trigonometry",
+      "tier": 3,
+      "pred_2027_pct": 5.06,
+      "exp_q_per_shift": 1.27,
+      "y2024_pct": 3.6,
+      "y2025_pct": 4.5,
+      "y2026_pct": 6.1,
+      "trend": "rising",
+      "nvq_risk": "Moderate (~20%)",
+      "study_hours": 11,
+      "predicted_topics": [
+        "Trigonometric Equations & Number/Sum of Solutions in [0, 2pi]",
+        "Trigonometric Identities, Telescoping Ratios & Extreme Ranges",
+        "Inverse Trigonometric Functions (principal-value branch, domain/range, sums)"
+      ],
+      "predicted_subtopics": [
+        "Factoring sum-to-product identities (sin x + sin 3x + sin 5x) to extract ALL root families",
+        "Triple-sine/cosine product identities & telescoping tan/sin/cos ratios",
+        "Range of high-even-power trig polynomials (e.g., cos^8 x - sin^8 x)",
+        "ITF principal values sin^{-1}(sin theta), cos^{-1}(cos theta) & telescoping tan^{-1} sums",
+        "Guardrail: Exclude deleted Properties of Triangles & Heights/Distances"
+      ],
+      "key_trap": "CRITICAL Round 2 lesson: zero-slot Trig-Equations blindspot lost 5/75 Qs in 2026 (rose 3.6 -> 4.5 -> 6.1%!), while ITF-only went 0/3! Always pair Trig Equations with ITF in prep, and never drop the common factor (2cos 2x + 1 = 0) when dividing!"
+    },
+    {
+      "unit": "Differential Equations",
+      "tier": 3,
+      "pred_2027_pct": 4.65,
+      "exp_q_per_shift": 1.16,
+      "y2024_pct": 3.7,
+      "y2025_pct": 5.7,
+      "y2026_pct": 4.2,
+      "trend": "falling",
+      "nvq_risk": "Low-Moderate (~15%)",
+      "study_hours": 9,
+      "predicted_topics": [
+        "First-Order Linear ODE in x: dx/dy + P(y)x = Q(y)",
+        "Linear ODE in y, Exact/Homogeneous Substitutions & Variable Separable"
+      ],
+      "predicted_subtopics": [
+        "Spotting when rearranging into dx/dy + P(y)x = Q(y) beats dy/dx",
+        "Integrating factor exp(int P(y) dy) with ln y, tan^{-1} y, and sec/tan forms",
+        "Exact differential recognition: d(xy), d(x/y), d(y/x), d(tan^{-1}(y/x))",
+        "Initial-value problems evaluating x(y_0) or y(x_0) at logarithmic/trig points"
+      ],
+      "key_trap": "Damped from 2025's 5.7% spike to 4.65%. Biggest traps: forcing dy/dx instead of flipping to dx/dy, dropping the sign of P(y) inside the IF exponent, and forgetting domain restriction y > 1 so ln y > 0."
+    },
+    {
+      "unit": "Permutations and Combinations",
+      "tier": 3,
+      "pred_2027_pct": 4.63,
+      "exp_q_per_shift": 1.16,
+      "y2024_pct": 6.6,
+      "y2025_pct": 3.5,
+      "y2026_pct": 4.4,
+      "trend": "rising",
+      "nvq_risk": "Very High (59.7% — #1 NVQ chapter)",
+      "study_hours": 9,
+      "predicted_topics": [
+        "Dictionary Rank (with repeated letters)",
+        "Restricted Number & Word Formation (divisibility, non-adjacency, gap/tie methods)",
+        "Grouping, Distribution into Identical/Distinct Boxes & Derangements"
+      ],
+      "predicted_subtopics": [
+        "Alphabetical rank algorithm dividing remaining permutations by product of duplicate factorials",
+        "Multi-digit numbers divisible by 3, 4, 5, 6 with zero & no-repetition constraints",
+        "Inclusion-exclusion for forbidden pairs / onto assignments",
+        "Stars-and-bars (x1+x2+...+xk = n) with lower/upper bounds"
+      ],
+      "key_trap": "Rising (3.5 -> 4.4%, pred 4.63%) and #1 NVQ chapter! Traps: forgetting to divide by 2! for the remaining repeated letters (or double-dividing once one duplicate is already fixed at the prefix) and off-by-one forgetting to add +1 for the word's own rank."
+    },
+    {
+      "unit": "Binomial Theorem and Its Simple Applications",
+      "tier": 3,
+      "pred_2027_pct": 4.12,
+      "exp_q_per_shift": 1.03,
+      "y2024_pct": 6.0,
+      "y2025_pct": 3.2,
+      "y2026_pct": 3.8,
+      "trend": "steady",
+      "nvq_risk": "High (49.7% — #2 NVQ chapter)",
+      "study_hours": 8,
+      "predicted_topics": [
+        "Binomial Remainders Modulo d & p^2",
+        "Term Independent of x, Coefficient of x^k & Middle/Greatest Term",
+        "Simple Weighted Binomial Coefficient Sums"
+      ],
+      "predicted_subtopics": [
+        "Symmetric expansion (a - b)^n + (a + b)^n mod a^2/p^2 isolating the linear survival term",
+        "Negative remainders converted cleanly into [0, d - 1]",
+        "Multinomial / (1 + x + x^2)^n coefficient extraction & independent term in fractional-power binomials",
+        "Ratio of consecutive terms for greatest term & sum of r*C(n,r) / C(n,r)/(r+1)"
+      ],
+      "key_trap": "Steady (#2 NVQ chapter, 49.7%). Traps: falsely concluding (21-2)^n + (21+2)^n = 0 mod 49 because 21 | 49 (forgetting only 21^2 terms vanish, leaving the 2*n*21*2^{n-1} term!) and leaving a negative remainder."
+    }
+  ],
+  "questions_25": [
+    {
+      "q_no": 1,
+      "type": "mcq",
+      "nta_unit": "Sets, Relations and Functions",
+      "chapter": "sets-and-relations",
+      "topic": "equivalence-relations-counting",
+      "archetype": "Counting equivalence relations on a 5-element set with pair inclusion, pair exclusion, and class-count cap",
+      "rotation_watch": "Reflexive & transitive (non-symmetric) relations on {1,2,3}, or minimum ordered pairs to add to make a given relation an equivalence relation",
+      "nta_trap": "Forgetting the 'at most 3 equivalence classes' cap (gives 10 instead of 9), forgetting to exclude (2,3) (gives 14), or dropping the 2-class partitions (gives 5).",
+      "difficulty": "Moderate",
+      "target_time_sec": 140,
+      "question_text": "Let $A = \\{1, 2, 3, 4, 5\\}$. The number of equivalence relations $R$ on $A$ such that $(1, 2) \\in R$, $(2, 3) \\notin R$, and $R$ has at most $3$ equivalence classes is:",
+      "options": {
+        "A": "$14$",
+        "B": "$10$",
+        "C": "$9$",
+        "D": "$5$"
+      },
+      "correct_answer": "C",
+      "solution": "Equivalence relations on $A$ correspond bijectively to set partitions of $A$. Since $(1, 2) \\in R$, treat $X = \\{1, 2\\}$ as a single merged element, reducing the set to $\\{X, 3, 4, 5\\}$. The condition $(2, 3) \\notin R$ requires $X$ and $3$ to lie in different blocks, so the number of blocks must be $2$ or $3$ (at most $3$). Case 1 ($2$ blocks): $X$ and $3$ occupy separate blocks, and each of $4, 5$ independently joins either $X$'s block or $3$'s block, giving $2^2 = 4$ partitions. Case 2 ($3$ blocks): $X$ and $3$ lie in two distinct blocks, and the third block is a non-empty subset of $\\{4, 5\\}$: (i) $\\{4, 5\\}$ forms the third block ($1$ way); (ii) $\\{4\\}$ forms it and $5$ joins $X$ or $3$ ($2$ ways); (iii) $\\{5\\}$ forms it and $4$ joins $X$ or $3$ ($2$ ways), giving $1 + 2 + 2 = 5$ partitions. Total $= 4 + 5 = 9$.",
+      "confidence_pct": 64
+    },
+    {
+      "q_no": 2,
+      "type": "mcq",
+      "nta_unit": "Sets, Relations and Functions",
+      "chapter": "functions",
+      "topic": "one-one-onto-and-composite-functions",
+      "archetype": "Classifying a cubic map on a closed interval as many-one/onto and summing all solutions of a composite equation (f o g)(x) = c",
+      "rotation_watch": "Linear functional equations f(x) + k*f(a - x) = g(x), or counting onto functions from a 5-element set to a 3-element set via inclusion-exclusion",
+      "nta_trap": "Concluding f is one-one by checking only endpoints f(0)=1 < f(3)=28 without checking the critical point f(2)=29, or forgetting the outer modulus preimages of g(x) = |2x - 3| (giving sum 9/2 instead of 6).",
+      "difficulty": "Moderate",
+      "target_time_sec": 160,
+      "question_text": "Let $f : [0, 3] \\to [1, 29]$ be defined by $f(x) = 2x^3 - 15x^2 + 36x + 1$, and let $g : [0, 3] \\to [0, 3]$ be defined by $g(x) = |2x - 3|$. Let $S$ denote the sum of all solutions of $(f \\circ g)(x) = 28$ in $[0, 3]$. Which of the following is correct?",
+      "options": {
+        "A": "$f$ is many-one and onto, and $S = 6$",
+        "B": "$f$ is many-one and onto, and $S = \\dfrac{9}{2}$",
+        "C": "$f$ is one-one and onto, and $S = 3$",
+        "D": "$f$ is many-one and into, and $S = 6$"
+      },
+      "correct_answer": "A",
+      "solution": "Differentiating gives $f'(x) = 6x^2 - 30x + 36 = 6(x - 2)(x - 3)$. Thus $f$ strictly increases on $[0, 2]$ and strictly decreases on $[2, 3]$. Evaluating key points: $f(0) = 1$, $f(2) = 29$, and $f(3) = 28$. Therefore the range of $f$ is $[1, 29]$ (so $f$ is onto), and every value in $[28, 29)$ has two preimages in $[0, 3]$ (so $f$ is many-one). Solving $f(t) = 28$ gives $2t^3 - 15t^2 + 36t - 27 = 0 \\implies (t - 3)^2(2t - 3) = 0$, so $t \\in \\left\\{\\frac{3}{2}, 3\\right\\}$ in $[0, 3]$. Now solve $g(x) = |2x - 3| = t$: (i) $|2x - 3| = 3 \\implies x = 0, 3$; (ii) $|2x - 3| = \\frac{3}{2} \\implies 2x - 3 = \\pm \\frac{3}{2} \\implies x = \\frac{3}{4}, \\frac{9}{4}$. All four solutions lie in $[0, 3]$, so $S = 0 + 3 + \\frac{3}{4} + \\frac{9}{4} = 6$.",
+      "confidence_pct": 58
+    },
+    {
+      "q_no": 3,
+      "type": "mcq",
+      "nta_unit": "Complex Numbers and Quadratic Equations",
+      "chapter": "complex-numbers",
+      "topic": "complex-circle-and-line-geometry",
+      "archetype": "Intersection of a circle and a conjugate-real-part line in the Argand plane, computing triangle area with origin",
+      "rotation_watch": "Intersection of two circles |z - z1| = r1 and |z| = r2 (hit in Apr 2026 near-miss), or maximum/minimum of |z - z0| on a circle",
+      "nta_trap": "Misreading Re((1+i)conj(z)) = 4 as x - y = 4 instead of x + y = 4, or forgetting the 1/2 factor in the triangle area (giving 28 instead of 14).",
+      "difficulty": "Moderate",
+      "target_time_sec": 140,
+      "question_text": "Let $z_1$ and $z_2$ be the two complex numbers satisfying both $|z - (1 + 2i)| = 5$ and $\\operatorname{Re}\\bigl((1 + i)\\bar{z}\\bigr) = 4$. Then the area of the triangle formed in the Argand plane by the origin $O$ and the points representing $z_1$ and $z_2$ is:",
+      "options": {
+        "A": "$28$",
+        "B": "$7\\sqrt{2}$",
+        "C": "$10$",
+        "D": "$14$"
+      },
+      "correct_answer": "D",
+      "solution": "Write $z = x + iy$ ($x, y \\in \\mathbb{R}$). Then $(1 + i)\\bar{z} = (1 + i)(x - iy) = (x + y) + i(x - y)$, so the line is $x + y = 4$, i.e., $y = 4 - x$. Substituting into the circle $(x - 1)^2 + (y - 2)^2 = 25$ gives $(x - 1)^2 + (2 - x)^2 = 25 \\implies 2x^2 - 6x - 20 = 0 \\implies x^2 - 3x - 10 = 0 \\implies (x - 5)(x + 2) = 0$. Hence $z_1 = 5 - i$ and $z_2 = -2 + 6i$ (points $(5, -1)$ and $(-2, 6)$). The area of $\\triangle Oz_1z_2$ is $\\frac{1}{2}|x_1 y_2 - x_2 y_1| = \\frac{1}{2}|5(6) - (-2)(-1)| = \\frac{1}{2}|30 - 2| = 14$. (Cross-check: chord length $= 7\\sqrt{2}$ and perpendicular distance from origin to $x + y = 4$ is $2\\sqrt{2}$, giving $\\frac{1}{2}(7\\sqrt{2})(2\\sqrt{2}) = 14$.)",
+      "confidence_pct": 66
+    },
+    {
+      "q_no": 4,
+      "type": "mcq",
+      "nta_unit": "Complex Numbers and Quadratic Equations",
+      "chapter": "quadratic-equations",
+      "topic": "newton-sums-and-vieta-relations",
+      "archetype": "Recovering an unknown quadratic coefficient from a high-order Newton sum identity and evaluating a low-order power sum",
+      "rotation_watch": "Direct ratio (a_10 - c*a_8)/a_9, location of roots in an interval, or common-root condition between two quadratics",
+      "nta_trap": "Sign error deducing lambda = +3 instead of -3 (gives a_3 = 80), or taking a_0 = 1 instead of 2 when applying the recurrence (gives a_3 = 155).",
+      "difficulty": "Easy-Moderate",
+      "target_time_sec": 110,
+      "question_text": "Let $\\alpha$ and $\\beta$ be the roots of the quadratic equation $x^2 - 5x + \\lambda = 0$ ($\\lambda \\in \\mathbb{R}$), and define $a_n = \\alpha^n + \\beta^n$ for all integers $n \\ge 0$. If $a_{12} - 3a_{10} = 5a_{11}$, then the value of $a_3$ is:",
+      "options": {
+        "A": "$80$",
+        "B": "$170$",
+        "C": "$155$",
+        "D": "$125$"
+      },
+      "correct_answer": "B",
+      "solution": "Since $\\alpha$ and $\\beta$ satisfy $x^2 = 5x - \\lambda$, multiplying by $x^{10}$ and summing over $\\alpha, \\beta$ yields Newton's identity $a_{12} = 5a_{11} - \\lambda a_{10}$, i.e., $a_{12} + \\lambda a_{10} = 5a_{11}$. Comparing with the given relation $a_{12} - 3a_{10} = 5a_{11}$ gives $(\\lambda + 3)a_{10} = 0$. Note that if $\\lambda = -3$ then $\\alpha, \\beta = \\frac{5 \\pm \\sqrt{37}}{2}$ are real and nonzero, so $a_{10} > 0$, confirming $\\lambda = -3$ uniquely (if $\\lambda \\ne -3$, we would need $a_{10} = 0$, impossible for real roots unless both vanish, contradicting $\\alpha + \\beta = 5$). Therefore $\\alpha + \\beta = 5$ and $\\alpha\\beta = -3$. Hence $a_3 = \\alpha^3 + \\beta^3 = (\\alpha + \\beta)^3 - 3\\alpha\\beta(\\alpha + \\beta) = 5^3 - 3(-3)(5) = 125 + 45 = 170$.",
+      "confidence_pct": 72
+    },
+    {
+      "q_no": 5,
+      "type": "mcq",
+      "nta_unit": "Matrices and Determinants",
+      "chapter": "matrices-and-determinants",
+      "topic": "adjoint-and-determinant-scaling",
+      "archetype": "Nested scalar-scaled adjoint determinant |-2 adj(3 adj(A))| with negative |A|",
+      "rotation_watch": "Cayley-Hamilton matrix powers A^n via characteristic equation, or |adj(A^{-1})| combined with matrix trace",
+      "nta_trap": "Dropping the negative sign on (-2)^3 (gives +2^7*3^6), forgetting the factor 3 is cubed before squaring inside the outer adj(.) (gives -2^7*3^4 or -2^7*3^2), or using |kB| = k|B| instead of k^3|B|.",
+      "difficulty": "Easy-Moderate",
+      "target_time_sec": 100,
+      "question_text": "Let $A$ be a $3 \\times 3$ non-singular matrix such that $|A| = -2$. Then the value of $\\bigl|-2\\operatorname{adj}\\bigl(3\\operatorname{adj}(A)\\bigr)\\bigr|$ is:",
+      "options": {
+        "A": "$-2^7 \\cdot 3^6$",
+        "B": "$2^7 \\cdot 3^6$",
+        "C": "$-2^7 \\cdot 3^4$",
+        "D": "$-2^5 \\cdot 3^6$"
+      },
+      "correct_answer": "A",
+      "solution": "For any $3 \\times 3$ matrix $M$ and scalar $k$, we have $|kM| = k^3 |M|$ and $|\\operatorname{adj}(M)| = |M|^{3-1} = |M|^2$. Applying step by step from the inside out: (1) $|\\operatorname{adj}(A)| = |A|^2 = (-2)^2 = 4 = 2^2$. (2) $|3\\operatorname{adj}(A)| = 3^3 \\cdot 2^2$. (3) $|\\operatorname{adj}(3\\operatorname{adj}(A))| = (3^3 \\cdot 2^2)^2 = 3^6 \\cdot 2^4$. (4) $|-2\\operatorname{adj}(3\\operatorname{adj}(A))| = (-2)^3 \\cdot 3^6 \\cdot 2^4 = -2^3 \\cdot 2^4 \\cdot 3^6 = -2^7 \\cdot 3^6$.",
+      "confidence_pct": 76
+    },
+    {
+      "q_no": 6,
+      "type": "mcq",
+      "nta_unit": "Matrices and Determinants",
+      "chapter": "matrices-and-determinants",
+      "topic": "cramers-rule-3x3-system",
+      "archetype": "3x3 linear system with quadratic det(A)=0 in alpha requiring distinct consistency checks for both roots",
+      "rotation_watch": "System having no solution (inconsistent) vs unique solution, or finding alpha for which a system has a non-trivial homogeneous solution",
+      "nta_trap": "Solving only for the positive root alpha = 3 (giving alpha + beta = 14) and missing alpha = 0, or computing only beta_1 + beta_2 = 13.",
+      "difficulty": "Moderate",
+      "target_time_sec": 155,
+      "question_text": "Consider the system of linear equations:\n$$x + y + z = 4, \\qquad x + \\alpha y + 2z = 7, \\qquad 2x + 4y + \\alpha z = \\beta.$$\nIf $(\\alpha_1, \\beta_1)$ and $(\\alpha_2, \\beta_2)$ are the two distinct ordered pairs of real numbers for which this system has infinitely many solutions, then $\\alpha_1 + \\alpha_2 + \\beta_1 + \\beta_2$ equals:",
+      "options": {
+        "A": "$14$",
+        "B": "$13$",
+        "C": "$16$",
+        "D": "$19$"
+      },
+      "correct_answer": "C",
+      "solution": "The coefficient determinant is $\\Delta = \\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & \\alpha & 2 \\\\ 2 & 4 & \\alpha \\end{vmatrix} = 1(\\alpha^2 - 8) - 1(\\alpha - 4) + 1(4 - 2\\alpha) = \\alpha^2 - 3\\alpha = \\alpha(\\alpha - 3)$. Thus $\\Delta = 0 \\iff \\alpha = 0$ or $\\alpha = 3$. Case 1 ($\\alpha = 3$): the equations are $R_1: x+y+z=4$, $R_2: x+3y+2z=7$, $R_3: 2x+4y+3z=\\beta$. Since $R_1 + R_2 = (2, 4, 3)$ matches the left side of $R_3$, infinitely many solutions occur iff $\\beta = 4 + 7 = 11$, giving $(3, 11)$. Case 2 ($\\alpha = 0$): $R_1: x+y+z=4$, $R_2: x+2z=7$, $R_3: 2x+4y=\\beta$. Eliminating $z$ via $2R_1 - R_2$ gives $x + 2y = 1$, and doubling gives $2x + 4y = 2$. Hence infinitely many solutions occur iff $\\beta = 2$, giving $(0, 2)$. Therefore $\\alpha_1 + \\alpha_2 + \\beta_1 + \\beta_2 = 0 + 3 + 2 + 11 = 16$.",
+      "confidence_pct": 74
+    },
+    {
+      "q_no": 7,
+      "type": "mcq",
+      "nta_unit": "Limit, Continuity and Differentiability",
+      "chapter": "limits-continuity-and-differentiability",
+      "topic": "limits-maclaurin-parameters",
+      "archetype": "Multi-parameter 0/0 trigonometric-logarithmic limit solved via Maclaurin expansion through x^3",
+      "rotation_watch": "1^inf indeterminate limits via exp(lim g*(f-1)), or limits involving inverse trig / definite integral upper limits (L'Hopital + Leibniz)",
+      "nta_trap": "Sign error on b = -4 (giving a + b + c = 2 instead of a - b + c = 10), or dropping the factor 1/2 in 1 - cos x ~ x^2/2 (halving all parameters to give 5).",
+      "difficulty": "Moderate",
+      "target_time_sec": 130,
+      "question_text": "If $a, b, c \\in \\mathbb{R}$ are such that\n$$\\lim_{x \\to 0} \\frac{a\\ln(1 + x) + b\\sin x + cx^2}{x(1 - \\cos x)} = 4,$$\nthen the value of $a - b + c$ is:",
+      "options": {
+        "A": "$5$",
+        "B": "$10$",
+        "C": "$2$",
+        "D": "$6$"
+      },
+      "correct_answer": "B",
+      "solution": "Expand numerator and denominator using Maclaurin series around $x = 0$: $\\ln(1+x) = x - \\frac{x^2}{2} + \\frac{x^3}{3} + O(x^4)$, $\\sin x = x - \\frac{x^3}{6} + O(x^5)$, and $1 - \\cos x = \\frac{x^2}{2} + O(x^4)$. Thus the denominator is $\\frac{x^3}{2} + O(x^5)$, while the numerator is $(a + b)x + \\left(-\\frac{a}{2} + c\\right)x^2 + \\left(\\frac{a}{3} - \\frac{b}{6}\\right)x^3 + O(x^4)$. For the limit to exist and be finite, coefficients of $x$ and $x^2$ must vanish: $a + b = 0 \\implies b = -a$, and $-\\frac{a}{2} + c = 0 \\implies c = \\frac{a}{2}$. Equating the $x^3$ ratio to $4$: $\\frac{a/3 - b/6}{1/2} = 4 \\implies \\frac{a}{3} + \\frac{a}{6} = 2 \\implies \\frac{a}{2} = 2 \\implies a = 4$. Hence $b = -4$ and $c = 2$, so $a - b + c = 4 - (-4) + 2 = 10$.",
+      "confidence_pct": 62
+    },
+    {
+      "q_no": 8,
+      "type": "mcq",
+      "nta_unit": "Limit, Continuity and Differentiability",
+      "chapter": "limits-continuity-and-differentiability",
+      "topic": "differentiability-of-modulus-functions",
+      "archetype": "Counting and summing points of non-differentiability of a modulus expression with a smoothing factor and cos|x|",
+      "rotation_watch": "AOD local maxima/minima & monotonicity count, or derivative of simplified arctan((ax+b)/(c+dx)) (hit in Apr 2026)",
+      "nta_trap": "Failing to notice that (x - 2) smooths |x - 2| at x = 2 (giving m = 4, S = 5), or falsely flagging x = 0 as non-differentiable because of cos|x| (giving m = 4, S = 3).",
+      "difficulty": "Easy-Moderate",
+      "target_time_sec": 115,
+      "question_text": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by\n$$f(x) = (x - 2)\\bigl|x^2 - 5x + 6\\bigr| + \\bigl|x^2 - 1\\bigr| + \\cos|x|.$$\nIf $m$ is the number of points in $\\mathbb{R}$ where $f$ is not differentiable, and $S$ is the sum of all such points, then the ordered pair $(m, S)$ is:",
+      "options": {
+        "A": "$(4, 5)$",
+        "B": "$(4, 3)$",
+        "C": "$(5, 5)$",
+        "D": "$(3, 3)$"
+      },
+      "correct_answer": "D",
+      "solution": "Factor the terms: $f(x) = (x - 2)|x - 2|\\,|x - 3| + |x - 1|\\,|x + 1| + \\cos x$, since $\\cos$ is even so $\\cos|x| = \\cos x$ is differentiable everywhere (including $x = 0$). The only candidate corners are $x \\in \\{-1, 1, 2, 3\\}$. At $x = -1$: $|x + 1|$ multiplies $|x - 1| = 2 \\ne 0$ (all other terms are smooth at $-1$), so $RHD - LHD = 4 \\ne 0$ (not differentiable). At $x = 1$: similarly $RHD - LHD = 4 \\ne 0$ (not differentiable). At $x = 2$: near $x = 2$, $|x - 3| = 3 - x$ is smooth, and the function $h(x) = (x - 2)|x - 2|$ satisfies $h'(2^+) = h'(2^-) = 0$, so $(x-2)|x-2|(3-x)$ is differentiable at $x = 2$! At $x = 3$: $(x - 2)|x - 2| = 1 \\ne 0$ multiplies $|x - 3|$, giving $RHD - LHD = 2 \\ne 0$ (not differentiable). Thus the non-differentiable set is $\\{-1, 1, 3\\}$, giving $m = 3$ and $S = -1 + 1 + 3 = 3$.",
+      "confidence_pct": 68
+    },
+    {
+      "q_no": 9,
+      "type": "mcq",
+      "nta_unit": "Integral Calculus",
+      "chapter": "definite-integration",
+      "topic": "properties-of-definite-integration",
+      "archetype": "King's property on [0, pi] eliminating x followed by dual sec^2 x and u = cos x substitutions",
+      "rotation_watch": "Leibniz differentiation of variable-limit integral equations, or definite integration involving Greatest Integer Function [x]",
+      "nta_trap": "Forgetting the factor of 2 when halving [0, pi] to [0, pi/2] (doubles answer), or dropping 1/sqrt(2) from int du/(2 + u^2) (gives pi^2*(1 + 1/2)/4).",
+      "difficulty": "Moderate",
+      "target_time_sec": 145,
+      "question_text": "The value of the definite integral\n$$I = \\int_0^{\\pi} \\frac{x(1 + \\sin x)}{1 + \\cos^2 x}\\,dx$$\nis equal to:",
+      "options": {
+        "A": "$\\dfrac{\\pi^2}{4}\\bigl(\\sqrt{2} + 1\\bigr)$",
+        "B": "$\\dfrac{\\pi^2}{2}\\bigl(\\sqrt{2} + 1\\bigr)$",
+        "C": "$\\dfrac{\\pi^2}{4}\\bigl(\\sqrt{2} - 1\\bigr)$",
+        "D": "$\\dfrac{\\pi^2}{8}\\bigl(2 + \\sqrt{2}\\bigr)$"
+      },
+      "correct_answer": "A",
+      "solution": "Applying King's property $x \\mapsto \\pi - x$ leaves $\\sin x$ and $\\cos^2 x$ invariant, so $I = \\int_0^\\pi \\frac{(\\pi - x)(1 + \\sin x)}{1 + \\cos^2 x}\\,dx$. Adding both forms yields $2I = \\pi \\int_0^\\pi \\frac{1 + \\sin x}{1 + \\cos^2 x}\\,dx$. Since the integrand satisfies $g(\\pi - x) = g(x)$, we halve the interval: $I = \\pi \\int_0^{\\pi/2} \\frac{1 + \\sin x}{1 + \\cos^2 x}\\,dx = \\pi(J_1 + J_2)$. For $J_1 = \\int_0^{\\pi/2} \\frac{dx}{1 + \\cos^2 x}$, divide top and bottom by $\\cos^2 x$ and let $t = \\tan x$: $J_1 = \\int_0^{\\infty} \\frac{dt}{2 + t^2} = \\frac{1}{\\sqrt{2}} \\cdot \\frac{\\pi}{2} = \\frac{\\pi}{2\\sqrt{2}} = \\frac{\\pi\\sqrt{2}}{4}$. For $J_2 = \\int_0^{\\pi/2} \\frac{\\sin x}{1 + \\cos^2 x}\\,dx$, let $u = \\cos x$: $J_2 = \\int_0^1 \\frac{du}{1 + u^2} = \\frac{\\pi}{4}$. Therefore $I = \\pi\\left(\\frac{\\pi\\sqrt{2}}{4} + \\frac{\\pi}{4}\\right) = \\frac{\\pi^2}{4}(\\sqrt{2} + 1)$.",
+      "confidence_pct": 74
+    },
+    {
+      "q_no": 10,
+      "type": "mcq",
+      "nta_unit": "Integral Calculus",
+      "chapter": "indefinite-integrals",
+      "topic": "algebraic-substitution-pull-out-power",
+      "archetype": "Pulling out the highest power of x from a cubed quartic denominator to create an exact d(u)/u^3 substitution with boundary condition I(0)=0",
+      "rotation_watch": "Definite integration with Greatest Integer Function [x] or fractional part {x}, or e^x(f(x) + f'(x)) indefinite forms",
+      "nta_trap": "Sign or coefficient slip getting 1/(2 u^2) or 1/(8 u^2) instead of 1/(4 u^2) (yielding 1/32 or 1/128), or ignoring the negative sign from d(x^{-2}) and d(x^{-4}).",
+      "difficulty": "Moderate",
+      "target_time_sec": 150,
+      "question_text": "Let $I(x) = \\displaystyle\\int \\frac{x^9 + 4x^7}{(x^4 + x^2 + 2)^3}\\,dx$ satisfy $I(0) = 0$. Then $I(1)$ equals:",
+      "options": {
+        "A": "$\\dfrac{1}{32}$",
+        "B": "$-\\dfrac{1}{64}$",
+        "C": "$\\dfrac{1}{64}$",
+        "D": "$\\dfrac{1}{128}$"
+      },
+      "correct_answer": "C",
+      "solution": "Factor $x^4$ out of the cubed denominator, extracting $x^{12}$: $I(x) = \\int \\frac{x^9 + 4x^7}{x^{12}(1 + x^{-2} + 2x^{-4})^3}\\,dx = \\int \\frac{x^{-3} + 4x^{-5}}{(1 + x^{-2} + 2x^{-4})^3}\\,dx$. Substitute $u = 1 + x^{-2} + 2x^{-4}$, so $du = (-2x^{-3} - 8x^{-5})\\,dx = -2(x^{-3} + 4x^{-5})\\,dx$. Thus $I(x) = -\\frac{1}{2}\\int u^{-3}\\,du = \\frac{1}{4u^2} + C = \\frac{x^8}{4(x^4 + x^2 + 2)^2} + C$. (Notice this antiderivative extends smoothly across $x = 0$.) Applying $I(0) = 0$ gives $0 + C = 0 \\implies C = 0$. Therefore $I(1) = \\frac{1}{4(1 + 1 + 2)^2} = \\frac{1}{4 \\cdot 16} = \\frac{1}{64}$.",
+      "confidence_pct": 54
+    },
+    {
+      "q_no": 11,
+      "type": "mcq",
+      "nta_unit": "Differential Equations",
+      "chapter": "differential-equations",
+      "topic": "linear-differential-equations",
+      "archetype": "First-order linear ODE in x: dx/dy + P(y)x = Q(y) with logarithmic integrating factor",
+      "rotation_watch": "Standard dy/dx + P(x)y = Q(x) with trig/exponential IF, or homogeneous ODE substituting y = vx",
+      "nta_trap": "Attempting to solve as dy/dx instead of flipping to dx/dy, or writing IF = y instead of ln y.",
+      "difficulty": "Easy-Moderate",
+      "target_time_sec": 120,
+      "question_text": "If $x = x(y)$ ($y > 1$) is the solution curve of the differential equation\n$$(y\\ln y)\\,dx + (x - 2\\ln y)\\,dy = 0$$\npassing through the point $(2, e)$, then the value of $x(e^2)$ is:",
+      "options": {
+        "A": "$\\dfrac{3}{2}$",
+        "B": "$\\dfrac{5}{2}$",
+        "C": "$3$",
+        "D": "$\\dfrac{7}{2}$"
+      },
+      "correct_answer": "B",
+      "solution": "Divide by $(y\\ln y)\\,dy$ to obtain a linear ODE in $x$ as a function of $y$: $\\frac{dx}{dy} + \\frac{1}{y\\ln y}\\,x = \\frac{2}{y}$. The integrating factor is $\\mathrm{IF} = \\exp\\!\\left(\\int \\frac{dy}{y\\ln y}\\right) = e^{\\ln(\\ln y)} = \\ln y$ (valid since $y > 1 \\implies \\ln y > 0$). Multiplying through yields $\\frac{d}{dy}(x\\ln y) = \\frac{2\\ln y}{y}$. Integrating both sides gives $x\\ln y = (\\ln y)^2 + C$. Substituting $(x, y) = (2, e)$ gives $2(1) = 1^2 + C \\implies C = 1$. Hence $x(y) = \\ln y + \\frac{1}{\\ln y}$, and at $y = e^2$ we obtain $x(e^2) = 2 + \\frac{1}{2} = \\frac{5}{2}$.",
+      "confidence_pct": 70
+    },
+    {
+      "q_no": 12,
+      "type": "mcq",
+      "nta_unit": "Co-ordinate Geometry",
+      "chapter": "straight-lines-and-pair-of-straight-lines",
+      "topic": "triangle-altitudes-and-circumcentre",
+      "archetype": "Finding the circumcentre of a triangle from one vertex and two altitudes (permanent Straight Lines blindspot fix)",
+      "rotation_watch": "Obtuse/acute angle-bisector intersection, or triangle midpoints to incentre / centroid to circumcentre (all 3 hit in Apr 2026!)",
+      "nta_trap": "Confusing the intersection of the two altitudes (orthocentre H = (4, 2), giving alpha+2beta = 8) with the circumcentre O = (-3, 4), or sign flip (3, -4) giving -5.",
+      "difficulty": "Moderate",
+      "target_time_sec": 150,
+      "question_text": "A triangle $ABC$ has vertex $A(1, 1)$, and the equations of two of its altitudes are $x + y = 6$ and $x - 2y = 0$. If $(\\alpha, \\beta)$ is the circumcentre of $\\triangle ABC$, then $\\alpha + 2\\beta$ is equal to:",
+      "options": {
+        "A": "$8$",
+        "B": "$-5$",
+        "C": "$\\dfrac{15}{2}$",
+        "D": "$5$"
+      },
+      "correct_answer": "D",
+      "solution": "Check that $A(1, 1)$ lies on neither altitude ($1+1 \\ne 6$, $1-2 \\ne 0$), so they are the altitudes from $B$ and $C$. Label altitude from $B$ as $x + y = 6$ (slope $-1$) and altitude from $C$ as $x - 2y = 0$ (slope $\\frac{1}{2}$). Side $AC$ passes through $A(1,1)$ perpendicular to $x + y = 6$, so its slope is $+1$: $AC$ is $y = x$. Intersecting with $x - 2y = 0$ gives $C(0, 0)$. Side $AB$ passes through $A(1,1)$ perpendicular to $x - 2y = 0$, so its slope is $-2$: $AB$ is $2x + y = 3$. Intersecting with $x + y = 6$ gives $x = -3, y = 9$, so $B(-3, 9)$. For the circumcentre $O(\\alpha, \\beta)$, equating $OA^2 = OC^2$ gives $(\\alpha - 1)^2 + (\\beta - 1)^2 = \\alpha^2 + \\beta^2 \\implies \\alpha + \\beta = 1$. Equating $OB^2 = OC^2$ gives $(\\alpha + 3)^2 + (\\beta - 9)^2 = \\alpha^2 + \\beta^2 \\implies -\\alpha + 3\\beta = 15$. Adding gives $4\\beta = 16 \\implies \\beta = 4$, and $\\alpha = -3$. Thus $O = (-3, 4)$ (with $OA = OB = OC = 5$) and $\\alpha + 2\\beta = -3 + 8 = 5$.",
+      "confidence_pct": 62
+    },
+    {
+      "q_no": 13,
+      "type": "mcq",
+      "nta_unit": "Co-ordinate Geometry",
+      "chapter": "circle",
+      "topic": "reflection-and-common-chord-of-circles",
+      "archetype": "Image of a circle in a line, intersecting circles, common chord length, and area of the centre-intersection rhombus",
+      "rotation_watch": "Orthogonal circles (2g1g2 + 2f1f2 = c1 + c2) and common chord, or shortest/longest distance from an external point to a circle",
+      "nta_trap": "Computing the common chord length 2*sqrt(7) instead of the rhombus area, forgetting the factor of 1/2 in diagonal area (giving 4*sqrt(14)), or miscomputing the reflected centre as (2, 3) instead of (3, 4).",
+      "difficulty": "Moderate",
+      "target_time_sec": 130,
+      "question_text": "Let $C_1$ be the circle $x^2 + y^2 - 2x - 4y - 4 = 0$ with centre $O_1$, and let $C_2$ be the image of $C_1$ in the line $x + y = 5$ with centre $O_2$. If $C_1$ and $C_2$ intersect at the points $A$ and $B$, then the area of the quadrilateral $O_1 A O_2 B$ is:",
+      "options": {
+        "A": "$2\\sqrt{14}$",
+        "B": "$4\\sqrt{14}$",
+        "C": "$2\\sqrt{7}$",
+        "D": "$\\sqrt{14}$"
+      },
+      "correct_answer": "A",
+      "solution": "For $C_1$, the centre is $O_1(1, 2)$ and radius is $r = \\sqrt{1^2 + 2^2 - (-4)} = 3$. Its reflection $O_2(h, k)$ across $x + y - 5 = 0$ satisfies $\\frac{h - 1}{1} = \\frac{k - 2}{1} = -2\\cdot\\frac{1 + 2 - 5}{1^2 + 1^2} = 2$, so $O_2 = (3, 4)$ and $C_2$ also has radius $r = 3$. The distance between centres is $d = O_1 O_2 = \\sqrt{(3-1)^2 + (4-2)^2} = 2\\sqrt{2} < 2r$. Since the line of symmetry $x + y = 5$ is the perpendicular bisector of $O_1 O_2$, the common chord $AB$ lies on it and satisfies $\\frac{AB}{2} = \\sqrt{r^2 - (d/2)^2} = \\sqrt{9 - 2} = \\sqrt{7}$, so $AB = 2\\sqrt{7}$. As $O_1 A O_2 B$ is a rhombus with perpendicular diagonals $O_1 O_2$ and $AB$, its area is $\\frac{1}{2} \\cdot O_1 O_2 \\cdot AB = \\frac{1}{2}(2\\sqrt{2})(2\\sqrt{7}) = 2\\sqrt{14}$.",
+      "confidence_pct": 60
+    },
+    {
+      "q_no": 14,
+      "type": "mcq",
+      "nta_unit": "Co-ordinate Geometry",
+      "chapter": "parabola",
+      "topic": "focal-chord-and-triangle-area",
+      "archetype": "Relating focal chord length of y^2 = 4ax directly to the area of triangle OPQ with the vertex (tangent-free syllabus-pure)",
+      "rotation_watch": "Shortest distance from vertex/point to parabola, or harmonic mean of focal chord segments 1/SP + 1/SQ = 1/a and latus rectum",
+      "nta_trap": "Omitting the 1/2 factor in triangle area (gives 160), confusing the area with the focal chord length PQ = 100, or halving a^2|t1 - t2| instead of cancelling the 2 from 2a (gives 40).",
+      "difficulty": "Moderate",
+      "target_time_sec": 125,
+      "question_text": "Let $P$ and $Q$ be the endpoints of a focal chord of the parabola $y^2 = 16x$ such that the length of $PQ$ is $100$. If $O$ is the vertex of the parabola, then the area of $\\triangle OPQ$ is:",
+      "options": {
+        "A": "$40$",
+        "B": "$160$",
+        "C": "$80$",
+        "D": "$100$"
+      },
+      "correct_answer": "C",
+      "solution": "Comparing $y^2 = 16x$ with $y^2 = 4ax$ gives $a = 4$. Write $P(at_1^2, 2at_1)$ and $Q(at_2^2, 2at_2)$. Because $PQ$ is a focal chord, $t_1 t_2 = -1$. Its length is $PQ = a(t_1 - t_2)^2$: indeed, $(x_1 - x_2)^2 + (y_1 - y_2)^2 = a^2(t_1 - t_2)^2[(t_1 + t_2)^2 + 4] = a^2(t_1 - t_2)^2[(t_1 - t_2)^2 + 4t_1 t_2 + 4] = a^2(t_1 - t_2)^4$, so $PQ = a(t_1 - t_2)^2 = 4(t_1 - t_2)^2$. Setting $4(t_1 - t_2)^2 = 100$ gives $(t_1 - t_2)^2 = 25 \\implies |t_1 - t_2| = 5$. Now $\\operatorname{Area}(\\triangle OPQ) = \\frac{1}{2}|x_1 y_2 - x_2 y_1| = \\frac{1}{2}|a t_1^2(2a t_2) - a t_2^2(2a t_1)| = a^2 |t_1 t_2|\\,|t_1 - t_2| = 4^2 \\cdot 1 \\cdot 5 = 80$.",
+      "confidence_pct": 56
+    },
+    {
+      "q_no": 15,
+      "type": "mcq",
+      "nta_unit": "Co-ordinate Geometry",
+      "chapter": "ellipse-and-hyperbola",
+      "topic": "confocal-conics-and-midpoint-chord",
+      "archetype": "Confocal ellipse and hyperbola plus T = S_1 midpoint chord of the hyperbola (fixes Round 2 hyperbola zero-slot miss!)",
+      "rotation_watch": "Rectangular hyperbola xy = c^2 chord-midpoint triangle area (hit in Apr 2026!), or eccentricity relation 1/e_E^2 + 1/e_H^2 = 1 for confocal orthogonal conics",
+      "nta_trap": "Using b^2 = a^2 - c^2 instead of c^2 - a^2 for the hyperbola, forgetting the factor of 2 in latus rectum L_H = 2b^2/a (gives 6 + 6 = 12), or missing the sign in T = S_1 for the hyperbola.",
+      "difficulty": "Moderate",
+      "target_time_sec": 145,
+      "question_text": "An ellipse $E : \\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$ and a hyperbola $H : \\dfrac{x^2}{a^2} - \\dfrac{y^2}{b^2} = 1$ ($a, b > 0$) are confocal, and the eccentricity of $H$ is $2$. Let $L_H$ be the length of the latus rectum of $H$, and let $\\Delta$ be the area of the triangle formed with the coordinate axes by the chord of $H$ whose midpoint is $(3, 3)$. Then $L_H + \\Delta$ equals:",
+      "options": {
+        "A": "$12$",
+        "B": "$24$",
+        "C": "$15$",
+        "D": "$18$"
+      },
+      "correct_answer": "D",
+      "solution": "For ellipse $E$, $c = \\sqrt{25 - 9} = 4$, so the shared foci are $(\\pm 4, 0)$. For hyperbola $H$ with $e_H = 2$, we have $a e_H = c = 4 \\implies a = 2$, and $b^2 = c^2 - a^2 = 16 - 4 = 12$. Hence $H : \\frac{x^2}{4} - \\frac{y^2}{12} = 1$, and its latus rectum is $L_H = \\frac{2b^2}{a} = \\frac{24}{2} = 12$. Using $T = S_1$ for the chord bisected at $(3, 3)$: $\\frac{3x}{4} - \\frac{3y}{12} = \\frac{9}{4} - \\frac{9}{12} \\implies \\frac{3x - y}{4} = \\frac{3}{2} \\implies 3x - y = 6$. (Sanity check: intersecting $y = 3x - 6$ with $3x^2 - y^2 = 12$ yields $x^2 - 6x + 8 = 0$, giving real distinct endpoints $(2, 0)$ and $(4, 6)$ on the right branch whose midpoint is $(3, 3)$.) The chord intercepts the axes at $(2, 0)$ and $(0, -6)$, so $\\Delta = \\frac{1}{2}|2 \\cdot (-6)| = 6$. Therefore $L_H + \\Delta = 12 + 6 = 18$.",
+      "confidence_pct": 52
+    },
+    {
+      "q_no": 16,
+      "type": "mcq",
+      "nta_unit": "Three Dimensional Geometry",
+      "chapter": "3d-geometry",
+      "topic": "shortest-distance-between-skew-lines",
+      "archetype": "Shortest distance between two skew lines in 3D with parameter lambda recovered via absolute value (strictly planes-free!)",
+      "rotation_watch": "Foot & image of perpendicular from a point to a line in 3D, reflection of a line across a point/line, or angle/coplanarity of two lines",
+      "nta_trap": "Dropping the absolute value bars |1 - 2*lambda| = 9 to retain only lambda = -4 (or only 5), or using the wrong cross product magnitude |b1 x b2|.",
+      "difficulty": "Easy-Moderate",
+      "target_time_sec": 120,
+      "question_text": "If the shortest distance between the skew lines\n$$L_1 : \\frac{x - \\lambda}{1} = \\frac{y - 1}{2} = \\frac{z + 1}{0} \\qquad \\text{and} \\qquad L_2 : \\frac{x - 3}{1} = \\frac{y - 2}{0} = \\frac{z - 1}{1}$$\nis $3$, then the sum of all real values of $\\lambda$ is:",
+      "options": {
+        "A": "$-4$",
+        "B": "$1$",
+        "C": "$5$",
+        "D": "$-1$"
+      },
+      "correct_answer": "B",
+      "solution": "Read off anchor points $\\vec{a}_1 = (\\lambda, 1, -1)$, $\\vec{a}_2 = (3, 2, 1)$ and direction vectors $\\vec{b}_1 = (1, 2, 0)$, $\\vec{b}_2 = (1, 0, 1)$. Then $\\vec{a}_2 - \\vec{a}_1 = (3 - \\lambda, 1, 2)$ and $\\vec{b}_1 \\times \\vec{b}_2 = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 1 & 2 & 0 \\\\ 1 & 0 & 1 \\end{vmatrix} = (2, -1, -2)$, which has magnitude $\\sqrt{4 + 1 + 4} = 3$. Therefore the shortest distance is $\\mathrm{SD} = \\frac{|(\\vec{a}_2 - \\vec{a}_1)\\cdot(\\vec{b}_1 \\times \\vec{b}_2)|}{|\\vec{b}_1 \\times \\vec{b}_2|} = \\frac{|2(3 - \\lambda) - 1 - 4|}{3} = \\frac{|1 - 2\\lambda|}{3}$. Setting $\\frac{|1 - 2\\lambda|}{3} = 3$ gives $|1 - 2\\lambda| = 9$, so $1 - 2\\lambda = 9 \\implies \\lambda = -4$ or $1 - 2\\lambda = -9 \\implies \\lambda = 5$. The sum of all real values of $\\lambda$ is $-4 + 5 = 1$.",
+      "confidence_pct": 78
+    },
+    {
+      "q_no": 17,
+      "type": "mcq",
+      "nta_unit": "Vector Algebra",
+      "chapter": "vector-algebra",
+      "topic": "dot-cross-product-and-linear-combination",
+      "archetype": "Constructing a vector in span(a, b) using orthogonality, cross-product magnitude, and dot-product sign (strictly zero STP/VTP)",
+      "rotation_watch": "Lagrange's identity |a x b|^2 + (a.b)^2 = |a|^2|b|^2, scalar/vector projection of a vector on another, or area of parallelogram/triangle",
+      "nta_trap": "Choosing the wrong sign lambda = +1 instead of lambda = -1 by ignoring c.b > 0 (gives |-c + 2b|^2 = 18 instead of 66), or forgetting to square |c + 2b|.",
+      "difficulty": "Moderate",
+      "target_time_sec": 140,
+      "question_text": "Let $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$ and $\\vec{b} = 2\\hat{i} - \\hat{j} + 2\\hat{k}$. Suppose a vector $\\vec{c}$ is coplanar with $\\vec{a}$ and $\\vec{b}$, satisfies $\\vec{c} \\perp \\vec{a}$, $|\\vec{a} \\times \\vec{c}| = 3\\sqrt{2}$, and $\\vec{c} \\cdot \\vec{b} > 0$. Then $|\\vec{c} + 2\\vec{b}|^2$ equals:",
+      "options": {
+        "A": "$18$",
+        "B": "$42$",
+        "C": "$66$",
+        "D": "$54$"
+      },
+      "correct_answer": "C",
+      "solution": "Since $\\vec{c}$ lies in the plane of $\\vec{a}$ and $\\vec{b}$, write $\\vec{c} = \\lambda\\vec{a} + \\mu\\vec{b}$. Compute $\\vec{a}\\cdot\\vec{a} = 3$, $\\vec{b}\\cdot\\vec{b} = 9$, and $\\vec{a}\\cdot\\vec{b} = 2 - 1 + 2 = 3$. The condition $\\vec{c}\\cdot\\vec{a} = 0$ gives $3\\lambda + 3\\mu = 0 \\implies \\mu = -\\lambda$, so $\\vec{c} = \\lambda(\\vec{a} - \\vec{b}) = \\lambda(-\\hat{i} + 2\\hat{j} - \\hat{k})$. Thus $|\\vec{c}| = \\sqrt{6}|\\lambda|$. Since $\\vec{c} \\perp \\vec{a}$, we have $|\\vec{a} \\times \\vec{c}| = |\\vec{a}|\\,|\\vec{c}| = \\sqrt{3}\\cdot\\sqrt{6}|\\lambda| = 3\\sqrt{2}|\\lambda| = 3\\sqrt{2} \\implies |\\lambda| = 1$. Now $\\vec{c}\\cdot\\vec{b} = \\lambda(-2 - 2 - 2) = -6\\lambda > 0 \\implies \\lambda = -1$, so $\\vec{c} = \\hat{i} - 2\\hat{j} + \\hat{k}$. Finally, $\\vec{c} + 2\\vec{b} = (1 + 4)\\hat{i} + (-2 - 2)\\hat{j} + (1 + 4)\\hat{k} = 5\\hat{i} - 4\\hat{j} + 5\\hat{k}$, giving $|\\vec{c} + 2\\vec{b}|^2 = 25 + 16 + 25 = 66$.",
+      "confidence_pct": 66
+    },
+    {
+      "q_no": 18,
+      "type": "mcq",
+      "nta_unit": "Statistics and Probability",
+      "chapter": "probability",
+      "topic": "bayes-theorem",
+      "archetype": "Unequal-prior Bayes' theorem (die-selected bags, two balls drawn without replacement)",
+      "rotation_watch": "Conditional probability / independence of 3 events, total probability law, or tree-based diagnostic test problem (no Bernoulli/Binomial dist!)",
+      "nta_trap": "Computing with replacement (gives 8/23), counting 1 as a prime number on the die (gives 6/13), or ignoring the die priors and averaging uniformly (gives 3/5).",
+      "difficulty": "Easy-Moderate",
+      "target_time_sec": 125,
+      "question_text": "Three bags contain coloured balls as follows: Bag $A$ has $2$ red and $3$ blue balls, Bag $B$ has $3$ red and $2$ blue balls, and Bag $C$ has $4$ red and $1$ blue ball. A fair six-sided die is rolled: if a prime number appears, Bag $A$ is selected; if $1$ or $4$ appears, Bag $B$ is selected; if $6$ appears, Bag $C$ is selected. Two balls are then drawn simultaneously (without replacement) from the selected bag and both are found to be red. The probability that Bag $C$ was selected is:",
+      "options": {
+        "A": "$\\dfrac{2}{5}$",
+        "B": "$\\dfrac{8}{23}$",
+        "C": "$\\dfrac{6}{13}$",
+        "D": "$\\dfrac{3}{5}$"
+      },
+      "correct_answer": "A",
+      "solution": "The primes on a die are $\\{2, 3, 5\\}$, so the prior probabilities are $P(A) = \\frac{3}{6} = \\frac{1}{2}$, $P(B) = \\frac{2}{6} = \\frac{1}{3}$, and $P(C) = \\frac{1}{6}$. For drawing two red balls without replacement: $P(RR \\mid A) = \\frac{\\binom{2}{2}}{\\binom{5}{2}} = \\frac{1}{10}$, $P(RR \\mid B) = \\frac{\\binom{3}{2}}{\\binom{5}{2}} = \\frac{3}{10}$, and $P(RR \\mid C) = \\frac{\\binom{4}{2}}{\\binom{5}{2}} = \\frac{6}{10}$. By Bayes' theorem, $P(C \\mid RR) = \\frac{P(C)P(RR \\mid C)}{P(A)P(RR \\mid A) + P(B)P(RR \\mid B) + P(C)P(RR \\mid C)} = \\frac{\\frac{1}{6}\\cdot\\frac{6}{10}}{\\frac{1}{2}\\cdot\\frac{1}{10} + \\frac{1}{3}\\cdot\\frac{3}{10} + \\frac{1}{6}\\cdot\\frac{6}{10}} = \\frac{1}{\\frac{1}{2} + 1 + 1} = \\frac{1}{5/2} = \\frac{2}{5}$.",
+      "confidence_pct": 72
+    },
+    {
+      "q_no": 19,
+      "type": "mcq",
+      "nta_unit": "Trigonometry",
+      "chapter": "trigonometric-functions-and-equations",
+      "topic": "trigonometric-equations-root-count",
+      "archetype": "Sum-to-product factoring of a trig equation counting all roots in [0, 2pi] (CRITICAL Round 2 blindspot fix!)",
+      "rotation_watch": "Inverse Trigonometric Functions principal-value sum & range (sin^{-1}(sin x) + cos^{-1}(cos x)), telescoping sin/cos/tan ratios, or range of cos^8 x - sin^8 x",
+      "nta_trap": "Dividing both sides by (2cos 2x + 1) and dropping 4 solutions (gives 6 instead of 10), stopping 3x at 3pi instead of 6pi (gives 7), or double-counting endpoints.",
+      "difficulty": "Moderate",
+      "target_time_sec": 135,
+      "question_text": "The number of solutions of the trigonometric equation\n$$\\sin x + \\sin 3x + \\sin 5x = \\cos x + \\cos 3x + \\cos 5x$$\nin the interval $[0, 2\\pi]$ is:",
+      "options": {
+        "A": "$6$",
+        "B": "$8$",
+        "C": "$12$",
+        "D": "$10$"
+      },
+      "correct_answer": "D",
+      "solution": "Pair the first and last terms using sum-to-product identities: $(\\sin 5x + \\sin x) + \\sin 3x = 2\\sin 3x\\cos 2x + \\sin 3x = \\sin 3x(2\\cos 2x + 1)$, and similarly the right side becomes $\\cos 3x(2\\cos 2x + 1)$. Rearranging yields $(2\\cos 2x + 1)(\\sin 3x - \\cos 3x) = 0$. Case 1: $\\cos 2x = -\\frac{1}{2}$ with $2x \\in [0, 4\\pi]$ gives $2x \\in \\left\\{\\frac{2\\pi}{3}, \\frac{4\\pi}{3}, \\frac{8\\pi}{3}, \\frac{10\\pi}{3}\\right\\}$, hence $x \\in \\left\\{\\frac{\\pi}{3}, \\frac{2\\pi}{3}, \\frac{4\\pi}{3}, \\frac{5\\pi}{3}\\right\\}$ ($4$ solutions). Case 2: $\\tan 3x = 1$ (valid since $\\cos 3x = 0$ fails $\\sin 3x = 0$) with $3x \\in [0, 6\\pi]$ gives $3x = k\\pi + \\frac{\\pi}{4}$ for $k = 0, 1, 2, 3, 4, 5$, yielding $x \\in \\left\\{\\frac{\\pi}{12}, \\frac{5\\pi}{12}, \\frac{3\\pi}{4}, \\frac{13\\pi}{12}, \\frac{17\\pi}{12}, \\frac{7\\pi}{4}\\right\\}$ ($6$ solutions). Check overlap: for Case 1 roots, $3x$ is an integer multiple of $\\pi$, so $\\tan 3x = 0 \\ne 1$. Thus all $4 + 6 = 10$ solutions are distinct.",
+      "confidence_pct": 66
+    },
+    {
+      "q_no": 20,
+      "type": "mcq",
+      "nta_unit": "Sequence and Series",
+      "chapter": "sequences-and-series",
+      "topic": "geometric-progression-and-agp-sum",
+      "archetype": "Positive GP term recovery with r > 1 filter followed by finite arithmetico-geometric sum",
+      "rotation_watch": "AP common-term intersection count, AM-GM minimum value inequalities, or sum of reciprocals of an AP/GP",
+      "nta_trap": "Sign/off-by-one error in S - 2S yielding 8*2^8 + 1 = 2049 or 7*2^8 - 1 = 1791, or picking r = 1/2 instead of r = 2.",
+      "difficulty": "Easy-Moderate",
+      "target_time_sec": 120,
+      "question_text": "Let $a_1, a_2, a_3, \\dots$ be a geometric progression of positive real numbers with common ratio $r > 1$. If $a_2 a_6 = 64$ and $a_3 + a_5 = 20$, then the sum $\\displaystyle\\sum_{k=1}^{8} k\\,a_k$ equals:",
+      "options": {
+        "A": "$1791$",
+        "B": "$1793$",
+        "C": "$2049$",
+        "D": "$1537$"
+      },
+      "correct_answer": "B",
+      "solution": "In any GP, $a_3 a_5 = a_2 a_6 = 64$. Combined with $a_3 + a_5 = 20$, the terms $a_3, a_5$ are the roots of $t^2 - 20t + 64 = 0 \\implies (t - 4)(t - 16) = 0$. Since $a_k > 0$ and $r > 1$, we must have $a_3 = 4$ and $a_5 = 16$, so $r^2 = \\frac{16}{4} = 4 \\implies r = 2$ and $a_1 = \\frac{4}{2^2} = 1$. Thus $a_k = 2^{k-1}$. Let $S = \\sum_{k=1}^8 k \\cdot 2^{k-1} = 1 + 2\\cdot 2 + 3\\cdot 2^2 + \\dots + 8\\cdot 2^7$. Then $2S = 1\\cdot 2 + 2\\cdot 2^2 + \\dots + 7\\cdot 2^7 + 8\\cdot 2^8$. Subtracting gives $-S = (1 + 2 + 2^2 + \\dots + 2^7) - 8\\cdot 2^8 = (2^8 - 1) - 8\\cdot 2^8 = -7\\cdot 2^8 - 1$, so $S = 7 \\cdot 256 + 1 = 1793$.",
+      "confidence_pct": 68
+    },
+    {
+      "q_no": 21,
+      "type": "integer",
+      "nta_unit": "Permutations and Combinations",
+      "chapter": "permutations-and-combinations",
+      "topic": "dictionary-rank-with-repetition",
+      "archetype": "Alphabetical dictionary rank of a 6-letter word with two repeated letter pairs (SERIES)",
+      "rotation_watch": "5- or 6-digit numbers with divisibility/threshold constraints without repetition, or restricted box distribution / derangement",
+      "nta_trap": "Forgetting to divide by 2! for remaining duplicate E's or S's, dividing by 2! twice after an E/S is already consumed in the prefix, or forgetting the final +1 for the word itself (giving 134).",
+      "difficulty": "Easy-Moderate",
+      "target_time_sec": 120,
+      "question_text": "All distinct $6$-letter words (with or without meaning) formed by rearranging the letters of the word $\\text{SERIES}$ are arranged in alphabetical (dictionary) order. The rank of the word $\\text{SERIES}$ in this list is ________.",
+      "options": null,
+      "correct_answer": "135",
+      "solution": "The letters in alphabetical order are $E, E, I, R, S, S$ (total words $= \\frac{6!}{2!\\,2!} = 180$). Count words strictly preceding $\\text{SERIES}$: (1) Starting with $E$: remaining $\\{E, I, R, S, S\\} \\implies \\frac{5!}{2!} = 60$. (2) Starting with $I$: remaining $\\{E, E, R, S, S\\} \\implies \\frac{5!}{2!\\,2!} = 30$. (3) Starting with $R$: remaining $\\{E, E, I, S, S\\} \\implies \\frac{5!}{2!\\,2!} = 30$. (4) Starting with $SEE$: remaining $\\{I, R, S\\} \\implies 3! = 6$. (5) Starting with $SEI$: remaining $\\{E, R, S\\} \\implies 3! = 6$. (6) Starting with $SERE$: remaining $\\{I, S\\} \\implies 2! = 2$. The very next word is $SERIES$. Total words before $SERIES = 60 + 30 + 30 + 6 + 6 + 2 = 134$, so the rank of $SERIES$ is $134 + 1 = 135$.",
+      "confidence_pct": 70
+    },
+    {
+      "q_no": 22,
+      "type": "integer",
+      "nta_unit": "Binomial Theorem and Its Simple Applications",
+      "chapter": "binomial-theorem",
+      "topic": "binomial-remainder-modulo-p-squared",
+      "archetype": "Symmetric binomial expansion (a - b)^n + (a + b)^n mod p^2 isolating the linear survival term",
+      "rotation_watch": "Term independent of x / coefficient of x^k in (ax^p + b/x^q)^n, or weighted binomial coefficient sum sum r*C(n,r)",
+      "nta_trap": "Falsely assuming 21 | 49 kills every term (giving 0), or forgetting the factor of 2 from summing both binomial expansions (giving 21 instead of 42).",
+      "difficulty": "Moderate",
+      "target_time_sec": 135,
+      "question_text": "The remainder when $19^{2027} + 23^{2027}$ is divided by $49$ is ________.",
+      "options": null,
+      "correct_answer": "42",
+      "solution": "Write $19 = 21 - 2$ and $23 = 21 + 2$. Expanding symmetrically by the Binomial Theorem (with $n = 2027$ odd), every odd power of $2$ cancels: $19^{2027} + 23^{2027} = 2\\sum_{k=0}^{1013} \\binom{2027}{2k} 21^{2027 - 2k} 2^{2k}$. Since $21 = 3 \\cdot 7$, every term with $21^2$ or higher is divisible by $49$. Only the last term ($k = 1013$, power $21^1$) survives modulo $49$: $19^{2027} + 23^{2027} \\equiv 2 \\cdot \\binom{2027}{2026} \\cdot 21 \\cdot 2^{2026} = 42 \\cdot 2027 \\cdot 2^{2026} \\pmod{49}$. Write $42 = 7 \\cdot 6$ and reduce $6 \\cdot 2027 \\cdot 2^{2026}$ modulo $7$: we have $2027 = 7(289) + 4 \\equiv 4 \\pmod 7$, and since $2^3 = 8 \\equiv 1 \\pmod 7$ with $2026 = 3(675) + 1$, we get $2^{2026} \\equiv 2 \\pmod 7$. Thus $6 \\cdot 2027 \\cdot 2^{2026} \\equiv 6 \\cdot 4 \\cdot 2 = 48 \\equiv 6 \\pmod 7$. Multiplying by $7$ yields $7 \\cdot 6 = 42 \\pmod{49}$.",
+      "confidence_pct": 66
+    },
+    {
+      "q_no": 23,
+      "type": "integer",
+      "nta_unit": "Statistics and Probability",
+      "chapter": "statistics",
+      "topic": "corrected-mean-and-variance",
+      "archetype": "Recomputing exact variance after correcting two misread observations",
+      "rotation_watch": "Combined variance of two datasets, or mean deviation about the mean/median",
+      "nta_trap": "Forgetting to subtract the NEW mean squared (17^2 = 289) instead of the old mean squared (15^2 = 225), or adjusting variance linearly instead of adjusting sum(x_i^2).",
+      "difficulty": "Easy-Moderate",
+      "target_time_sec": 100,
+      "question_text": "The mean and variance of $10$ observations were calculated as $15$ and $20$, respectively. On rechecking, it was found that two observations were wrongly recorded as $7$ and $13$ instead of their correct values $12$ and $28$. The correct variance of the $10$ observations is ________.",
+      "options": null,
+      "correct_answer": "27",
+      "solution": "From the incorrect data ($n = 10$, $\\bar{x}_{\\text{old}} = 15$, $\\sigma_{\\text{old}}^2 = 20$): $\\sum x_{\\text{old}} = 10 \\times 15 = 150$, and $\\sum x_{\\text{old}}^2 = n(\\sigma_{\\text{old}}^2 + \\bar{x}_{\\text{old}}^2) = 10(20 + 225) = 2450$. Replacing $(7, 13)$ with $(12, 28)$: $\\sum x_{\\text{new}} = 150 - (7 + 13) + (12 + 28) = 150 - 20 + 40 = 170$, so $\\bar{x}_{\\text{new}} = 17$. Similarly, $\\sum x_{\\text{new}}^2 = 2450 - (7^2 + 13^2) + (12^2 + 28^2) = 2450 - (49 + 169) + (144 + 784) = 2450 - 218 + 928 = 3160$. Hence the correct variance is $\\sigma_{\\text{new}}^2 = \\frac{3160}{10} - 17^2 = 316 - 289 = 27$.",
+      "confidence_pct": 72
+    },
+    {
+      "q_no": 24,
+      "type": "integer",
+      "nta_unit": "Sequence and Series",
+      "chapter": "sequences-and-series",
+      "topic": "telescoping-summation-series",
+      "archetype": "Sophie Germain degree-4 telescoping partial-fraction sum returning m + p in lowest terms",
+      "rotation_watch": "Telescoping factorial/product series sum 1/(a_k*a_{k+1}), or telescoping inverse-tangent sum sum tan^{-1}(1/(1+k+k^2))",
+      "nta_trap": "Failing to factor 4k^4 + 1 = (2k^2 - 2k + 1)(2k^2 + 2k + 1), or dropping the prefactor 1/4 from the partial fraction split.",
+      "difficulty": "Moderate-Hard",
+      "target_time_sec": 165,
+      "question_text": "If $\\displaystyle\\sum_{k=1}^{10} \\frac{k}{4k^4 + 1} = \\frac{m}{p}$, where $m$ and $p$ are positive integers with $\\gcd(m, p) = 1$, then the value of $m + p$ is ________.",
+      "options": null,
+      "correct_answer": "276",
+      "solution": "Factor the denominator via completing the square (Sophie Germain identity): $4k^4 + 1 = (2k^2 + 1)^2 - (2k)^2 = (2k^2 - 2k + 1)(2k^2 + 2k + 1)$. Let $f(k) = 2k^2 - 2k + 1$; observe that $f(k + 1) = 2(k + 1)^2 - 2(k + 1) + 1 = 2k^2 + 2k + 1$, and $f(k + 1) - f(k) = 4k$. Therefore $\\frac{k}{4k^4 + 1} = \\frac{1}{4}\\left(\\frac{1}{f(k)} - \\frac{1}{f(k + 1)}\\right)$. Summing from $k = 1$ to $10$ telescopes cleanly: $\\sum_{k=1}^{10} \\frac{k}{4k^4 + 1} = \\frac{1}{4}\\left(\\frac{1}{f(1)} - \\frac{1}{f(11)}\\right) = \\frac{1}{4}\\left(1 - \\frac{1}{2(11)^2 - 2(11) + 1}\\right) = \\frac{1}{4}\\left(1 - \\frac{1}{221}\\right) = \\frac{1}{4} \\cdot \\frac{220}{221} = \\frac{55}{221}$. Since $55 = 5 \\cdot 11$ and $221 = 13 \\cdot 17$, $\\gcd(55, 221) = 1$, so $m + p = 55 + 221 = 276$.",
+      "confidence_pct": 62
+    },
+    {
+      "q_no": 25,
+      "type": "integer",
+      "nta_unit": "Integral Calculus",
+      "chapter": "area-under-the-curves",
+      "topic": "area-bounded-between-two-curves",
+      "archetype": "Area enclosed between a symmetric W-shaped modulus parabola x^2 - 4|x| and an inverted parabola 6 - x^2",
+      "rotation_watch": "Area bounded by a circle and parabola, or region defined by max/min of linear and quadratic curves",
+      "nta_trap": "Forgetting to double the [0, 3] integral for even symmetry (gives 18 instead of 36), or integrating (6 - x^2) - (x^2 + 4x) instead of (6 - x^2) - (x^2 - 4x) on [0, 3].",
+      "difficulty": "Easy-Moderate",
+      "target_time_sec": 120,
+      "question_text": "The area (in square units) of the region\n$$\\bigl\\{(x, y) \\in \\mathbb{R}^2 : x^2 - 4|x| \\le y \\le 6 - x^2\\bigr\\}$$\nis ________.",
+      "options": null,
+      "correct_answer": "36",
+      "solution": "Both boundary curves $y = x^2 - 4|x|$ and $y = 6 - x^2$ are even functions of $x$, so the region is symmetric about the $y$-axis. For the region to be non-empty we need $x^2 - 4|x| \\le 6 - x^2 \\iff 2|x|^2 - 4|x| - 6 \\le 0 \\iff (|x| - 3)(|x| + 1) \\le 0 \\iff |x| \\le 3$. Thus $x \\in [-3, 3]$, and on $[0, 3]$ we have $|x| = x$ with $6 - x^2 \\ge x^2 - 4x$. Therefore the total area is $A = 2\\int_0^3 \\bigl[(6 - x^2) - (x^2 - 4x)\\bigr]\\,dx = 2\\int_0^3 (6 + 4x - 2x^2)\\,dx = 2\\left[6x + 2x^2 - \\frac{2}{3}x^3\\right]_0^3 = 2(18 + 18 - 18) = 36$.",
+      "confidence_pct": 76
+    }
+  ]
+}

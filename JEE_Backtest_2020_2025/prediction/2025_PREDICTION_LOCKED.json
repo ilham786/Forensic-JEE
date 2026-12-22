@@ -1,0 +1,2817 @@
+{
+  "locked_at_utc": "2026-12-22T19:25:48.913234+00:00",
+  "blindness_attestation": "Created strictly from 2020-2024 JEE Main papers (109 shifts, 7,917 questions) and official 2025 NTA syllabus/pattern. ZERO 2025 question papers downloaded, opened, or searched prior to this lock.",
+  "exam_pattern": "75 compulsory questions (25 per subject: 20 MCQ + 5 Compulsory Integer NVQ, +4/-1)",
+  "physics": {
+    "subject": "physics",
+    "forecast_target": "JEE Main 2025 (Blind Backtest from 2020-2024 Empirical Data Only)",
+    "exam_pattern_2025": {
+      "total_questions": 25,
+      "section_a_mcq": 20,
+      "section_b_integer_nvq": 5,
+      "section_b_optional_choice": false,
+      "syllabus": "Post-2024 rationalized NTA JEE Main syllabus"
+    },
+    "data_basis": {
+      "dataset_summary": "Empirical analysis of 109 JEE Main shifts across 2020-2024 (2,463 text-only questions total: 1,980 in 2020-2023 across 89 shifts, and 483 in 2024 across 20 shifts). Strict blindness enforced: zero web searches, zero post-2024 data consulted.",
+      "key_2020_2024_trends": [
+        "Syllabus rationalization hit sharply in 2024: communication-systems fell from 71 Qs (2020-2023) to 0/20 shifts in 2024; transistors (15->0), earth-magnetism (10->0), sound doppler-effect (18->0), davisson-germer (4->0), forced/damped oscillations (2->0), and quality-factor (3->0) all dropped to zero; nucleus-and-radioactivity collapsed from 16/yr (2021-2023) to 3 in 2024.",
+        "Modern Physics compensated massively for the radioactivity deletion: atoms-and-nuclei remained at 40 Qs (20/20 shifts, 2.00 raw Qs/shift, slope +0.75/yr) powered by bohr's-model-and-hydrogen-spectrum (13->20) and nuclear-fission-and-fusion-and-binding-energy (3->3->4->8->15).",
+        "Experimental & measurement skills surged in 2024: units-and-measurements jumped 20->33 Qs (20/20 shifts, 100% MCQ in top topics), led by dimensions (13), vernier-calipers (1->9), and errors-in-measurements (4->8).",
+        "High-presence MCQ anchors in 2024 (NVQ% <= 20%): gravitation (20/20, 8.5% NVQ), dual-nature-of-radiation (17/20, 11.0% NVQ), units-and-measurements (20/20, 11.1% NVQ), electromagnetic-waves (15/20, 17.0% NVQ, 0% in 2024), heat-and-thermodynamics (20/20, 18.3% NVQ, 0% across top 4 topics in 2024).",
+        "High-NVQ numerical engines in 2024: simple-harmonic-motion (10 of 13 Qs NVQ = 76.9%), huygens-principle/YDSE (8 of 11 Qs NVQ = 72.7%), rotational-motion (58.8% NVQ overall; combined rolling 5/5 = 100% NVQ in 2024), electromagnetic-induction (50.8% NVQ overall; motional-emf 4/4 = 100% NVQ in 2024), waves (57.3% NVQ overall), and mechanical-properties-of-solids (5/11 = 45.5% NVQ)."
+      ],
+      "no_img_undercounting_correction": {
+        "issue": "In 2024 (20 shifts x 30 Qs = 600 official Qs), the no-img dataset retains 483 Qs (80.5%), meaning 117 diagram/image-dependent Qs (5.85 Qs/shift, 19.5%) are excluded. Text-only chapters (atoms-and-nuclei, gravitation, units-and-measurements, em-waves, dual-nature) appear over-weighted in raw shares, while diagram-heavy chapters (electronic-devices logic gates/diode circuits, current-electricity networks, geometrical-optics ray diagrams, capacitor circuits, laws-of-motion FBDs, rotational-motion rigid-body diagrams, thermodynamics PV graphs) are systematically undercounted.",
+        "explicit_adjustments_to_600_total_2024_qs": {
+          "electronic-devices": "+22 (raw 2 -> adj 24; 1.20/shift in 30Q; logic-gate symbol diagrams + diode/Zener/rectifier circuits are nearly always image-based)",
+          "current-electricity": "+17 (raw 28 -> adj 45; 2.25/shift in 30Q; resistor networks, Kirchhoff loops, Wheatstone/meter bridge circuits)",
+          "geometrical-optics": "+15 (raw 17 -> adj 32; 1.60/shift in 30Q; lens/mirror/prism ray diagrams & slab combinations)",
+          "laws-of-motion": "+8 (raw 16 -> adj 24; 1.20/shift in 30Q; pulley-block systems, inclined planes, friction FBDs)",
+          "rotational-motion": "+7 (raw 15 -> adj 22; 1.10/shift in 30Q; rigid body geometries, rods/discs/rolling ramp diagrams)",
+          "capacitor": "+7 (raw 8 -> adj 15; 0.75/shift in 30Q; multi-capacitor circuit networks with switches & dielectrics)",
+          "heat-and-thermodynamics": "+7 (raw 35 -> adj 42; 2.10/shift in 30Q; P-V, P-T, V-T cyclic indicator graphs)",
+          "electrostatics": "+6 (raw 24 -> adj 30; 1.50/shift in 30Q; charge configurations, field lines, Gaussian surface figures)",
+          "magnetics": "+5 (raw 23 -> adj 28; 1.40/shift in 30Q; current loops, semicircular arcs, wire geometries)",
+          "electromagnetic-induction": "+4 (raw 15 -> adj 19; 0.95/shift in 30Q; loops entering B-field, rods on rails, B-t graphs)",
+          "motion-in-a-straight-line": "+4 (raw 16 -> adj 20; 1.00/shift in 30Q; v-t, x-t, a-t kinematics graphs)",
+          "properties-of-matter": "+3 (raw 35 -> adj 38; 1.90/shift in 30Q; U-tube/capillary figures, stress-strain curves)",
+          "alternating-current": "+3 (raw 23 -> adj 26; 1.30/shift in 30Q; LCR circuit & phasor/resonance diagrams)",
+          "center-of-mass": "+2 (raw 9 -> adj 11; 0.55/shift in 30Q; composite laminae & cavity geometry diagrams)",
+          "units-and-measurements": "+2 (raw 33 -> adj 35; 1.75/shift in 30Q; occasional Vernier/screw-gauge scale diagrams)",
+          "simple-harmonic-motion": "+2 (raw 14 -> adj 16; 0.80/shift in 30Q; spring-block diagrams & x-t graphs)",
+          "work-power-and-energy": "+1 (raw 11 -> adj 12; 0.60/shift in 30Q; F-x / U-x potential graphs)",
+          "dual-nature-of-radiation": "+1 (raw 20 -> adj 21; 1.05/shift in 30Q; photoelectric I-V / stopping potential graphs)",
+          "waves": "+1 (raw 9 -> adj 10; 0.50/shift in 30Q; standing wave & waveform profile diagrams)"
+        },
+        "total_added_missing_qs": 117,
+        "adjusted_2024_total_qs": 600
+      },
+      "section_b_compression_adjustment": "Because 2025 shrinks Section B from 10 optional NVQs to 5 compulsory NVQs while keeping Section A fixed at 20 MCQs (80% MCQ / 20% NVQ vs 66.7% MCQ / 33.3% NVQ in 2024), each chapter's adjusted 30Q rate is decomposed using empirical-Bayes smoothed NVQ share p_nvq = 0.75*(NVQ%_all/100) + 0.25*0.333, then renormalized separately to sum(MCQ)=20.0 and sum(NVQ)=5.0. High-NVQ chapters (rotational-motion, waves, EMI, WPE, vector-algebra, wave-optics, SHM) contract more sharply than MCQ-dominant chapters (gravitation, dual-nature, units-and-measurements, em-waves, heat-and-thermodynamics, electronic-devices)."
+    },
+    "chapter_weight_forecast": [
+      {
+        "chapter": "heat-and-thermodynamics",
+        "expected_q_per_shift": 1.85,
+        "confidence_range": [
+          1.3,
+          2.5
+        ],
+        "trend_2020_2024": "falling",
+        "rationale": "Raw 2020-24: 30, 49, 44, 44, 35 (20/20 shifts in 2024, slope -0.76/yr largely due to Carnot engine/refrigerator & Newton's cooling deletion). Adjusted +7 for P-V/P-T indicator graphs (adj 30Q: 2.10/shift). Very low NVQ% (18.3% all, 0% in 2024 top 4 topics) preserves almost full MCQ share (1.60 MCQ + 0.24 NVQ -> 1.85)."
+      },
+      {
+        "chapter": "current-electricity",
+        "expected_q_per_shift": 1.8,
+        "confidence_range": [
+          1.2,
+          2.5
+        ],
+        "trend_2020_2024": "rising",
+        "rationale": "Raw 2020-24: 13, 28, 30, 31, 28 (18/20 shifts in 2024, slope +0.29/yr). Heavily undercounted in no-img due to resistor networks, Wheatstone/meter bridges, and Kirchhoff circuits; adjusted +17 (adj 30Q: 2.25/shift). Even after NVQ contraction (38.5% NVQ all), remains #1 NVQ generator (0.44 NVQ) and #3 MCQ generator (1.38 MCQ) -> 1.80."
+      },
+      {
+        "chapter": "atoms-and-nuclei",
+        "expected_q_per_shift": 1.65,
+        "confidence_range": [
+          1.1,
+          2.3
+        ],
+        "trend_2020_2024": "rising",
+        "rationale": "Raw 2020-24: 15, 32, 35, 41, 40 (20/20 shifts in 2024, highest positive slope +0.75/yr). Almost entirely text-based (+0 no-img adj; adj 30Q: 2.00/shift). Despite radioactivity deletion (16->3), Bohr hydrogen spectrum (13->20) and binding energy/fission (8->15) fully replaced lost slots. 34.4% NVQ compresses 2.00 in 30Q to 1.65 in 25Q."
+      },
+      {
+        "chapter": "units-and-measurements",
+        "expected_q_per_shift": 1.55,
+        "confidence_range": [
+          1.0,
+          2.2
+        ],
+        "trend_2020_2024": "steady",
+        "rationale": "Raw 2020-24: 17, 29, 27, 20, 33 (20/20 shifts in 2024, flat 5-yr slope +0.01/yr masking a major 2024 experimental-skills jump: vernier 1->9, errors 4->8, dimensions 10->13). Minimal diagram adj (+2; adj 30Q: 1.75/shift). Very low NVQ% (11.1% all, 0% in 2024 top 3 topics) keeps MCQ weight very high (1.42 MCQ + 0.15 NVQ), slightly mean-reverted from 1.58 to 1.55."
+      },
+      {
+        "chapter": "properties-of-matter",
+        "expected_q_per_shift": 1.55,
+        "confidence_range": [
+          1.0,
+          2.2
+        ],
+        "trend_2020_2024": "rising",
+        "rationale": "Raw 2020-24: 17, 29, 38, 43, 35 (20/20 shifts in 2024, strong slope +0.49/yr). Small adj (+3 for capillary/U-tube/stress-strain curves; adj 30Q: 1.90/shift). Balanced across solids (11), surface tension (12), and Bernoulli/viscosity (8). 37.0% NVQ yields 1.19 MCQ + 0.36 NVQ -> 1.55."
+      },
+      {
+        "chapter": "geometrical-optics",
+        "expected_q_per_shift": 1.3,
+        "confidence_range": [
+          0.8,
+          1.9
+        ],
+        "trend_2020_2024": "falling",
+        "rationale": "Raw 2020-24: 16, 19, 22, 28, 17 (13/20 shifts in 2024, raw slope -0.27/yr). One of the most severely undercounted chapters in no-img due to ray diagrams (lenses, mirrors, prisms, TIR, slab-mirror combos). Adjusted +15 (adj 30Q: 1.60/shift). 36.3% NVQ -> 1.01 MCQ + 0.30 NVQ = 1.30."
+      },
+      {
+        "chapter": "electrostatics",
+        "expected_q_per_shift": 1.25,
+        "confidence_range": [
+          0.8,
+          1.8
+        ],
+        "trend_2020_2024": "rising",
+        "rationale": "Raw 2020-24: 9, 19, 20, 23, 24 (18/20 shifts in 2024, slope +0.42/yr). Moderate diagram adj (+6 for charge geometries, field lines, flux cubes; adj 30Q: 1.50/shift). Gauss law jumped 2->6 and Coulomb's law 4->8. 34.7% NVQ -> 0.96 MCQ + 0.27 NVQ = 1.25."
+      },
+      {
+        "chapter": "magnetics",
+        "expected_q_per_shift": 1.15,
+        "confidence_range": [
+          0.7,
+          1.7
+        ],
+        "trend_2020_2024": "steady",
+        "rationale": "Raw 2020-24: 15, 16, 23, 19, 23 (17/20 shifts in 2024, slope -0.05/yr, recovered strongly in 2024 led by charged particle motion 1->9 and Ampere law 0->4). Adjusted +5 for current-loop/arc diagrams (adj 30Q: 1.40/shift). 30.2% NVQ -> 0.94 MCQ + 0.23 NVQ = 1.15."
+      },
+      {
+        "chapter": "gravitation",
+        "expected_q_per_shift": 1.1,
+        "confidence_range": [
+          0.7,
+          1.5
+        ],
+        "trend_2020_2024": "steady",
+        "rationale": "Raw 2020-24: 16, 26, 23, 40, 24 (20/20 shifts in 2024, slope +0.10/yr; 2023 spiked at 40). Text-only (+0 no-img adj; adj 30Q: 1.20/shift). Lowest NVQ% in all of Physics (8.5% all), so it loses almost nothing under Section B compression (1.00 MCQ + 0.09 NVQ = 1.10)."
+      },
+      {
+        "chapter": "alternating-current",
+        "expected_q_per_shift": 1.05,
+        "confidence_range": [
+          0.6,
+          1.6
+        ],
+        "trend_2020_2024": "rising",
+        "rationale": "Raw 2020-24: 8, 28, 24, 21, 23 (16/20 shifts in 2024, slope +0.26/yr). Anchored by #1-tied single topic ac-circuits-and-power-in-ac-circuits (20 Qs in 2024, 15/20 shifts). Adjusted +3 for LCR/phasor diagrams (adj 30Q: 1.30/shift). 36.5% NVQ -> 0.82 MCQ + 0.24 NVQ = 1.05."
+      },
+      {
+        "chapter": "electronic-devices",
+        "expected_q_per_shift": 1.05,
+        "confidence_range": [
+          0.7,
+          1.5
+        ],
+        "trend_2020_2024": "falling",
+        "rationale": "Raw 2020-24: 4, 14, 11, 10, 2 (2/20 shifts in 2024, raw slope -0.27/yr). CRITICAL no-img artifact: transistors were deleted (15->0), AND logic-gate truth-table/circuit diagrams + diode/Zener rectifier circuits are almost universally image-based! Adjusted +22 (adj 30Q: 1.20/shift, ~1 logic gate + occasional diode/Zener). Low NVQ% (19.5%) keeps it at 1.05 in 25Q."
+      },
+      {
+        "chapter": "laws-of-motion",
+        "expected_q_per_shift": 1.05,
+        "confidence_range": [
+          0.6,
+          1.5
+        ],
+        "trend_2020_2024": "rising",
+        "rationale": "Raw 2020-24: 5, 15, 11, 10, 16 (12/20 shifts in 2024, slope +0.22/yr). Significantly undercounted in no-img due to pulleys, wedges, and friction block diagrams; adjusted +8 (adj 30Q: 1.20/shift). Low NVQ% (22.8% all) yields 0.87 MCQ + 0.16 NVQ = 1.05."
+      },
+      {
+        "chapter": "dual-nature-of-radiation",
+        "expected_q_per_shift": 0.95,
+        "confidence_range": [
+          0.6,
+          1.4
+        ],
+        "trend_2020_2024": "falling",
+        "rationale": "Raw 2020-24: 16, 34, 22, 26, 20 (17/20 shifts in 2024, slope -0.45/yr; Davisson-Germer deleted 4->0). Minimal adj (+1 for photoelectric I-V/stopping-potential graphs; adj 30Q: 1.05/shift). Second-lowest NVQ% (11.0% all, 0% in photoelectric & matter-waves in 2024), preserving 0.85 MCQ + 0.09 NVQ = 0.95."
+      },
+      {
+        "chapter": "wave-optics",
+        "expected_q_per_shift": 0.9,
+        "confidence_range": [
+          0.5,
+          1.4
+        ],
+        "trend_2020_2024": "steady",
+        "rationale": "Raw 2020-24: 12, 18, 18, 13, 22 (17/20 shifts in 2024, flat slope -0.03/yr but surged 13->22 in 2024 on YDSE 11 Qs + diffraction 1->8). Largely text-based (+0 adj; adj 30Q: 1.10/shift). High NVQ% (42.2% all; YDSE 72.7% in 2024) compresses it under 10->5 NVQ shift to 0.90."
+      },
+      {
+        "chapter": "motion-in-a-straight-line",
+        "expected_q_per_shift": 0.85,
+        "confidence_range": [
+          0.4,
+          1.3
+        ],
+        "trend_2020_2024": "rising",
+        "rationale": "Raw 2020-24: 3, 15, 15, 14, 16 (14/20 shifts in 2024, strong slope +0.43/yr). Adjusted +4 for v-t/x-t/a-t kinematics graphs stripped by no-img (adj 30Q: 1.00/shift). Moderate NVQ% (30.2% all) -> 0.67 MCQ + 0.16 NVQ = 0.85."
+      },
+      {
+        "chapter": "rotational-motion",
+        "expected_q_per_shift": 0.8,
+        "confidence_range": [
+          0.4,
+          1.4
+        ],
+        "trend_2020_2024": "falling",
+        "rationale": "Raw 2020-24: 14, 23, 15, 18, 15 (13/20 shifts in 2024, slope -0.46/yr). Adjusted +7 for rigid-body geometry, pulley, and rolling-incline diagrams (adj 30Q: 1.10/shift). Highest NVQ% in all of Physics (58.8% all; rolling 100% in 2024), so halving Section B hits its total count hardest while keeping it top-4 in integer slot probability (0.51 MCQ + 0.30 NVQ = 0.80)."
+      },
+      {
+        "chapter": "electromagnetic-induction",
+        "expected_q_per_shift": 0.75,
+        "confidence_range": [
+          0.3,
+          1.2
+        ],
+        "trend_2020_2024": "rising",
+        "rationale": "Raw 2020-24: 8, 8, 11, 17, 15 (11/20 shifts in 2024, slope +0.21/yr). Adjusted +4 for moving loops/rails/B(t) graphs (adj 30Q: 0.95/shift). Very high NVQ% (50.8% all; motional-emf 100% in 2024, inductance 60%) compresses total under 10->5 NVQ shift to 0.50 MCQ + 0.23 NVQ = 0.75."
+      },
+      {
+        "chapter": "electromagnetic-waves",
+        "expected_q_per_shift": 0.65,
+        "confidence_range": [
+          0.3,
+          1.0
+        ],
+        "trend_2020_2024": "falling",
+        "rationale": "Raw 2020-24: 15, 24, 24, 22, 15 (15/20 shifts in 2024, slope -0.47/yr; partially absorbed EM-propagation overlap removed with communication-systems). Text-only (+0 adj; adj 30Q: 0.75/shift). Low NVQ% (17.0% all, 0% in 2024) keeps 0.58 MCQ + 0.08 NVQ = 0.65."
+      },
+      {
+        "chapter": "simple-harmonic-motion",
+        "expected_q_per_shift": 0.65,
+        "confidence_range": [
+          0.3,
+          1.1
+        ],
+        "trend_2020_2024": "steady",
+        "rationale": "Raw 2020-24: 4, 30, 14, 15, 14 (13/20 shifts in 2024, slope +0.03/yr; forced/damped deleted 2->0). Adjusted +2 for spring-block/x-t graph diagrams (adj 30Q: 0.80/shift). Crucial split: 10 of 13 Qs in 2024 were integer/NVQ (76.9%!), #1 single-topic raw NVQ count, so Section B compression trims total slightly to 0.65 while keeping SHM a premier integer slot."
+      },
+      {
+        "chapter": "capacitor",
+        "expected_q_per_shift": 0.6,
+        "confidence_range": [
+          0.2,
+          1.1
+        ],
+        "trend_2020_2024": "falling",
+        "rationale": "Raw 2020-24: 7, 13, 14, 10, 8 (7/20 shifts in 2024, slope -0.22/yr). Undercounted in no-img due to multi-capacitor network & dielectric-slab circuit diagrams; adjusted +7 (adj 30Q: 0.75/shift). 36.5% NVQ -> 0.47 MCQ + 0.14 NVQ = 0.60."
+      },
+      {
+        "chapter": "work-power-and-energy",
+        "expected_q_per_shift": 0.45,
+        "confidence_range": [
+          0.2,
+          0.9
+        ],
+        "trend_2020_2024": "rising",
+        "rationale": "Raw 2020-24: 7, 14, 8, 23, 11 (9/20 shifts in 2024, slope +0.12/yr driven by 2023 spike). Small adj (+1 for F-x/U-x graphs; adj 30Q: 0.60/shift). High NVQ% (47.6% all) pulls 0.60 down to 0.45 under 20 MCQ + 5 NVQ pattern."
+      },
+      {
+        "chapter": "circular-motion",
+        "expected_q_per_shift": 0.45,
+        "confidence_range": [
+          0.1,
+          0.9
+        ],
+        "trend_2020_2024": "rising",
+        "rationale": "Raw 2020-24: 2, 7, 9, 13, 10 (8/20 shifts in 2024, slope +0.38/yr). Text-only (+0 adj; adj 30Q: 0.50/shift). Low NVQ% (14.6% all, 0% in 2024 UCM) preserves nearly full share at 0.45 (just outside top 20 MCQ slots)."
+      },
+      {
+        "chapter": "center-of-mass",
+        "expected_q_per_shift": 0.45,
+        "confidence_range": [
+          0.1,
+          0.9
+        ],
+        "trend_2020_2024": "falling",
+        "rationale": "Raw 2020-24: 10, 11, 16, 9, 9 (6/20 shifts in 2024, slope -0.37/yr). Adjusted +2 for cavity/lamina geometry & collision diagrams (adj 30Q: 0.55/shift). 36.4% NVQ -> 0.45."
+      },
+      {
+        "chapter": "waves",
+        "expected_q_per_shift": 0.35,
+        "confidence_range": [
+          0.1,
+          0.8
+        ],
+        "trend_2020_2024": "falling",
+        "rationale": "Raw 2020-24: 13, 16, 19, 18, 9 (9/20 shifts in 2024, steep slope -0.51/yr after sound Doppler deletion 18->0). Small adj (+1 for wave diagrams; adj 30Q: 0.50/shift). Second-highest NVQ% (57.3% all; 66.7%-100% in 2024!) pulls it down to 0.35 in 25Q."
+      },
+      {
+        "chapter": "motion-in-a-plane",
+        "expected_q_per_shift": 0.35,
+        "confidence_range": [
+          0.1,
+          0.7
+        ],
+        "trend_2020_2024": "steady",
+        "rationale": "Raw 2020-24: 5, 9, 16, 13, 8 (6/20 shifts in 2024, slope +0.05/yr). Almost all projectile motion (7 of 8 Qs in 2024; river-boat & rain-man hit 0 in 2024). Text-only (+0 adj; adj 30Q: 0.40/shift). 29.4% NVQ (57.1% in 2024 projectiles) -> 0.35."
+      },
+      {
+        "chapter": "vector-algebra",
+        "expected_q_per_shift": 0.25,
+        "confidence_range": [
+          0.0,
+          0.6
+        ],
+        "trend_2020_2024": "rising",
+        "rationale": "Raw 2020-24: 1, 7, 5, 6, 6 (6/20 shifts in 2024, slope +0.16/yr). Text-only (+0 adj; adj 30Q: 0.30/shift). High NVQ% (44.0% all) scales to 0.25 in 25Q; vectors also appear embedded inside other chapters."
+      },
+      {
+        "chapter": "magnetic-properties-of-matter",
+        "expected_q_per_shift": 0.2,
+        "confidence_range": [
+          0.0,
+          0.5
+        ],
+        "trend_2020_2024": "steady",
+        "rationale": "Raw 2020-24: 2, 10, 11, 10, 5 (5/20 shifts in 2024, 5-yr slope +0.06/yr masked a 50% drop in 2024 after earth-magnetism deletion 10->0). Text-only (+0 adj; adj 30Q: 0.25/shift) -> 0.20 in 25Q."
+      }
+    ],
+    "deleted_chapters_predicted_zero": [
+      "communication-systems"
+    ],
+    "deleted_subtopics_predicted_zero": [
+      "transistors (sub-topic of electronic-devices; 15 in 2020-23 -> 0 in 2024)",
+      "earth-magnetism (sub-topic of magnetic-properties-of-matter; 10 in 2020-23 -> 0 in 2024)",
+      "doppler-effect in sound (sub-topic of waves; 18 in 2020-23 -> 0 in 2024)",
+      "radioactive-decay-law and alpha/beta/gamma decay (sub-topic of atoms-and-nuclei; nucleus-and-radioactivity collapsed 16/yr -> 3 in 2024)",
+      "davisson-and-germer-experiment (sub-topic of dual-nature-of-radiation; 4 -> 0 in 2024)",
+      "forced,-damped-oscillations-and-resonance (sub-topic of simple-harmonic-motion; 2 -> 0 in 2024)",
+      "quality-factor (sub-topic of alternating-current; 3 -> 0 in 2024)",
+      "potentiometer (sub-topic of current-electricity; rationalized out in post-2024 syllabus)",
+      "carnot-engine-and-refrigerators (sub-topic of heat-and-thermodynamics; rationalized out in post-2024 syllabus)",
+      "newtons-law-of-cooling (sub-topic of heat-and-thermodynamics; rationalized out in post-2024 syllabus)",
+      "cyclotron (sub-topic of magnetics; rationalized out in post-2024 syllabus)",
+      "geostationary-satellites (sub-topic of gravitation; rationalized out in post-2024 syllabus)",
+      "reynolds-number (sub-topic of properties-of-matter; rationalized out in post-2024 syllabus)",
+      "resolving-power-of-optical-instruments (sub-topic of wave-optics; rationalized out in post-2024 syllabus)"
+    ],
+    "predicted_paper_25q": [
+      {
+        "q_no": 1,
+        "type": "mcq",
+        "chapter": "units-and-measurements",
+        "topic": "dimensions-of-physical-quantities",
+        "exact_archetype_or_formula": "Statement-I / Statement-II dimensional equivalence check OR dimensional formula of composite EM/mechanical constant (e.g., [h/e], [1/sqrt(mu0*eps0)], [angular impulse], [coefficient of viscosity])",
+        "sample_predicted_stem": "Given below are two statements: Statement (I): Angular impulse and Planck's constant have the same dimensional formula [ML^2T^-1]. Statement (II): Energy density and modulus of elasticity have the same dimensional formula [ML^-1T^-2]. In the light of the above statements, choose the most appropriate answer: (1) Both Statement I and II are correct (2) Both Statement I and II are incorrect (3) Statement I is correct but Statement II is incorrect (4) Statement I is incorrect but Statement II is correct",
+        "confidence_pct": 68,
+        "reasoning": "13/20 shifts in 2024 (55 total across 2020-24) with 0.0% NVQ both all-time and in 2024. Zero contraction risk under 10->5 Section B reduction; Statement I/II matching is the dominant 2024 stem format."
+      },
+      {
+        "q_no": 2,
+        "type": "mcq",
+        "chapter": "units-and-measurements",
+        "topic": "vernier-calipers",
+        "exact_archetype_or_formula": "LC = 1 MSD - 1 VSD = (1 - N/M) MSD with N MSD = M VSD, plus positive/negative zero-error correction or paired percentage-error formula (dZ/Z)",
+        "sample_predicted_stem": "In a Vernier calipers, 9 divisions on the main scale coincide with 10 divisions on the Vernier scale. If each main scale division is 1 mm, and while measuring the diameter of a sphere the zero of the Vernier scale lies between 2.4 cm and 2.5 cm with the 6th Vernier division coinciding with a main scale division, what is the corrected diameter if the instrument has a positive zero error of 0.03 cm?",
+        "confidence_pct": 42,
+        "reasoning": "Jumped from 1 Q in 2023 to 9 Qs (8/20 shifts, 0.0% NVQ!) in 2024 alongside errors-in-measurements (4->8, 8/20, 0.0% NVQ). Reflects NTA's elevated experimental-physics emphasis post-rationalization."
+      },
+      {
+        "q_no": 3,
+        "type": "mcq",
+        "chapter": "heat-and-thermodynamics",
+        "topic": "kinetic-theory-of-gases-and-gas-laws",
+        "exact_archetype_or_formula": "v_rms = sqrt(3RT/M) ratio across two gases (H2, O2, He, N2) at given T or ratio of v_rms : v_avg : v_mp",
+        "sample_predicted_stem": "If the root mean square speed of helium atoms (molar mass 4 g/mol) at temperature 300 K is v_0, then the temperature at which the root mean square speed of oxygen molecules (molar mass 32 g/mol) becomes v_0/2 is: (1) 300 K (2) 600 K (3) 1200 K (4) 150 K",
+        "confidence_pct": 65,
+        "reasoning": "14/20 shifts in 2024 (78 Qs total 2020-24, #3 overall 2024 topic) and 0.0% NVQ in 2024 (12.8% all). One of the safest MCQ anchors in the entire JEE Main syllabus."
+      },
+      {
+        "q_no": 4,
+        "type": "mcq",
+        "chapter": "heat-and-thermodynamics",
+        "topic": "thermodynamics-process",
+        "exact_archetype_or_formula": "Polytropic/adiabatic law PV^gamma = const / T^gamma P^(1-gamma) = const OR isobaric work-to-heat ratio W/Q = (gamma - 1)/gamma (plus gas-mixture Cv = (n1Cv1 + n2Cv2)/(n1 + n2))",
+        "sample_predicted_stem": "During an adiabatic expansion of an ideal gas, its pressure P and absolute temperature T obey the relation P proportional to T^4. The ratio of molar specific heats gamma = Cp/Cv for this gas is: (1) 4/3 (2) 5/3 (3) 7/5 (4) 3/2",
+        "confidence_pct": 38,
+        "reasoning": "Combined with degree-of-freedom gas mixtures (8/20 shifts, 0% NVQ in 2024) and adiabatic/isobaric processes (6/20, 0% NVQ in 2024) plus PV indicator graphs (+7 no-img adj), heat-and-thermodynamics averages 1.85 Qs/shift with 1.60 MCQs."
+      },
+      {
+        "q_no": 5,
+        "type": "mcq",
+        "chapter": "atoms-and-nuclei",
+        "topic": "bohr's-model-and-hydrogen-spectrum",
+        "exact_archetype_or_formula": "1/lambda = R*Z^2*(1/n1^2 - 1/n2^2) ratio of wavelengths/frequencies in Lyman/Balmer series OR r_n proportional to n^2/Z, v_n proportional to Z/n, E_n = -13.6*Z^2/n^2 eV",
+        "sample_predicted_stem": "In the hydrogen atom spectrum, the ratio of the longest wavelength in the Lyman series to the shortest wavelength in the Balmer series is: (1) 1/3 (2) 4/3 (3) 3/4 (4) 9/4",
+        "confidence_pct": 65,
+        "reasoning": "Present in 16/20 shifts in 2024 (#1 highest shift presence of any topic!), jumping 13->20 Qs (12 MCQs + 8 NVQs in 2024). Absorbed substantial share vacated by deleted radioactivity."
+      },
+      {
+        "q_no": 6,
+        "type": "mcq",
+        "chapter": "atoms-and-nuclei",
+        "topic": "nuclear-fission-and-fusion-and-binding-energy",
+        "exact_archetype_or_formula": "Q = (Sum BE_products - Sum BE_reactants) or nucleon separation energy = [M(Z,A-1) + m_n - M(Z,A)]*931.5 MeV/u",
+        "sample_predicted_stem": "The atomic masses of 7N14, 7N15, and a neutron are 14.003074 u, 15.000109 u, and 1.008665 u respectively. Using 1 u = 931.5 MeV/c^2, the minimum energy required to remove one neutron from a 7N15 nucleus is approximately: (1) 10.8 MeV (2) 8.1 MeV (3) 14.2 MeV (4) 6.5 MeV",
+        "confidence_pct": 52,
+        "reasoning": "Explosive monotonic rise 2020-24: 3 -> 3 -> 4 -> 8 -> 15 Qs (12/20 shifts, 10 MCQs + 5 NVQs in 2024). Replacing radioactive-decay questions directly with binding-energy/mass-defect numericals is the #1 post-rationalization shift in Modern Physics."
+      },
+      {
+        "q_no": 7,
+        "type": "mcq",
+        "chapter": "properties-of-matter",
+        "topic": "surface-tension,-excess-pressure-and-capillarity",
+        "exact_archetype_or_formula": "Coalescing n droplets: R = n^(1/3) r, surface energy ratio E_f/E_i = n^(-1/3); excess pressure DeltaP = 2T/r (drop) vs 4T/r (soap bubble); capillary rise h = 2T cos(theta)/(rho g r)",
+        "sample_predicted_stem": "64 identical spherical water droplets of radius r coalesce to form a single large spherical drop at constant temperature. If the total surface energy of the 64 small droplets is E_i and that of the single big drop is E_f, the ratio E_f / E_i is: (1) 1/4 (2) 1/8 (3) 1/16 (4) 1/64",
+        "confidence_pct": 50,
+        "reasoning": "12/20 shifts in 2024 (66.7% MCQ, rising 4->7->5->13->12). Direct formula MCQs on coalescing droplets, excess pressure, and capillary rise are among NTA's most repeatable staples."
+      },
+      {
+        "q_no": 8,
+        "type": "mcq",
+        "chapter": "current-electricity",
+        "topic": "galvanometer,-voltmeter-and-ammeter",
+        "exact_archetype_or_formula": "Ammeter shunt S = (I_g G)/(I - I_g) and equivalent resistance R_A = GS/(G+S); Voltmeter multiplier R = (V/I_g) - G",
+        "sample_predicted_stem": "A moving coil galvanometer has resistance 40 ohm and gives full-scale deflection for a current of 2 mA. To convert it into an ammeter of range 0 to 102 mA, the shunt resistance required is: (1) 0.8 ohm (2) 1.0 ohm (3) 0.4 ohm (4) 2.0 ohm",
+        "confidence_pct": 40,
+        "reasoning": "7/20 shifts in 2024 (2->4->6->8 rising trend) with only 12.5% NVQ (87.5% MCQ). Replaces potentiometer-era instrument MCQs in current-electricity."
+      },
+      {
+        "q_no": 9,
+        "type": "mcq",
+        "chapter": "alternating-current",
+        "topic": "ac-circuits-and-power-in-ac-circuits",
+        "exact_archetype_or_formula": "Series LCR resonance omega_0 = 1/sqrt(LC), impedance Z = sqrt(R^2 + (XL-XC)^2), I_rms = V_rms/Z, average power P = V_rms I_rms (R/Z)",
+        "sample_predicted_stem": "A series LCR circuit connected to an AC source of 200 V rms and frequency 50 Hz has R = 30 ohm, X_L = 80 ohm, and X_C = 40 ohm. The rms current and the power factor of the circuit are respectively: (1) 4 A, 0.6 (2) 4 A, 0.8 (3) 5 A, 0.6 (4) 2.5 A, 0.8",
+        "confidence_pct": 62,
+        "reasoning": "15/20 shifts and 20 Qs in 2024 (tied #1 topic by raw 2024 volume, 82 total 2020-24, 13 MCQs + 7 NVQs in 2024). Reactance, resonance, and power-factor problems dominate."
+      },
+      {
+        "q_no": 10,
+        "type": "mcq",
+        "chapter": "gravitation",
+        "topic": "escape-speed-and-motion-of-satellites",
+        "exact_archetype_or_formula": "v_e = sqrt(2GM/R), v_o = sqrt(GM/R), or g' = g/(1+h/R)^2 and g_depth = g(1-d/R) scaling ratios",
+        "sample_predicted_stem": "The escape speed from the surface of the Earth is 11.2 km/s. A planet has mass equal to 1/8 that of the Earth and radius equal to 1/2 that of the Earth. The escape speed from the surface of this planet is: (1) 5.6 km/s (2) 2.8 km/s (3) 11.2 km/s (4) 22.4 km/s",
+        "confidence_pct": 38,
+        "reasoning": "Gravitation appeared in 20/20 shifts in 2024 with 91.5% MCQ share (lowest NVQ% in Physics!). Escape speed & satellites (7/20, 0% NVQ in 2024) splits the slot nearly evenly with variation of g (7/20, 28.6% NVQ) and Kepler's law (6/20, 0% NVQ)."
+      },
+      {
+        "q_no": 11,
+        "type": "mcq",
+        "chapter": "dual-nature-of-radiation",
+        "topic": "photoelectric-effect",
+        "exact_archetype_or_formula": "hc/lambda = phi + eV_0, lambda_0 = hc/phi (hc = 1240 eV-nm), or threshold frequency nu_0 = phi/h (paired with de Broglie lambda = h/sqrt(2mqV))",
+        "sample_predicted_stem": "Light of wavelength 310 nm falls on a metal surface of work function 2.2 eV. Taking hc = 1240 eV-nm, the stopping potential required to halt the most energetic emitted photoelectrons is: (1) 1.8 V (2) 2.2 V (3) 4.0 V (4) 0.9 V",
+        "confidence_pct": 48,
+        "reasoning": "9/20 shifts in 2024 with 0.0% NVQ in 2024 (16.7% all); dual-nature overall appeared in 17/20 shifts at 89% MCQ, with photoelectric-effect replacing matter-waves (11->5) as the #1 sub-topic in 2024."
+      },
+      {
+        "q_no": 12,
+        "type": "mcq",
+        "chapter": "electromagnetic-waves",
+        "topic": "displacement-current-and-properties-of-em-waves",
+        "exact_archetype_or_formula": "E_0/B_0 = c, k_hat = E_hat x B_hat, c = lambda*nu = omega/k, or radiation pressure P_r = I/c (absorbed) / 2I/c (reflected)",
+        "sample_predicted_stem": "A plane electromagnetic wave travels in vacuum along the +x direction. At a given point and instant, its electric field vector is E = 60 j V/m. Taking c = 3 x 10^8 m/s, the corresponding magnetic field vector B at that point and instant is: (1) 2 x 10^-7 k T (2) -2 x 10^-7 k T (3) 2 x 10^-7 i T (4) 1.8 x 10^10 k T",
+        "confidence_pct": 60,
+        "reasoning": "13/20 shifts in 2024 (87 Qs total 2020-24, #1 all-time Physics topic!) with 0.0% NVQ in 2024. Nearly guaranteed short conceptual/formula MCQ."
+      },
+      {
+        "q_no": 13,
+        "type": "mcq",
+        "chapter": "electronic-devices",
+        "topic": "semiconductor-and-p-n-junction-diode",
+        "exact_archetype_or_formula": "Boolean logic gate combination simplification (De Morgan's law, NAND/NOR universal gate truth table) OR Zener diode voltage-regulator current check",
+        "sample_predicted_stem": "In a logic circuit, inputs A and B are each fed into a separate single-input NAND gate (both terminals of each NAND gate shorted together), and the outputs of these two gates are fed into a third two-input NAND gate. A second configuration connects A and B to a NOR gate followed by a NOT gate. The two equivalent logic operations performed by these circuits are respectively: (1) OR and OR (2) AND and OR (3) OR and AND (4) NAND and AND",
+        "confidence_pct": 75,
+        "reasoning": "CRITICAL no-img correction (+22 Qs added to raw 2 in 2024). Real JEE Main papers include a logic-gate diagram/truth-table MCQ in the vast majority of shifts (and occasional Zener/diode circuit); transistors are deleted (0 Qs). Because logic gates are nearly always rendered as images, no-img missed them almost entirely."
+      },
+      {
+        "q_no": 14,
+        "type": "mcq",
+        "chapter": "geometrical-optics",
+        "topic": "lenses",
+        "exact_archetype_or_formula": "1/v - 1/u = 1/f, magnification m = v/u, lens maker formula 1/f = (mu - 1)(1/R1 - 1/R2), or prism minimum deviation mu = sin((A + delta_m)/2) / sin(A/2)",
+        "sample_predicted_stem": "An equiconvex lens of glass (refractive index 1.5) has focal length 20 cm in air. If it is cut symmetrically into two equal plano-convex halves along a plane perpendicular to its principal axis and both halves are immersed in a liquid of refractive index 1.25, the focal length of each half in the liquid is: (1) 100 cm (2) 80 cm (3) 50 cm (4) 40 cm",
+        "confidence_pct": 45,
+        "reasoning": "no-img adjusted (+15 Qs added to raw 17 in 2024; adj 30Q: 1.60/shift). Lenses led raw 2024 Ray Optics (8 Qs, 7/20 shifts, 75% MCQ) alongside prism/TIR (6 Qs). High probability of ray-diagram or combination-lens MCQ."
+      },
+      {
+        "q_no": 15,
+        "type": "mcq",
+        "chapter": "electrostatics",
+        "topic": "electric-flux-and-gauss-law",
+        "exact_archetype_or_formula": "Phi = q_enclosed / epsilon_0 (symmetry fraction for cube/hemisphere/shell) or E(r) inside/outside uniformly charged sphere/shell",
+        "sample_predicted_stem": "A point charge +q is placed at the centre of one face of a cube of side a. The total electric flux linked with the remaining five faces of the cube is: (1) q / (2 epsilon_0) (2) q / (6 epsilon_0) (3) 5q / (6 epsilon_0) (4) q / epsilon_0",
+        "confidence_pct": 35,
+        "reasoning": "Electric flux & Gauss law tripled from 2 (2023) to 6 (2024, 6/20 shifts, 83.3% MCQ), while electrostatics overall is rising (+0.42/yr, 18/20 shifts raw + 6 diagram adj)."
+      },
+      {
+        "q_no": 16,
+        "type": "mcq",
+        "chapter": "magnetics",
+        "topic": "motion-of-charged-particle-inside-magnetic-field",
+        "exact_archetype_or_formula": "r = mv/(qB) = sqrt(2m q V)/(qB) ratio for proton/deuteron/alpha OR crossed E-B velocity selector v = E/B",
+        "sample_predicted_stem": "A proton and an alpha particle are accelerated from rest through the same potential difference V and then enter a region of uniform magnetic field B perpendicular to their velocities. The ratio of the radius of the circular path of the alpha particle to that of the proton is: (1) sqrt(2) (2) 2 (3) 2 sqrt(2) (4) 1",
+        "confidence_pct": 40,
+        "reasoning": "Surged from 1 Q in 2023 to 9 Qs in 2024 (8/20 shifts, 55.6% MCQ / 44.4% NVQ). Crossed-field velocity selector and accelerated-ion circular radius ratios are top recurring 2024 templates."
+      },
+      {
+        "q_no": 17,
+        "type": "mcq",
+        "chapter": "laws-of-motion",
+        "topic": "newton's-laws-of-motion",
+        "exact_archetype_or_formula": "Connected blocks/pulley acceleration a = F_net / m_total, inclined plane with friction a = g(sin theta - mu cos theta), or limiting friction check",
+        "sample_predicted_stem": "A block of mass 5 kg rests on a rough inclined plane making an angle of 37 degrees with the horizontal (sin 37 = 3/5, cos 37 = 4/5). If the coefficient of static friction is 0.5 and kinetic friction is 0.4, taking g = 10 m/s^2, the acceleration of the block down the plane is: (1) 2.8 m/s^2 (2) 2.0 m/s^2 (3) 0 m/s^2 (4) 4.0 m/s^2",
+        "confidence_pct": 38,
+        "reasoning": "Raw 2024 rose 10->16 (12/20 shifts, +0.22/yr) with low NVQ% (22.8% all, 0% in 2024 top topics) plus +8 no-img adj for pulley/inclined-plane FBDs."
+      },
+      {
+        "q_no": 18,
+        "type": "mcq",
+        "chapter": "motion-in-a-straight-line",
+        "topic": "constant-acceleration-motion",
+        "exact_archetype_or_formula": "v^2 = u^2 + 2as stopping/ratio distance, s_n = u + a(n - 1/2), or piecewise v-t / a-t graph area & average velocity",
+        "sample_predicted_stem": "A body starts from rest with uniform acceleration alpha for time t_1 and immediately decelerates uniformly at rate beta to come to rest in total time T. The maximum velocity attained by the body during the journey is: (1) (alpha beta / (alpha + beta)) T (2) ((alpha + beta) / (alpha beta)) T (3) (alpha beta / 2(alpha + beta)) T (4) sqrt(alpha beta) T",
+        "confidence_pct": 35,
+        "reasoning": "Rising strongly (+0.43/yr, 14/20 shifts in 2024) +4 no-img adj for v-t/x-t graph stems. Constant-acceleration jumped 2->6 in 2024 alongside variable-acceleration 0->4."
+      },
+      {
+        "q_no": 19,
+        "type": "mcq",
+        "chapter": "electromagnetic-induction",
+        "topic": "magnetic-flux,-faraday's-and-lenz's-laws",
+        "exact_archetype_or_formula": "epsilon = -N d(B A cos theta)/dt for time-varying B(t) or rotating coil, or induced charge q = N DeltaPhi / R",
+        "sample_predicted_stem": "A circular coil of 100 turns and radius 10 cm lies with its plane perpendicular to a uniform magnetic field B(t) = (0.5 t^2 + 2t) T. Taking pi = 3.14 and total coil resistance 10 ohm, the magnitude of the induced current in the coil at t = 2 s is: (1) 1.256 A (2) 0.628 A (3) 0.126 A (4) 2.512 A",
+        "confidence_pct": 30,
+        "reasoning": "EMI shows steady upward slope (+0.21/yr, 15 raw + 4 loop/rail adj). Because motional-emf is 100% NVQ in 2024, Faraday's-law MCQ (66.7% MCQ in 2024) is the highest-EV EMI slot when Section B only holds 5 questions."
+      },
+      {
+        "q_no": 20,
+        "type": "mcq",
+        "chapter": "capacitor",
+        "topic": "capacitors-with-dielectric",
+        "exact_archetype_or_formula": "C_eq with dielectric slab insertion C = eps_0 A / (d - t + t/K), energy change U = Q^2/(2C) (isolated) vs (1/2)CV^2 (battery connected)",
+        "sample_predicted_stem": "A parallel plate air capacitor of capacitance 20 microfarad is charged to a potential difference of 100 V and then disconnected from the battery. A dielectric slab of dielectric constant K = 4 is now completely inserted between the plates. The change in electrostatic energy stored in the capacitor is: (1) -75 mJ (2) -25 mJ (3) +300 mJ (4) -100 mJ",
+        "confidence_pct": 28,
+        "reasoning": "Capacitor is significantly undercounted in no-img (+7 adj for circuit diagrams; adj 30Q: 0.75/shift, 25Q forecast: 0.60). Energy/charge conservation upon dielectric insertion is the single most frequent capacitor archetype (18/52 all-time Qs)."
+      },
+      {
+        "q_no": 21,
+        "type": "integer",
+        "chapter": "current-electricity",
+        "topic": "resistance-and-resistivity",
+        "exact_archetype_or_formula": "Wire stretching at constant volume R' = n^2 R combined with series/parallel cutting OR Wheatstone/meter bridge balance R1/R2 = l/(100-l)",
+        "sample_predicted_stem": "A uniform copper wire of resistance 12 ohm is stretched uniformly until its length becomes 2.5 times its original length at constant volume. It is then cut into 5 equal pieces which are connected in parallel across a 15 V DC battery of negligible internal resistance. The current drawn from the battery (in A) is ________.",
+        "confidence_pct": 26,
+        "reasoning": "Current electricity ranks #1 in expected Section B NVQ share (0.44 NVQ/shift after +17 circuit-diagram adjustment). resistance-and-resistivity hit 66.7% NVQ in 2024 (4 of 6 Qs) and clean integer circuit calculations are a staple of compulsory Section B. (Note: exact-Section-B % is tempered because Section B shrunk 10->5.)"
+      },
+      {
+        "q_no": 22,
+        "type": "integer",
+        "chapter": "properties-of-matter",
+        "topic": "mechanical-properties-of-solids",
+        "exact_archetype_or_formula": "Young's modulus elongation DeltaL = (T L)/(pi r^2 Y) for stacked wires / composite rods OR elastic energy density u = sigma^2 / (2Y)",
+        "sample_predicted_stem": "Two metal wires A and B of the same material have lengths in the ratio 2 : 3 and radii in the ratio 1 : 2. Wire A is fixed to a ceiling and carries a 3 kg block at its lower end; wire B is attached below the 3 kg block and carries a 6 kg block at its lower end. The ratio of the elongation of wire A to that of wire B is ________.",
+        "confidence_pct": 22,
+        "reasoning": "Properties of matter ranks #2 in expected Section B NVQ share (0.36 NVQ/shift). mechanical-properties-of-solids logged 10/20 shifts and 5 raw NVQs in 2024 (45.5% NVQ; Bernoulli/viscosity added 4 more), yielding exact integer ratios ideal for zero-choice Section B."
+      },
+      {
+        "q_no": 23,
+        "type": "integer",
+        "chapter": "simple-harmonic-motion",
+        "topic": "simple-harmonic-motion",
+        "exact_archetype_or_formula": "Spring-mass frequency f = (1/2pi) sqrt(k_eff / m) for cut/parallel/series springs OR SHM speed v = omega sqrt(A^2 - x^2) & KE=PE position",
+        "sample_predicted_stem": "A block of mass m suspended from a massless vertical spring of force constant k oscillates with frequency f_1. If the spring is cut into 4 equal parts, all 4 parts are connected in parallel, and a block of mass 4m is suspended from this parallel combination, the new oscillation frequency is f_2. The value of f_2 / f_1 is ________.",
+        "confidence_pct": 28,
+        "reasoning": "#1 SINGLE-TOPIC raw 2024 NVQ count in the entire Physics dataset: 10 of 13 Qs (76.9%!) were integer/NVQ across 13/20 shifts! Even with Section B cut from 10->5, SHM numericals remain the highest-probability integer slot."
+      },
+      {
+        "q_no": 24,
+        "type": "integer",
+        "chapter": "wave-optics",
+        "topic": "huygens-principle-and-interference-of-light",
+        "exact_archetype_or_formula": "YDSE fringe width beta = lambda D / d, optical-slab fringe shift (mu - 1)t = n*lambda, or intensity ratio I = I_max cos^2(delta/2)",
+        "sample_predicted_stem": "In a Young's double slit experiment using light of wavelength 6000 angstrom, the slit separation is 1.5 mm and the screen is 1.2 m away. When a thin transparent sheet of refractive index 1.5 is placed in front of one slit, the central bright fringe shifts to the position originally occupied by the 5th bright fringe. The thickness of the sheet (in micrometre) is ________.",
+        "confidence_pct": 24,
+        "reasoning": "Tied #2 single-topic raw 2024 NVQ count (8 of 11 Qs = 72.7% NVQ across 10/20 shifts, 44.4% NVQ all-time). YDSE integer problems are uniquely clean to design with zero rounding ambiguity."
+      },
+      {
+        "q_no": 25,
+        "type": "integer",
+        "chapter": "rotational-motion",
+        "topic": "combined-translational-and-rotational-motion",
+        "exact_archetype_or_formula": "Pure rolling acceleration a = g sin(theta) / (1 + I/(mR^2)), rotational-to-total KE ratio, OR angular momentum conservation I1 omega1 = I2 omega2",
+        "sample_predicted_stem": "A solid sphere of mass M and radius R rolls without slipping from rest down a rough inclined plane of inclination 30 degrees. If its linear acceleration down the incline is (5g / x), the value of x is ________.",
+        "confidence_pct": 22,
+        "reasoning": "Rotational motion has the #1 highest chapter-level NVQ% in all of Physics (58.8% all-time; combined-translational-and-rotational-motion was 5/5 = 100% NVQ in 2024, angular-momentum 4/6 = 66.7% NVQ) plus +7 no-img adj -> #4 expected NVQ/shift (0.30)."
+      }
+    ]
+  },
+  "chemistry": {
+    "subject": "chemistry",
+    "forecast_metadata": {
+      "forecast_type": "100% blind backtest (zero web access, zero post-2024 data)",
+      "source_files": [
+        "analysis/table_chemistry_2020_2024.md",
+        "analysis/topics_chemistry_2020_2024.md",
+        "analysis/stems_chemistry_2024.md"
+      ],
+      "historical_window": "2020-2024 (109 shifts; 20 shifts in 2024)",
+      "target_exam_pattern_2025": {
+        "total_questions": 25,
+        "section_a_mcq": 20,
+        "section_b_integer_nvq_compulsory": 5,
+        "optional_choice_in_section_b": false,
+        "syllabus": "Post-2024 rationalized syllabus (9 deleted chapters excluded)"
+      },
+      "effective_branch_split_25q": {
+        "inorganic_core_5_chapters": 8.05,
+        "physical_core_9_chapters": 7.55,
+        "organic_plus_biomolecules_7_chapters": 8.4,
+        "practical_chemistry_hybrid_1_chapter": 1.0,
+        "effective_total_inorganic_incl_salt_analysis": 8.4,
+        "effective_total_physical_incl_titrimetry": 7.85,
+        "effective_total_organic_incl_org_poc": 8.75,
+        "sum_check": 25.0
+      }
+    },
+    "data_basis": "Built exclusively from 2020-2024 empirical JEE Main Chemistry data (109 shifts, 2,311 total Qs; 20 shifts and 459 Qs in 2024). Three structural forces dominate the 2025 forecast: (1) Post-rationalization weight migration: Deleting 9 chapters that totaled 439 Qs across 2020-2023 (23.7% of the 1,852 pre-2024 corpus Qs; 443 incl. 4 stray 2024 Qs: isolation-of-elements 80, s-block 66, environmental-chemistry 64, hydrogen 62, polymers 43, solid-state 39, gaseous-state 32, plus near-zero surface-chemistry 44->2 and chemistry-in-everyday-life 9->2) concentrated 2024 raw share sharply into p-block-elements (2.38% -> 7.41%, +1.26/yr), chemical-bonding (5.62% -> 10.02%, +1.00/yr, 20/20 shifts), coordination-compounds (7.83% -> 10.46%, 20/20 shifts), d-and-f-block (5.78% -> 7.41%, +0.53/yr), periodic-table (3.62% -> 5.45%), basics-of-organic-chemistry (2.11% -> 5.01%, +0.46/yr), electrochemistry (4.54% -> 6.32%), redox-reactions (1.73% -> 3.27%), compounds-containing-nitrogen (1.78% -> 3.27%), and haloalkanes-and-haloarenes (0.54% -> 1.96%). (2) EXPLICIT NO-IMG DATASET ADJUSTMENT (CRITICAL): The 2024 corpus contains 459 Qs across 20 shifts (22.95 Q/s) out of 600 nominal questions (30 Q/s: 20 MCQ + 10 NVQ) — missing 141 Qs (~7.05 Q/s, or 23.5% of the paper). Raw 2024 branch sums reveal massive asymmetric undercounting: Inorganic captured 187 Qs (9.35 Q/s) and Physical captured 162 Qs (8.10 Q/s), whereas ALL 7 Organic+Biomolecules chapters plus POC captured only 106 Qs (5.30 Q/s; only 4.40 Q/s excluding POC!). Specifically, hydrocarbons recorded just 3 Qs in 20 shifts (0.15 Q/s!), haloalkanes-and-haloarenes 9 Qs (0.45 Q/s), aldehydes-ketones-and-carboxylic-acids 9 Qs (0.45 Q/s), and alcohols-phenols-and-ethers 10 Qs (0.50 Q/s, heavily skewed to 9 phenol text Qs vs 1 alcohol and 0 ether Qs!). This happens because bond-line skeletal structures, cyclic rings, stereochemistry wedges, A->B->C reaction schemes, and Haworth/Fischer carbohydrate drawings are predominantly embedded as images and filtered out by no-img. We estimate ~4.45 Q/s of the missing 7.05 Q/s belongs to Organic+Biomolecules (~48% image-filtered), ~1.6 Q/s to Physical (graphs, titration curves, kinetics data tables, cell diagrams), and ~1.0 Q/s to Inorganic (image-rendered Match-List tables and complex structures), implying a true 2024 30-Q split of roughly ~10.5 Inorganic / ~10.0 Physical / ~9.5 Organic+Bio. We thoughtfully restored those missing Organic weights in our 2025 forecast (raising the 7 Organic+Bio chapters from 4.40 raw to 8.40 Q/s in 25 Qs, rather than naively scaling 0.15 Q/s for hydrocarbons). (3) 2025 Exam Pattern Shift (20 MCQ + 10 NVQ -> 20 MCQ + 5 Compulsory NVQ): Eliminating 5 optional NVQ slots cuts Section B by 50% while leaving Section A (20 MCQs) intact. Because Physical Chemistry chapters carry very high historical NVQ rates (chemical-kinetics 83.3%, thermodynamics 80.6%, solutions 77.8%, some-basic-concepts 72.8%, chemical-equilibrium 69.0%, electrochemistry 64.6%, ionic-equilibrium 51.6%) versus low NVQ rates in Inorganic (periodic-table 4.3%, p-block 9.0%, d-f 24.1%, coordination 30.6%, bonding 38.0%) and Organic (haloalkanes 15.8%, alcohols/phenols 16.2%, biomolecules 22.7%, GOC 24.2%), the format cut disproportionately compresses Physical Q-counts (from ~10.0/30 to ~7.85/25 incl. titrimetry) even after mild rebalancing of ~1 Physical conceptual MCQ, while boosting relative survival of MCQ-heavy Inorganic (~8.40/25 incl. salt analysis) and Organic+Bio (~8.75/25 incl. organic POC).",
+    "chapter_weight_forecast": [
+      {
+        "chapter": "coordination-compounds",
+        "expected_q_per_shift": 2.0,
+        "confidence_range": "1.5 - 2.5",
+        "trend_2020_2024": "193 total (31, 38, 30, 46, 48); Sh% 7.83% -> 10.46% (+2.63pp); 20/20 shifts in 2024; AvgQ/S(24) 2.40; NVQ% 30.6%; slope -0.01/yr (jump driven by syllabus cut)",
+        "rationale": "Single highest-weight chapter in JEE Main Chemistry with 100% shift presence (20/20 in 2024). Low-to-moderate NVQ% (30.6%) keeps it well protected under the 20 MCQ + 5 NVQ pattern. CFT alone delivered 24 Qs in 2024 (14/20 shifts), supplemented by VBT/Werner (7), applications/organometallics (8), and isomerism (4). Mildly scaled from 2.40/30 to 2.00/25."
+      },
+      {
+        "chapter": "chemical-bonding-and-molecular-structure",
+        "expected_q_per_shift": 1.9,
+        "confidence_range": "1.4 - 2.4",
+        "trend_2020_2024": "150 total (15, 28, 29, 32, 46); Sh% 5.62% -> 10.02% (+4.40pp); 20/20 shifts in 2024; AvgQ/S(24) 2.30; NVQ% 38.0%; slope +1.00/yr",
+        "rationale": "Second-highest chapter and 100% shift presence (20/20), with the second-strongest multi-year upward slope (+1.00/yr). VSEPR/hybridization (17 Qs, 15/20), MOT (11 Qs, 72.7% NVQ in 2024!), and dipole moment (8 Qs, 50% NVQ) routinely fill both an MCQ slot and a prime integer-counting NVQ slot. Scaled from 2.30/30 to 1.90/25."
+      },
+      {
+        "chapter": "basics-of-organic-chemistry",
+        "expected_q_per_shift": 1.85,
+        "confidence_range": "1.2 - 2.5",
+        "trend_2020_2024": "62 total (6, 13, 13, 7, 23); Sh% 2.11% -> 5.01% (+2.90pp); 15/20 shifts in 2024; AvgQ/S(24) 1.15 raw; NVQ% 24.2%; slope +0.46/yr",
+        "rationale": "Raw 2024 count (1.15 Q/s) surged +137% share even under severe no-img filtering. In actual exams, IUPAC naming, resonance/aromaticity/carbocation stability, acid-base ranking, conformational/geometrical/optical isomerism, and purification heavily rely on skeletal structures filtered out by no-img. Low NVQ% (24.2%) also favors retention in the 20 MCQ format; adjusted upward from 1.15 raw to 1.85."
+      },
+      {
+        "chapter": "d-and-f-block-elements",
+        "expected_q_per_shift": 1.6,
+        "confidence_range": "1.1 - 2.1",
+        "trend_2020_2024": "141 total (12, 36, 29, 30, 34); Sh% 5.78% -> 7.41% (+1.63pp); 18/20 shifts in 2024; AvgQ/S(24) 1.70; NVQ% 24.1%; slope +0.53/yr",
+        "rationale": "Core Inorganic beneficiary of deleting Metallurgy, s-Block, and Hydrogen; 18/20 shift presence in 2024 with strong +0.53/yr slope and low NVQ% (24.1%). Properties of transition elements (16 Qs, 14/20), KMnO4/K2Cr2O7 compounds (10 Qs, 8/20), and lanthanoids/actinoids (8 Qs, 7/20) anchor at least 1-2 Qs per shift. Slightly scaled from 1.70/30 to 1.60/25 due to high MCQ survival."
+      },
+      {
+        "chapter": "p-block-elements",
+        "expected_q_per_shift": 1.5,
+        "confidence_range": "1.0 - 2.0",
+        "trend_2020_2024": "78 total (4, 10, 17, 13, 34); Sh% 2.38% -> 7.41% (+5.03pp); 18/20 shifts in 2024; AvgQ/S(24) 1.70; NVQ% 9.0%; slope +1.26/yr",
+        "rationale": "Steepest surge in the entire dataset (+1.26/yr slope; 2.38% -> 7.41%) because post-rationalization NTA pivoted sharply to general Group 13-18 trends, electronic configurations, inert-pair effect, oxidation state stability, hydrides, and oxide acidity/amphotericity (notice Group 16 jumped 3 -> 12 Qs!). Ultra-low NVQ% (9.0%) protects it in 20+5 format; mildly tempered from 1.70 to 1.50 for partial mean reversion."
+      },
+      {
+        "chapter": "aldehydes-ketones-and-carboxylic-acids",
+        "expected_q_per_shift": 1.25,
+        "confidence_range": "0.8 - 1.8",
+        "trend_2020_2024": "35 total (3, 13, 6, 4, 9); Sh% 1.40% -> 1.96% (+0.56pp); 9/20 shifts in 2024; AvgQ/S(24) 0.45 raw; NVQ% 40.0%; slope +0.01/yr",
+        "rationale": "Heavily undercounted by no-img (~2.8x correction applied). Nearly all multi-step carbonyl synthesis schemes, aldol/cross-aldol/Cannizzaro condensations, Grignard additions, decarboxylation, and Haloform/Tollen's conversions use drawn skeletal structures. Even raw share rose +40% post-rationalization; restored to 1.25 as the flagship functional-group Organic chapter."
+      },
+      {
+        "chapter": "electrochemistry",
+        "expected_q_per_shift": 1.2,
+        "confidence_range": "0.8 - 1.6",
+        "trend_2020_2024": "113 total (14, 22, 23, 25, 29); Sh% 4.54% -> 6.32% (+1.78pp); 17/20 shifts in 2024; AvgQ/S(24) 1.45; NVQ% 64.6%; slope +0.31/yr",
+        "rationale": "Strongest retained Physical Chemistry chapter in 2024 (29 Qs, 17/20 shifts, rising +0.31/yr). Critically, 2024 topic-level NVQ% diversified downward (EMF 36.4% NVQ, conductance/electrolysis 50% NVQ, batteries/fuel cells 0% NVQ), giving it both a strong Section B NVQ slot and MCQ viability even as Section B shrinks to 5 Qs. Adjusted from 1.45/30 to 1.20/25."
+      },
+      {
+        "chapter": "compounds-containing-nitrogen",
+        "expected_q_per_shift": 1.15,
+        "confidence_range": "0.7 - 1.6",
+        "trend_2020_2024": "48 total (2, 14, 10, 7, 15); Sh% 1.78% -> 3.27% (+1.49pp); 11/20 shifts in 2024; AvgQ/S(24) 0.75 raw; NVQ% 29.2%; slope +0.39/yr",
+        "rationale": "Strong raw growth post-rationalization (+84% share, +0.39/yr), led by aromatic amines (7 Qs) and diazonium salts (7 Qs, 6/20 shifts). Text-based aniline Statement questions survived no-img better than aliphatic amine/coupling reaction flowcharts, warranting a modest ~1.5x image adjustment to 1.15 in 2025."
+      },
+      {
+        "chapter": "some-basic-concepts-of-chemistry",
+        "expected_q_per_shift": 1.1,
+        "confidence_range": "0.7 - 1.5",
+        "trend_2020_2024": "151 total (19, 35, 35, 35, 27); Sh% 6.70% -> 5.88% (-0.82pp); 19/20 shifts in 2024; AvgQ/S(24) 1.35; NVQ% 72.8%; slope -0.19/yr",
+        "rationale": "Rock-steady 19/20 shift presence in 2024 (concentration terms 12, mole concept 9, stoichiometry 6), but 72.8% historical NVQ% exposes it to the Section B cut from 10 to 5 NVQs. Partly insulated because temperature-dependence of molarity/molality and limiting-reagent questions frequently appear as MCQs (41.7% MCQ for concentration terms in 2024). Forecast 1.10/25."
+      },
+      {
+        "chapter": "biomolecules",
+        "expected_q_per_shift": 1.1,
+        "confidence_range": "0.7 - 1.5",
+        "trend_2020_2024": "88 total (11, 23, 20, 15, 19); Sh% 3.73% -> 4.14% (+0.41pp); 17/20 shifts in 2024; AvgQ/S(24) 0.95 raw; NVQ% 22.7%; slope -0.11/yr",
+        "rationale": "Consistently present (17/20 shifts in 2024) with low NVQ% (22.7%). Absorbs modest memory/biopolymer trivia after Polymers and Everyday Life were deleted. Slight upward adjustment from 0.95 raw accounts for omitted Haworth/Fischer carbohydrate and amino acid structures in no-img."
+      },
+      {
+        "chapter": "alcohols-phenols-and-ethers",
+        "expected_q_per_shift": 1.1,
+        "confidence_range": "0.6 - 1.6",
+        "trend_2020_2024": "37 total (2, 6, 8, 11, 10); Sh% 1.46% -> 2.18% (+0.72pp); 8/20 shifts in 2024; AvgQ/S(24) 0.50 raw; NVQ% 16.2%; slope +0.39/yr",
+        "rationale": "Textbook diagnostic of no-img distortion: in 2024 raw data, phenols logged 9 text Qs while alcohols logged only 1 and ethers logged 0! Aliphatic alcohol dehydration, Lucas test, oxidation, and ether HI cleavage / Williamson synthesis are heavily drawn as bond-line diagrams. Adjusted ~2.2x from 0.50 raw to 1.10 (also aided by 16.2% low NVQ%)."
+      },
+      {
+        "chapter": "periodic-table-and-periodicity",
+        "expected_q_per_shift": 1.05,
+        "confidence_range": "0.7 - 1.5",
+        "trend_2020_2024": "92 total (17, 20, 15, 15, 25); Sh% 3.62% -> 5.45% (+1.83pp); 15/20 shifts in 2024; AvgQ/S(24) 1.25; NVQ% 4.3%; slope -0.25/yr",
+        "rationale": "Lowest NVQ% in all of Chemistry (4.3%), meaning virtually zero exposure to the Section B cut from 10 to 5 NVQs. Surged from 15 to 25 Qs in 2024 after s-Block deletion shifted periodic property trends here (10 Qs features, 7 Qs IE, 4 Qs EGE). Tempered slightly from 1.25 to 1.05 for 30->25 scaling and slight mean reversion (2021-23 were lower)."
+      },
+      {
+        "chapter": "structure-of-atom",
+        "expected_q_per_shift": 1.05,
+        "confidence_range": "0.7 - 1.4",
+        "trend_2020_2024": "110 total (12, 25, 25, 26, 22); Sh% 4.75% -> 4.79% (+0.04pp); 18/20 shifts in 2024; AvgQ/S(24) 1.10; NVQ% 45.5%; slope +0.12/yr",
+        "rationale": "Remarkably stable across all 5 years (~4.8% share, 18/20 shifts in 2024, +0.12/yr). Balanced MCQ/NVQ profile (45.5% NVQ; quantum numbers/orbitals alone had 7 Qs across 7/20 shifts) insulates it from the 10->5 Section B reduction far better than kinetics or thermodynamics. Forecast 1.05."
+      },
+      {
+        "chapter": "haloalkanes-and-haloarenes",
+        "expected_q_per_shift": 1.0,
+        "confidence_range": "0.5 - 1.5",
+        "trend_2020_2024": "19 total (1, 4, 1, 4, 9); Sh% 0.54% -> 1.96% (+1.42pp); 8/20 shifts in 2024; AvgQ/S(24) 0.45 raw; NVQ% 15.8%; slope +0.32/yr",
+        "rationale": "More than tripled raw share post-rationalization (0.54% -> 1.96%, +0.32/yr), with haloalkanes driving 8/9 Qs in 2024. SN1/SN2 reactivity, stereochemical inversion/racemization, E1/E2 elimination, and aryl halide reactions rely heavily on drawn bond-line substrates omitted by no-img. Low NVQ% (15.8%) keeps it robust in 20 MCQs; adjusted ~2.2x to 1.00."
+      },
+      {
+        "chapter": "practical-organic-chemistry",
+        "expected_q_per_shift": 1.0,
+        "confidence_range": "0.5 - 1.5",
+        "trend_2020_2024": "79 total (5, 23, 17, 16, 18); Sh% 3.29% -> 3.92% (+0.63pp); 14/20 shifts in 2024; AvgQ/S(24) 0.90 raw; NVQ% 29.1%; slope +0.31/yr",
+        "rationale": "Hybrid syllabus unit ('Principles Related to Practical Chemistry') covering qualitative salt analysis (6 Qs in 2024, 0% NVQ), organic/inorganic preparation & functional group detection (6 Qs), titrimetry (3 Qs), and physical chemistry experiments (3 Qs, newly rising in 2024!). Rising +0.31/yr with 14/20 shift presence; forecast 1.00 (~0.35 Inorg / 0.30 Phys / 0.35 Org)."
+      },
+      {
+        "chapter": "thermodynamics",
+        "expected_q_per_shift": 0.95,
+        "confidence_range": "0.6 - 1.3",
+        "trend_2020_2024": "98 total (13, 23, 21, 21, 20); Sh% 4.21% -> 4.36% (+0.15pp); 18/20 shifts in 2024; AvgQ/S(24) 1.00; NVQ% 80.6%; slope -0.10/yr",
+        "rationale": "Consistent 18/20 shift presence across 2024 (Hess/enthalpies 7, entropy/Gibbs 6, First Law 6). Very high NVQ% (80.6%; 83-86% in 2024!) makes it vulnerable to the 10->5 Section B reduction, but NTA keeps ~1 thermo slot near-mandatory by shifting select First Law/Gibbs sign questions into MCQ format plus keeping 1 NVQ slot frequently. Forecast 0.95."
+      },
+      {
+        "chapter": "hydrocarbons",
+        "expected_q_per_shift": 0.95,
+        "confidence_range": "0.5 - 1.4",
+        "trend_2020_2024": "25 total (2, 10, 3, 7, 3); Sh% 1.19% -> 0.65% (-0.54pp); 3/20 shifts in 2024; AvgQ/S(24) 0.15 raw; NVQ% 24.0%; slope -0.06/yr",
+        "rationale": "Most severely undercounted chapter in the no-img corpus (only 3 Qs across 20 shifts in 2024!). Alkene/alkyne addition, ozonolysis, hydroboration-oxidation, Friedel-Crafts, free-radical halogenation, and aromatic EAS pathways are almost always written with skeletal structures excluded by no-img. Adjusted thoughtfully to ~0.95 (~1 Q/shift, conservatively below carbonyls/GOC rather than ignoring empirical caution)."
+      },
+      {
+        "chapter": "chemical-kinetics-and-nuclear-chemistry",
+        "expected_q_per_shift": 0.85,
+        "confidence_range": "0.5 - 1.2",
+        "trend_2020_2024": "90 total (11, 21, 21, 20, 17); Sh% 3.94% -> 3.70% (-0.24pp); 17/20 shifts in 2024; AvgQ/S(24) 0.85; NVQ% 83.3%; slope -0.07/yr",
+        "rationale": "Highest NVQ% (83.3%; integrated rate law 87.5% NVQ in 2024) among retained chapters, facing headwinds from the 10->5 Section B reduction. Offset partly by 17/20 shift consistency in 2024 and minor no-img loss on Arrhenius/concentration-time graphs and experimental tables. Likely holds ~0.85 Q/shift as a top-4 Section B integer mainstay (nuclear chemistry portion effectively negligible)."
+      },
+      {
+        "chapter": "solutions",
+        "expected_q_per_shift": 0.75,
+        "confidence_range": "0.4 - 1.1",
+        "trend_2020_2024": "90 total (9, 25, 21, 22, 13); Sh% 4.16% -> 2.83% (-1.33pp); 13/20 shifts in 2024; AvgQ/S(24) 0.65; NVQ% 77.8%; slope -0.12/yr",
+        "rationale": "2024 dipped unusually low (13 Qs vs 21-25 in 2021-2023), partly from random shift fluctuation and filtered Raoult/vapour-pressure graphs. Although 77.8% NVQ% exposes it to Section B shrinkage, partial mean reversion toward its 90-total baseline plus ΔTf/ΔTb numerical staples support 0.75 Q/shift."
+      },
+      {
+        "chapter": "redox-reactions",
+        "expected_q_per_shift": 0.65,
+        "confidence_range": "0.3 - 1.0",
+        "trend_2020_2024": "47 total (7, 7, 8, 10, 15); Sh% 1.73% -> 3.27% (+1.54pp); 11/20 shifts in 2024; AvgQ/S(24) 0.75; NVQ% 48.9%; slope +0.20/yr",
+        "rationale": "Steadily climbing (7 -> 7 -> 8 -> 10 -> 15 Qs; +0.20/yr), absorbing oxidation-state and redox-balancing weight vacated by Hydrogen (H2O2). Balanced MCQ/NVQ split (48.9% NVQ; oxidation/reduction types 0% NVQ in 2024!) helps it retain strong presence at 0.65 Q/shift."
+      },
+      {
+        "chapter": "chemical-equilibrium",
+        "expected_q_per_shift": 0.5,
+        "confidence_range": "0.2 - 0.8",
+        "trend_2020_2024": "58 total (7, 18, 11, 12, 10); Sh% 2.59% -> 2.18% (-0.41pp); 10/20 shifts in 2024; AvgQ/S(24) 0.50; NVQ% 69.0%; slope -0.17/yr",
+        "rationale": "Modestly declining chapter (slope -0.17/yr, 10/20 shifts in 2024). High overall NVQ% (69.0%) creates pressure under 5-NVQ Section B, though 2024 law-of-mass-action questions softened to 22.2% NVQ (more conceptual Kp/Kc/Le Chatelier MCQs). Forecast held at 0.50 Q/shift."
+      },
+      {
+        "chapter": "ionic-equilibrium",
+        "expected_q_per_shift": 0.5,
+        "confidence_range": "0.2 - 0.8",
+        "trend_2020_2024": "64 total (11, 15, 16, 13, 9); Sh% 2.97% -> 1.96% (-1.01pp); 8/20 shifts in 2024; AvgQ/S(24) 0.45; NVQ% 51.6%; slope -0.45/yr",
+        "rationale": "Fastest-declining retained chapter in Chemistry (slope -0.45/yr; 16 -> 13 -> 9 Qs, 8/20 shifts in 2024). With buffer/pH/Ksp competing for only 5 Section B integer slots against kinetics, thermo, electrochemistry, and solutions, weight stays low at 0.50 Q/shift (slight buffer above 0.45 raw for omitted titration-curve images)."
+      }
+    ],
+    "deleted_chapters_predicted_zero": [
+      {
+        "chapter": "gaseous-state",
+        "also_known_as": "States of Matter",
+        "historical_2020_2023": 32,
+        "count_2024": 0,
+        "predicted_2025": 0.0,
+        "note": "Completely absent in 2024 (0/20 shifts) after NTA deletion."
+      },
+      {
+        "chapter": "solid-state",
+        "also_known_as": "The Solid State",
+        "historical_2020_2023": 39,
+        "count_2024": 0,
+        "predicted_2025": 0.0,
+        "note": "Completely absent in 2024 (0/20 shifts) after NTA deletion."
+      },
+      {
+        "chapter": "surface-chemistry",
+        "also_known_as": "Surface Chemistry",
+        "historical_2020_2023": 44,
+        "count_2024": 2,
+        "predicted_2025": 0.0,
+        "note": "Deleted from syllabus; 2 stray adsorption-tagged Qs appeared in 2024 (0.44% vs 2.38% in 2020-23, colloids dropped 42->0), representing minor syllabus-boundary/tagging bleed. Predicted 0 in 2025."
+      },
+      {
+        "chapter": "isolation-of-elements",
+        "also_known_as": "Metallurgy / General Principles and Processes of Isolation of Elements",
+        "historical_2020_2023": 80,
+        "count_2024": 0,
+        "predicted_2025": 0.0,
+        "note": "Largest deleted chapter (80 Qs pre-2024, 4.32% share); completely absent (0/20) in 2024."
+      },
+      {
+        "chapter": "hydrogen",
+        "also_known_as": "Hydrogen",
+        "historical_2020_2023": 62,
+        "count_2024": 0,
+        "predicted_2025": 0.0,
+        "note": "Completely absent in 2024 (0/20 shifts); minor H2O2 redox concepts migrated to redox-reactions."
+      },
+      {
+        "chapter": "s-block-elements",
+        "also_known_as": "s-Block Elements",
+        "historical_2020_2023": 66,
+        "count_2024": 0,
+        "predicted_2025": 0.0,
+        "note": "Completely absent in 2024 (0/20 shifts); general periodic trends absorbed by periodic-table-and-periodicity and d-and-f-block."
+      },
+      {
+        "chapter": "environmental-chemistry",
+        "also_known_as": "Environmental Chemistry",
+        "historical_2020_2023": 64,
+        "count_2024": 0,
+        "predicted_2025": 0.0,
+        "note": "Completely absent in 2024 (0/20 shifts)."
+      },
+      {
+        "chapter": "polymers",
+        "also_known_as": "Polymers",
+        "historical_2020_2023": 43,
+        "count_2024": 0,
+        "predicted_2025": 0.0,
+        "note": "Completely absent in 2024 (0/20 shifts)."
+      },
+      {
+        "chapter": "chemistry-in-everyday-life",
+        "also_known_as": "Chemistry in Everyday Life",
+        "historical_2020_2023": 9,
+        "count_2024": 2,
+        "predicted_2025": 0.0,
+        "note": "Deleted from syllabus; 2 stray Qs (1 cleansing-agents, 1 chemicals-in-medicines) appeared in 2024 due to platform tagging overlap/residual boundary wording. Predicted 0 in 2025."
+      }
+    ],
+    "predicted_paper_25q": [
+      {
+        "q_no": 1,
+        "type": "mcq",
+        "chapter": "coordination-compounds",
+        "topic": "crystal-field-theory-(cft)",
+        "exact_archetype_or_formula": "High-spin vs low-spin classification, CFSE (Δo vs P), unpaired e- / spin-only μ = sqrt(n(n+2)) BM, and d-d colour in octahedral/tetrahedral complexes",
+        "sample_predicted_stem": "[Co(NH3)6]3+ and [CoF6]3- are respectively classified as which of the following regarding spin state and magnetic behaviour?",
+        "confidence_pct": 76,
+        "reasoning": "#1 topic in ALL of Chemistry in 2024 (24 Qs, 14/20 shifts = 70% shift presence; 72 total 2020-24; 25% NVQ in 2024). Nearly three-quarters of 2024 shifts tested CFT spin state, spectrochemical ligand ordering, or d-d transition colour."
+      },
+      {
+        "q_no": 2,
+        "type": "mcq",
+        "chapter": "coordination-compounds",
+        "topic": "warner's-theory-and-valence-bond-theory",
+        "exact_archetype_or_formula": "Inner-orbital (d2sp3) vs outer-orbital (sp3d2) vs square-planar (dsp2) / tetrahedral (sp3) hybridization & Statement I/II limitations of VBT vs CFT (alternate: chelate/organometallic DMG/EDTA applications)",
+        "sample_predicted_stem": "Given below are two statements: Statement (I): [Ni(CN)4]2- is square planar and diamagnetic, whereas [NiCl4]2- is tetrahedral and paramagnetic. Statement (II): Valence Bond Theory quantitatively distinguishes weak-field and strong-field anionic ligands and explains the temperature dependence of magnetic data. Choose the correct option.",
+        "confidence_pct": 42,
+        "reasoning": "Coordination compounds averages 2.00 Q/shift, making a second MCQ highly likely. VBT/Werner has 46 total Qs (7 in 2024, 14.3% NVQ), while applications/organometallics surged to 8 Qs in 2024 (0% NVQ); both strongly favor Section A MCQ format."
+      },
+      {
+        "q_no": 3,
+        "type": "mcq",
+        "chapter": "chemical-bonding-and-molecular-structure",
+        "topic": "hybridization-and-vsepr-theory",
+        "exact_archetype_or_formula": "Match List-I (molecules/interhalogens/xenon fluorides) with List-II (molecular geometry & central-atom hybridization via steric number SN = bp + lp)",
+        "sample_predicted_stem": "Match List-I with List-II: (A) SF4, (B) BrF5, (C) ClF3, (D) XeF4 — with geometries: (I) Square planar, (II) See-saw, (III) Square pyramidal, (IV) T-shaped. Choose the correct match.",
+        "confidence_pct": 74,
+        "reasoning": "#2 topic in ALL of Chemistry in 2024 (17 Qs, 15/20 shifts = 75% shift presence; 66 total 2020-24; 29.4% NVQ in 2024). Match-List VSEPR shape/hybridization identification is a signature NTA Section A MCQ template."
+      },
+      {
+        "q_no": 4,
+        "type": "mcq",
+        "chapter": "d-and-f-block-elements",
+        "topic": "properties-of-transition-elements",
+        "exact_archetype_or_formula": "Assertion-Reason on E°(M3+/M2+) aqueous redox stability (Cr2+ reducing vs Mn3+ oxidizing, half-filled t2g^3 / d5), d10 configurations, or anomalous electronic configurations",
+        "sample_predicted_stem": "Given below are two statements: Assertion (A): In aqueous solution, Cr2+ acts as a strong reducing agent while Mn3+ acts as a strong oxidizing agent. Reason (R): Cr2+ (3d4) gains stability on losing an electron to attain half-filled t2g^3 configuration in Cr3+, whereas Mn3+ (3d4) gains stability on accepting an electron to attain half-filled 3d5 configuration in Mn2+.",
+        "confidence_pct": 68,
+        "reasoning": "#3 topic in ALL of Chemistry in 2024 (16 Qs, 14/20 shifts = 70% shift presence; 56 total 2020-24; 31.2% NVQ in 2024). Mirrors exact 2024 Assertion-Reason stem pattern from stems_chemistry_2024.md."
+      },
+      {
+        "q_no": 5,
+        "type": "mcq",
+        "chapter": "d-and-f-block-elements",
+        "topic": "important-compounds-of-transition-elements",
+        "exact_archetype_or_formula": "K2Cr2O7 chromyl chloride test (NaCl + K2Cr2O7 + conc. H2SO4 -> CrO2Cl2 -> Na2CrO4) & KMnO4/K2MnO4 disproportionation/redox (alternate: Ce4+/Eu2+ lanthanoid configuration)",
+        "sample_predicted_stem": "NaCl reacts with conc. H2SO4 and K2Cr2O7 to evolve reddish-brown fumes (B), which when passed into aqueous NaOH give a yellow solution (C). Compounds (B) and (C) are respectively:",
+        "confidence_pct": 46,
+        "reasoning": "Important compounds of transition elements tallied 53 total Qs and 10 Qs in 2024 (8/20 shifts, 20% NVQ). Inner-transition elements (8 Qs in 2024, 7/20 shifts, e.g., Ce4+ noble-gas config & lanthanoid contraction) is a close alternate for this second d/f-block slot."
+      },
+      {
+        "q_no": 6,
+        "type": "mcq",
+        "chapter": "p-block-elements",
+        "topic": "group-16-elements-(oxygen-family)",
+        "exact_archetype_or_formula": "Statement (I)/(II) on inert-pair effect, oxidation-state stability (+4 vs +6 / -2), hydride trends (acidic/reducing/BP), or amphoteric oxide classification (Al2O3, PbO2, SnO2, Ga2O3)",
+        "sample_predicted_stem": "Given below are two statements: Statement (I): Oxygen, being the first member of Group 16, exhibits only the -2 oxidation state in all its compounds. Statement (II): In Group 16 hydrides (H2E), thermal stability decreases and acidic character increases from H2O to H2Te. Choose the correct option.",
+        "confidence_pct": 50,
+        "reasoning": "p-block erupted from 2.38% to 7.41% (+1.26/yr slope, 18/20 shifts, 9.0% NVQ). Group 16 led all p-block groups with 12 Qs in 2024 (9/20 shifts, surging from 3 in 2023 to 12 in 2024!). General periodic/oxidation-state/oxide-nature Statement questions cleanly fit the rationalized syllabus."
+      },
+      {
+        "q_no": 7,
+        "type": "mcq",
+        "chapter": "periodic-table-and-periodicity",
+        "topic": "ionization-energy",
+        "exact_archetype_or_formula": "Anomalous IE1 / IE2 / IE3 ordering (Be > B, N > O, half-filled/fully-filled subshells, 3d-series IE3 jump at Mn within {Cr, Mn, Fe, Co}, and Period-2/3 EGE1 Cl > F exception)",
+        "sample_predicted_stem": "Among the transition elements Cr, Mn, Fe, and Co, the element having the highest third ionization enthalpy (IE3) is:",
+        "confidence_pct": 44,
+        "reasoning": "Periodic table jumped to 25 Qs in 2024 (15/20 shifts = 75% chapter presence) with only 4.3% NVQ — virtually guaranteed MCQ. Ionization energy (7 Qs in 2024, 6/20 shifts, 26 total, 0% NVQ) and periodic table features (10 Qs in 2024, 9/20 shifts, 10% NVQ) dominate."
+      },
+      {
+        "q_no": 8,
+        "type": "mcq",
+        "chapter": "electrochemistry",
+        "topic": "electrochemical-series,-cell-and-their-emf",
+        "exact_archetype_or_formula": "Standard reduction potential E° ordering for oxidizing/reducing strength, spontaneity ΔG° = -nFE°cell (alternate: lead-storage/dry/fuel cell anode-cathode reactions)",
+        "sample_predicted_stem": "Given E° values at 298 K: MnO4-/Mn2+ = +1.51 V, Cl2/Cl- = +1.36 V, Cr2O7^2-/Cr3+ = +1.33 V, Fe3+/Fe2+ = +0.77 V. Which of the following is the strongest reducing agent in aqueous solution?",
+        "confidence_pct": 48,
+        "reasoning": "EMF/electrochemical series had 61 total Qs and 11 Qs in 2024 (9/20 shifts), with 63.6% MCQ format in 2024! Batteries/fuel cells also climbed to 4 Qs in 2024 (all MCQ, 0% NVQ) as a rising alternate."
+      },
+      {
+        "q_no": 9,
+        "type": "mcq",
+        "chapter": "structure-of-atom",
+        "topic": "quantum-numbers-and-orbitals",
+        "exact_archetype_or_formula": "Valid 4-quantum-number tuple (n, l, ml, ms) for valence electron; radial nodes = n - l - 1, angular nodes = l, total nodes = n - 1",
+        "sample_predicted_stem": "The correct set of four quantum numbers (n, l, ml, ms) for the valence electron of a rubidium atom (Z = 37) is:",
+        "confidence_pct": 44,
+        "reasoning": "Structure of atom maintains 18/20 shift presence (4.79% share in 2024). Quantum numbers & orbitals was the #1 atomic-structure topic in 2024 (7 Qs across 7/20 shifts, 57.1% MCQ), matching exact 2024 Rb (Z=37) archetype."
+      },
+      {
+        "q_no": 10,
+        "type": "mcq",
+        "chapter": "some-basic-concepts-of-chemistry",
+        "topic": "concentration-terms",
+        "exact_archetype_or_formula": "Temperature-independence of mass-based concentration terms (m, χ, % w/w) vs volume-based terms (M, N, % w/v); or stoichiometry/limiting-reagent/empirical-formula MCQ",
+        "sample_predicted_stem": "Which of the following concentration terms changes with change in temperature? (1) Molality (2) Mole fraction (3) Molarity (4) Mass percentage (% w/w)",
+        "confidence_pct": 58,
+        "reasoning": "Concentration terms is the #5 overall topic in 2024 (12 Qs, 11/20 shifts, 61 total) and shifted to 41.7% MCQ in 2024 (from 27.9% historically). Because Section B shrinks to 5 NVQs, NTA retains mole/concentration coverage heavily via this exact MCQ slot."
+      },
+      {
+        "q_no": 11,
+        "type": "mcq",
+        "chapter": "redox-reactions",
+        "topic": "oxidation-and-reduction-reactions",
+        "exact_archetype_or_formula": "Identifying disproportionation vs comproportionation/intramolecular redox; oxidation-number change & n-factor (alternate: Kp/Kc MCQ or pH/Ksp ionic equilibrium)",
+        "sample_predicted_stem": "Which of the following reactions is NOT a disproportionation reaction? (1) 2H2O2 -> 2H2O + O2 (2) Cl2 + 2OH- -> Cl- + ClO- + H2O (3) P4 + 3NaOH + 3H2O -> PH3 + 3NaH2PO2 (4) 2KClO3 -> 2KCl + 3O2",
+        "confidence_pct": 34,
+        "reasoning": "Redox reactions climbed steeply from 7 -> 15 Qs (2024: 11/20 shifts, +0.20/yr), beating both chemical equilibrium (10 Qs, -0.17/yr) and ionic equilibrium (9 Qs, -0.45/yr). Specifically, oxidation-and-reduction-reactions hit 5/20 shifts in 2024 with 0% NVQ! Runner-up alternate: Le Chatelier / Kp-Kc MCQ from chemical-equilibrium."
+      },
+      {
+        "q_no": 12,
+        "type": "mcq",
+        "chapter": "basics-of-organic-chemistry",
+        "topic": "electron-displacement-effect",
+        "exact_archetype_or_formula": "Acidic strength of substituted phenols/carboxylic acids, basicity of substituted amines, carbocation/carbanion stability via +I/-I, +M/-M, hyperconjugation, and Huckel (4n+2)π aromaticity",
+        "sample_predicted_stem": "The correct decreasing order of acidic strength among the following compounds is: (A) p-nitrophenol, (B) o-nitrophenol, (C) m-nitrophenol, (D) phenol, (E) p-cresol.",
+        "confidence_pct": 48,
+        "reasoning": "Electron-displacement effect jumped 6x in 2024 (1, 1, 1, 1 -> 6 Qs; 5/20 shifts, 83.3% MCQ) even before correcting for no-img filtering of bond-line structures used in stability/acidity comparisons. Strongly boosted under 20 MCQ + 5 NVQ format."
+      },
+      {
+        "q_no": 13,
+        "type": "mcq",
+        "chapter": "basics-of-organic-chemistry",
+        "topic": "isomerism",
+        "exact_archetype_or_formula": "Total structural + stereoisomers (e.g., monochlorination of branched alkanes, optical isomers = 2^n without symmetry, chiral centres, meso forms, geometrical E/Z, IUPAC)",
+        "sample_predicted_stem": "The total number of isomeric compounds (including stereoisomers) formed upon monochlorination of 2-methylbutane is: (1) 4 (2) 5 (3) 6 (4) 8",
+        "confidence_pct": 52,
+        "reasoning": "Isomerism spiked from 0 in 2023 to 9 Qs in 2024 (9/20 shifts = 45% raw, higher after no-img adjustment for wedge-dash/ring structures). Note: 55.6% NVQ in 2024 — this archetype frequently rotates into Section B Integer Q25 as a counting question."
+      },
+      {
+        "q_no": 14,
+        "type": "mcq",
+        "chapter": "hydrocarbons",
+        "topic": "reaction-of-alkenes",
+        "exact_archetype_or_formula": "Electrophilic addition (Markovnikov + 1,2-hydride/methyl shift vs anti-Markovnikov HBr/peroxide or BH3·THF/H2O2-OH-), reductive ozonolysis (O3/Zn-H2O), or alkyne hydration/Lindlar/Na-NH3",
+        "sample_predicted_stem": "When 3-methylbut-1-ene is treated with HBr in the absence of peroxide, the major product formed (via carbocation rearrangement) is: (1) 2-bromo-3-methylbutane (2) 1-bromo-3-methylbutane (3) 2-bromo-2-methylbutane (4) 1-bromo-2-methylbutane",
+        "confidence_pct": 36,
+        "reasoning": "Explicitly adjusts for the extreme no-img omission in hydrocarbons (only 3/20 raw Qs in 2024 because skeletal alkene/alkyne/arene reaction sequences are nearly always embedded images). Real JEE Main papers reliably carry ~1 hydrocarbon reaction MCQ per shift."
+      },
+      {
+        "q_no": 15,
+        "type": "mcq",
+        "chapter": "haloalkanes-and-haloarenes",
+        "topic": "haloalkanes",
+        "exact_archetype_or_formula": "SN1/SN2 reactivity order & stereochemistry (inversion vs racemization), ambident nucleophiles (KCN vs AgCN; KNO2 vs AgNO2), Finkelstein/Swarts, or E2 Saytzeff selectivity",
+        "sample_predicted_stem": "Assertion (A): Haloalkanes react with KCN to give alkyl cyanides as the major product, whereas with AgCN they give alkyl isocyanides as the major product. Reason (R): KCN is predominantly ionic providing free CN- ions that preferentially form a C-C bond, while AgCN is mainly covalent so bonding occurs through the lone pair on nitrogen.",
+        "confidence_pct": 46,
+        "reasoning": "Haloalkanes surged to 8 Qs in 2024 (7/20 shifts raw, 87.5% MCQ) even with heavy no-img loss of skeletal alkyl/aryl halide substrates; mirrors exact 2024 Assertion-Reason stem from stems_chemistry_2024.md."
+      },
+      {
+        "q_no": 16,
+        "type": "mcq",
+        "chapter": "alcohols-phenols-and-ethers",
+        "topic": "properties,-preparation-and-uses-of-phenols",
+        "exact_archetype_or_formula": "Phenolic reactions & tests (neutral FeCl3 violet complex, Reimer-Tiemann CHCl3/NaOH, Kolbe CO2/NaOH, Br2/H2O vs Br2/CS2) paired with alcohol Lucas/dehydration or ether HI cleavage",
+        "sample_predicted_stem": "Match List-I (reagent with phenol) with List-II (major product/observation): (A) Neutral FeCl3, (B) CHCl3 + aq. NaOH then H+, (C) CO2 + NaOH then H+, (D) Br2 in H2O — matched with violet colour, salicylaldehyde, salicylic acid, and 2,4,6-tribromophenol.",
+        "confidence_pct": 45,
+        "reasoning": "Phenols delivered 9 Qs in 2024 (8/20 shifts, 0.0% NVQ!) and Match-List/identification questions dominate. Adjusted upward gently to represent the full chapter since alcohol/ether skeletal reactions were filtered by no-img (only 1 alcohol, 0 ether Qs raw in 2024)."
+      },
+      {
+        "q_no": 17,
+        "type": "mcq",
+        "chapter": "aldehydes-ketones-and-carboxylic-acids",
+        "topic": "chemical-reactions-for-aldehydes-and-ketones",
+        "exact_archetype_or_formula": "Aldol / Cross-Aldol / Cannizzaro / Haloform / Clemmensen / Wolff-Kishner / Tollen's & Fehling's distinguishing tests / decarboxylation sequences",
+        "sample_predicted_stem": "A compound X (C7H6O) gives a positive Tollen's test, does not reduce Fehling's solution, and on warming with concentrated NaOH gives a mixture of alcohol (Y) and carboxylate salt (Z). Compounds X, Y, and Z respectively arise from which named reaction?",
+        "confidence_pct": 44,
+        "reasoning": "Major no-img adjustment applied: raw 2024 logged only 9 Qs across the entire chapter (0.45 Q/s) because carbonyl condensation & multi-step conversion schemes use bond-line diagrams. Historically a top Organic pillar (~1.25 Q/shift true rate); Cannizzaro/Aldol/Tollen's/Fehling's remain top archetypes."
+      },
+      {
+        "q_no": 18,
+        "type": "mcq",
+        "chapter": "compounds-containing-nitrogen",
+        "topic": "aromatic-amines",
+        "exact_archetype_or_formula": "Aniline EAS anomalies (no Friedel-Crafts due to AlCl3 salt; m-nitroaniline in strong acid), Hinsberg/carbylamine/bromine-water tests, Gabriel/Hoffmann synthesis, or diazonium Sandmeyer/azo-coupling",
+        "sample_predicted_stem": "Given below are two statements: Statement (I): The -NH2 group in aniline is ortho- and para-directing and strongly activating towards electrophilic aromatic substitution. Statement (II): Aniline undergoes Friedel-Crafts alkylation and acylation rapidly in the presence of anhydrous AlCl3. Choose the correct option.",
+        "confidence_pct": 45,
+        "reasoning": "Nitrogen-containing compounds jumped +84% share in 2024 (15 Qs raw, +0.39/yr), split evenly between aromatic amines (7 Qs, 5/20 shifts) and diazonium salts (7 Qs, 6/20 shifts). Directly reflects top 2024 Statement archetype plus no-img adjustment for ring coupling diagrams."
+      },
+      {
+        "q_no": 19,
+        "type": "mcq",
+        "chapter": "biomolecules",
+        "topic": "proteins-and-enzymes",
+        "exact_archetype_or_formula": "Denaturation/coagulation (primary structure intact), peptide-bond/tripeptide count (n! for n distinct amino acids), zwitterion, globular vs fibrous; alternates: reducing sugars/anomers & DNA/RNA bases/vitamins",
+        "sample_predicted_stem": "Which level of protein structure remains intact after coagulation (denaturation) of egg white upon boiling? (1) Secondary (2) Tertiary (3) Quaternary (4) Primary",
+        "confidence_pct": 46,
+        "reasoning": "Biomolecules appeared in 17/20 shifts in 2024 (19 Qs raw, 22.7% NVQ). Proteins & enzymes led the chapter with 9 Qs (8/20 shifts, 34 total 2020-24), directly mirroring the 2024 coagulation stem, with carbohydrates (5) and vitamins/nucleic acids (5) as strong alternates."
+      },
+      {
+        "q_no": 20,
+        "type": "mcq",
+        "chapter": "practical-organic-chemistry",
+        "topic": "qualitative-salt-analysis",
+        "exact_archetype_or_formula": "Cation group reagent separation (Group I-V precipitates & solubility), flame/borax bead/brown-ring [Fe(H2O)5(NO)]2+ test, or Lassaigne's test for N, S, X (alternates: Dumas/Kjeldahl/Carius/chromatography)",
+        "sample_predicted_stem": "Match List-I (Cation) with List-II (Group reagent used for its precipitation in qualitative analysis): (A) Pb2+, (B) Cu2+, (C) Al3+, (D) Ba2+ — with (I) H2S in dil. HCl, (II) NH4OH in presence of NH4Cl, (III) (NH4)2CO3 in presence of NH4Cl, (IV) dil. HCl.",
+        "confidence_pct": 38,
+        "reasoning": "Practical Chemistry hit 18 Qs in 2024 (14/20 shifts = 70% chapter presence, +0.31/yr), led by qualitative salt analysis (6 Qs, 5/20 shifts, 0.0% NVQ!). Bridges Inorganic and Organic practical skills reliably inside Section A MCQs."
+      },
+      {
+        "q_no": 21,
+        "type": "integer",
+        "chapter": "electrochemistry",
+        "topic": "conductance-and-electrolysis",
+        "exact_archetype_or_formula": "Faraday's Laws (Q = I*t = n*F; m = (M*I*t)/(n*F)) or Kohlrausch's Law (Λ°m = ν+λ°+ + ν-λ°-) / cell constant κ = G*(l/A) / Nernst E = E° - (0.059/n)log Q",
+        "sample_predicted_stem": "The mass of silver (molar mass = 108 g mol-1) deposited at the cathode by the same quantity of electricity that liberates 5600 mL of O2 gas at STP from water is ________ g.",
+        "confidence_pct": 62,
+        "reasoning": "#4 topic in ALL of Chemistry in 2024 (14 Qs, 12/20 shifts = 60% presence; 50% NVQ in 2024, 64.4% historically). Prime anchor for one of the 5 compulsory Section B integer slots, with clean exact integer output (108 g)."
+      },
+      {
+        "q_no": 22,
+        "type": "integer",
+        "chapter": "solutions",
+        "topic": "depression-in-freezing-point",
+        "exact_archetype_or_formula": "ΔTf = i * Kf * m with van 't Hoff association/dissociation factor i = 1 + (n-1)α or i = 1 - α(1 - 1/n) (alternate: ΔTb = i * Kb * m or π = iCRT or molality-molarity integer)",
+        "sample_predicted_stem": "1.0 g of a monobasic organic acid (molar mass = 100 g mol-1) dissolved in 50 g of benzene (Kf = 5.12 K kg mol-1) undergoes 100% dimerization. The depression in freezing point of the solution is ________ × 10^-2 K (nearest integer).",
+        "confidence_pct": 42,
+        "reasoning": "Solutions is 77.8% NVQ historically (depression in freezing point led 2024 solutions with 5/20 shifts, 60% NVQ, and 2021-23 averaged ~0.95 Q/s before a shallow 2024 dip). Classic exact Section B calculation (0.5 * 5.12 * 0.20 = 0.512 K -> 51). Strong Section B alternate: concentration-terms/mole-concept molarity-molality conversion."
+      },
+      {
+        "q_no": 23,
+        "type": "integer",
+        "chapter": "thermodynamics",
+        "topic": "reactions-related-to-enthalpies-and-hess's-law",
+        "exact_archetype_or_formula": "Hess's Law ΔH°rxn = ΣΔfH°(products) - ΣΔfH°(reactants) / bond enthalpy / ΔH = ΔU + ΔngRT (alternates: ΔG° = ΔH° - TΔS° or First Law ΔU = q + w)",
+        "sample_predicted_stem": "Given: 2Fe(s) + (3/2)O2(g) -> Fe2O3(s), ΔH° = -822 kJ mol-1; and 2Al(s) + (3/2)O2(g) -> Al2O3(s), ΔH° = -1674 kJ mol-1. The magnitude of standard enthalpy change (|ΔH°|) for the thermite reaction 2Al(s) + Fe2O3(s) -> Al2O3(s) + 2Fe(s) is ________ kJ mol-1.",
+        "confidence_pct": 48,
+        "reasoning": "Thermodynamics appeared in 18/20 shifts in 2024 with extreme NVQ concentration (Hess/enthalpies 85.7% NVQ, entropy/Gibbs 83.3%, First Law 83.3% in 2024!). One of the most dependable numerical archetypes in JEE Main (answer: 852)."
+      },
+      {
+        "q_no": 24,
+        "type": "integer",
+        "chapter": "chemical-kinetics-and-nuclear-chemistry",
+        "topic": "integrated-rate-law-equations",
+        "exact_archetype_or_formula": "First-order rate law k = (2.303/t) log([A]0/[A]), gas-phase constant-volume pressure formula log(P0/(2P0 - Pt)), or completion-time ratio t_99.9% / t_50% = log(1000)/log(2)",
+        "sample_predicted_stem": "The time required for 99.9% completion of a first-order reaction is approximately ________ times the half-life (t_1/2) of the reaction (nearest integer).",
+        "confidence_pct": 54,
+        "reasoning": "Integrated rate law is the #1 highest-NVQ% major topic in Chemistry (89.5% NVQ all-time, 87.5% NVQ in 2024; 8/20 shifts raw, chapter 17/20 shifts!). Classic compulsory Section B integer numerical (answer: 10)."
+      },
+      {
+        "q_no": 25,
+        "type": "integer",
+        "chapter": "chemical-bonding-and-molecular-structure",
+        "topic": "molecular-orbital-theory",
+        "exact_archetype_or_formula": "MOT bond order BO = (Nb - Na)/2 sum or count of paramagnetic/non-polar/zero-dipole/trigonal-bipyramidal species (alternate: coordination unpaired e- / spin-only μ or GOC isomer count)",
+        "sample_predicted_stem": "The sum of bond orders of CO, NO+, O2-, and N2+ calculated from Molecular Orbital Theory is ________.",
+        "confidence_pct": 56,
+        "reasoning": "MOT surged to 11 Qs in 2024 (10/20 shifts) with 72.7% NVQ in 2024! Paired with dipole-moment (50% NVQ, 8 Qs) and VSEPR shape counts (17 Qs, 29.4% NVQ), Chemical Bonding almost invariably owns the non-Physical counting slot in Section B (answer: 3 + 3 + 1.5 + 2.5 = 10)."
+      }
+    ]
+  },
+  "maths": {
+    "subject": "maths",
+    "model_version": "blind_empirical_bayes_2020_2024_v1",
+    "exam_pattern_2025": {
+      "total_questions": 25,
+      "section_a_mcq": 20,
+      "section_b_compulsory_integer": 5,
+      "optional_choice_in_section_b": false,
+      "syllabus_regime": "post-2024 rationalized (same as 2024; deleted Mathematical Reasoning, Mathematical Induction, Heights & Distances, 3D Planes, Rolle/LMVT)"
+    },
+    "data_basis": "100% blind forecast derived strictly from JEE Main 2020-2024 empirical question data (109 shifts, 3,143 total Maths questions: 400 in 2020, 762 in 2021, 673 in 2022, 710 in 2023, 598 in 2024; ~99.7% text-complete in 2024 with 598/600 questions across 20 shifts, ~99% overall). Key structural findings: (1) Post-rationalization deletions removed 4.49% of 2020-2023 weight (mathematical-reasoning 3.38%, height-and-distance 0.83%, standalone logarithm 0.28%), which redistributed in 2024 to differential-equations (4.79%->6.19%), straight-lines (2.44%->4.01%), definite-integration (6.40%->7.19%), vector-algebra (5.07%->5.85%), area-under-the-curves (2.95%->3.68%), functions (3.06%->3.68%), sets-and-relations (2.00%->2.68%), differentiation (1.41%->2.51%), and trigonometric-functions-and-equations (0.04%->1.34%). (2) Eight chapters achieved 20/20 shift presence in 2024: 3d-geometry, definite-integration, matrices-and-determinants, differential-equations, vector-algebra, sequences-and-series, probability, and area-under-the-curves. (3) Methodology: 65% post-rationalization 2024 share + 35% renormalized 2020-2023 retained-only share, combined with an explicit 20 MCQ + 5 NVQ decomposition using empirical-Bayes shrunk chapter NVQ% (global retained NVQ=32.45%, pseudocount m=30). Halving Section B from 10->5 NVQs slightly trims high-NVQ chapters (P&C 59.7%, Binomial 49.7%, Statistics 43.5%, Sets 40.3%, Seq&Ser 40.1%) relative to low-NVQ MCQ-heavy chapters (Trig Ratios 14.7%, ITF 15.5%, Ellipse 17.5%, Probability 20.0%, Straight Lines 23.3%, AOD 24.4%, DE 25.8%). All 25 blueprint slots represent the exact Joint-Poisson optimal multiplicity allocation (4 double-slot chapters + 17 single-slot chapters = 21 distinct chapters), and Q21-Q25 match the exact Top-5 E[NVQ] chapters. Confidence % values reflect calibrated exact topic+type single-shift probability (mean ~40.8%, ~10.2 expected exact topic hits; chapter-level expectation higher at ~16-18/25).",
+    "chapter_weight_forecast": [
+      {
+        "chapter": "3d-geometry",
+        "expected_q_per_shift": 1.86,
+        "confidence_range": [
+          1.11,
+          2.61
+        ],
+        "trend_2020_2024": "Counts 17/54/50/72/43 (tot 236); Sh%20-23=7.58% -> Sh%24=7.19%; Pres(24)=20/20; NVQ%=32.6%; slope=+0.89/yr",
+        "rationale": "Retained #1 rank in 2024 (43 Qs, 20/20 shifts) despite deletion of 3D Planes (54->0). Weight shifted almost entirely to lines-in-space (36/43 Qs in 2024, 1.80/shift) plus direction cosines/ratios (5/43). Strongest candidate for 2 Qs (1 MCQ + 1 NVQ) on a 25-Q shift."
+      },
+      {
+        "chapter": "definite-integration",
+        "expected_q_per_shift": 1.76,
+        "confidence_range": [
+          1.03,
+          2.49
+        ],
+        "trend_2020_2024": "Counts 20/58/46/39/43 (tot 206); Sh%20-23=6.40% -> Sh%24=7.19%; Pres(24)=20/20; NVQ%=31.6%; slope=+0.23/yr",
+        "rationale": "Consistently top-2/3 across 2020-2024 and rose from 6.40% to 7.19% in 2024 (20/20 shifts). Dominated by properties-of-definite-integration (34/43 in 2024) and newton-lebnitz-rule (7/43, 42.9% NVQ). 31.6% NVQ keeps both MCQ and NVQ exposure strong."
+      },
+      {
+        "chapter": "matrices-and-determinants",
+        "expected_q_per_shift": 1.79,
+        "confidence_range": [
+          1.05,
+          2.53
+        ],
+        "trend_2020_2024": "Counts 31/61/46/47/40 (tot 225); Sh%20-23=7.27% -> Sh%24=6.69%; Pres(24)=20/20; NVQ%=28.4%; slope=-0.35/yr",
+        "rationale": "Evergreen pillar (20/20 shifts in 2024, 225 Qs total). Minor dip (-0.35/yr) reflects NCERT trimming elementary determinant operations (properties-of-determinants fell 11->3 in 2024), offset by linear-system solutions (15/40), adjoint-of-a-matrix (0->6), and trace-of-a-matrix (1->4). Low-moderate NVQ% (28.4%) cushions 30->25 cut."
+      },
+      {
+        "chapter": "differential-equations",
+        "expected_q_per_shift": 1.49,
+        "confidence_range": [
+          0.82,
+          2.16
+        ],
+        "trend_2020_2024": "Counts 16/42/39/25/37 (tot 159); Sh%20-23=4.79% -> Sh%24=6.19%; Pres(24)=20/20; NVQ%=25.8%; slope=+0.24/yr",
+        "rationale": "Post-rationalization surge from 4.79% (2020-23) to 6.19% in 2024 (37 Qs, 20/20 shifts). Low NVQ% (25.8%) means the 20 MCQ + 5 NVQ pattern preserves a larger share of its questions. Split cleanly between separable/homogeneous (20/37) and first-order linear DEs (15/37)."
+      },
+      {
+        "chapter": "vector-algebra",
+        "expected_q_per_shift": 1.44,
+        "confidence_range": [
+          0.78,
+          2.1
+        ],
+        "trend_2020_2024": "Counts 16/37/28/48/35 (tot 164); Sh%20-23=5.07% -> Sh%24=5.85%; Pres(24)=20/20; NVQ%=28.7%; slope=+0.56/yr",
+        "rationale": "Rising trend (+0.56/yr; 5.07%->5.85% in 2024, 20/20 shifts). Cross product and its applications surged to 25/35 Qs (17/20 shifts) in 2024 while scalar triple product fell sharply (2/35 in 2024 vs 40 all-time) following 3D/vector rationalization."
+      },
+      {
+        "chapter": "sequences-and-series",
+        "expected_q_per_shift": 1.37,
+        "confidence_range": [
+          0.73,
+          2.01
+        ],
+        "trend_2020_2024": "Counts 27/37/35/39/34 (tot 172); Sh%20-23=5.42% -> Sh%24=5.69%; Pres(24)=20/20; NVQ%=40.1%; slope=-0.15/yr",
+        "rationale": "High consistency (20/20 shifts in 2024, 172 total, steady ~5.5%). High historical NVQ% (40.1%, summation-of-series 55.6% NVQ in 2024) trims slightly under the 10->5 NVQ cut, yet remains a top-3 Section B integer target alongside AP/GP MCQs."
+      },
+      {
+        "chapter": "limits-continuity-and-differentiability",
+        "expected_q_per_shift": 1.22,
+        "confidence_range": [
+          0.61,
+          1.83
+        ],
+        "trend_2020_2024": "Counts 24/49/33/20/28 (tot 154); Sh%20-23=4.95% -> Sh%24=4.68%; Pres(24)=17/20; NVQ%=31.2%; slope=-0.62/yr",
+        "rationale": "Core calculus anchor (17/20 in 2024, 4.68%). Negative multi-year slope (-0.62/yr) reflects moderation from a 2021 peak (49 Qs), stabilizing around 20-28 Qs/yr. Continuity (9/28) and differentiability (7/28) dominate over algebraic limits."
+      },
+      {
+        "chapter": "application-of-derivatives",
+        "expected_q_per_shift": 1.14,
+        "confidence_range": [
+          0.55,
+          1.73
+        ],
+        "trend_2020_2024": "Counts 25/33/32/19/26 (tot 135); Sh%20-23=4.28% -> Sh%24=4.35%; Pres(24)=18/20; NVQ%=24.4%; slope=-0.55/yr",
+        "rationale": "Deletion of Tangent & Normal (29->0 in 2024) and Rolle/LMVT redirected nearly all weight to maxima-and-minima (14/26, 12/20 shifts) and monotonicity (9/26, 8/20 shifts). Low NVQ% (24.4%) preserves strong MCQ representation."
+      },
+      {
+        "chapter": "probability",
+        "expected_q_per_shift": 1.16,
+        "confidence_range": [
+          0.57,
+          1.75
+        ],
+        "trend_2020_2024": "Counts 16/33/33/27/26 (tot 135); Sh%20-23=4.28% -> Sh%24=4.35%; Pres(24)=20/20; NVQ%=20.0%; slope=+0.02/yr",
+        "rationale": "Ultra-stable 20/20 presence in 2024 (~4.3% every period, slope +0.02/yr). Lowest NVQ% among major chapters (20.0% overall, 0% in 2024 for Bayes & P&C-probability), giving it a relative boost when MCQ slots stay at 20 while NVQs halve to 5."
+      },
+      {
+        "chapter": "complex-numbers",
+        "expected_q_per_shift": 1.01,
+        "confidence_range": [
+          0.46,
+          1.56
+        ],
+        "trend_2020_2024": "Counts 15/29/26/24/24 (tot 118); Sh%20-23=3.69% -> Sh%24=4.01%; Pres(24)=19/20; NVQ%=28.0%; slope=+0.01/yr",
+        "rationale": "Steady ~3.7-4.0% share (19/20 shifts in 2024, slope +0.01/yr). Algebra of complex numbers rose steadily (2->3->5->7->10 in 2024), complemented by coordinate-geometry locus problems (6/24) and modulus properties (4/24)."
+      },
+      {
+        "chapter": "straight-lines-and-pair-of-straight-lines",
+        "expected_q_per_shift": 0.91,
+        "confidence_range": [
+          0.39,
+          1.43
+        ],
+        "trend_2020_2024": "Counts 11/21/18/12/24 (tot 86); Sh%20-23=2.44% -> Sh%24=4.01%; Pres(24)=17/20; NVQ%=23.3%; slope=+0.14/yr",
+        "rationale": "Sharp 2024 jump from 2.44% (2020-23) to 4.01% (24 Qs, 17/20 shifts) after coordinate/calculus deletions; 65/35 shrinkage moderates noise to 0.91 Q/shift. Low NVQ% (23.3%) favors MCQ retention. Led by distance-of-a-point-from-a-line (1->6) and various forms (5)."
+      },
+      {
+        "chapter": "binomial-theorem",
+        "expected_q_per_shift": 1.01,
+        "confidence_range": [
+          0.46,
+          1.56
+        ],
+        "trend_2020_2024": "Counts 18/39/29/46/23 (tot 155); Sh%20-23=5.19% -> Sh%24=3.85%; Pres(24)=18/20; NVQ%=49.7%; slope=+0.01/yr",
+        "rationale": "65/35 blend tempers the 2023->2024 dip (46->23 Qs, 5.19%->3.85%), leaving ~1.01 Q/shift. Very high NVQ% (49.7%, general-term 60.0% NVQ in 2024) exposes it to the 10->5 NVQ reduction, though it remains a top-5 Section B integer archetype."
+      },
+      {
+        "chapter": "functions",
+        "expected_q_per_shift": 0.89,
+        "confidence_range": [
+          0.37,
+          1.41
+        ],
+        "trend_2020_2024": "Counts 9/21/21/27/22 (tot 100); Sh%20-23=3.06% -> Sh%24=3.68%; Pres(24)=17/20; NVQ%=30.0%; slope=+0.39/yr",
+        "rationale": "Steady climb (+0.39/yr; 3.06%->3.68% in 2024, 17/20 shifts). Well balanced across composite functions (6/22), classification one-one/onto (5/22), range (4/22), and domain (4/22), with moderate 30.0% NVQ rate."
+      },
+      {
+        "chapter": "area-under-the-curves",
+        "expected_q_per_shift": 0.84,
+        "confidence_range": [
+          0.4,
+          1.34
+        ],
+        "trend_2020_2024": "Counts 11/17/21/26/22 (tot 97); Sh%20-23=2.95% -> Sh%24=3.68%; Pres(24)=20/20; NVQ%=39.2%; slope=+0.33/yr",
+        "rationale": "100% shift presence in 2024 (20/20 shifts, rising +0.33/yr to 3.68%). Almost exclusively area-bounded-between-the-curves (93/97 all-time, 22/22 in 2024). Elevated NVQ% (39.2% all, 45.5% in 2024) trims slightly from 1.10/30 to 0.84/25."
+      },
+      {
+        "chapter": "permutations-and-combinations",
+        "expected_q_per_shift": 0.84,
+        "confidence_range": [
+          0.34,
+          1.34
+        ],
+        "trend_2020_2024": "Counts 16/24/21/47/21 (tot 129); Sh%20-23=4.24% -> Sh%24=3.51%; Pres(24)=16/20; NVQ%=59.7%; slope=+0.25/yr",
+        "rationale": "High variance (21 in 2022, 47 in 2023, 21 in 2024; 16/20 shifts in 2024). Highest NVQ% of all retained chapters (59.7% all-time), so halving Section B from 10->5 NVQs pulls expected count down to 0.84/shift while keeping it top-4 for integer slots."
+      },
+      {
+        "chapter": "circle",
+        "expected_q_per_shift": 0.82,
+        "confidence_range": [
+          0.32,
+          1.32
+        ],
+        "trend_2020_2024": "Counts 9/28/24/19/20 (tot 100); Sh%20-23=3.14% -> Sh%24=3.34%; Pres(24)=18/20; NVQ%=34.0%; slope=+0.12/yr",
+        "rationale": "Reliable coordinate anchor (18/20 in 2024, 3.14%->3.34%, slope +0.12/yr). Shifted toward basic-theorems-of-a-circle (5/20, 100% MCQ in 2024) and common tangents/position (3/20) as pure tangent-normal problems moderated."
+      },
+      {
+        "chapter": "quadratic-equation-and-inequalities",
+        "expected_q_per_shift": 0.81,
+        "confidence_range": [
+          0.31,
+          1.31
+        ],
+        "trend_2020_2024": "Counts 18/25/25/22/18 (tot 108); Sh%20-23=3.54% -> Sh%24=3.01%; Pres(24)=17/20; NVQ%=33.3%; slope=-0.32/yr",
+        "rationale": "Mildly softening (-0.32/yr; 3.54%->3.01% in 2024, 17/20 shifts). Centered strongly on relation-between-roots-and-coefficients (9/18 in 2024, 77.8% MCQ), plus modulus equations (4/18, 100% NVQ in 2024)."
+      },
+      {
+        "chapter": "sets-and-relations",
+        "expected_q_per_shift": 0.6,
+        "confidence_range": [
+          0.17,
+          1.03
+        ],
+        "trend_2020_2024": "Counts 9/10/12/20/16 (tot 67); Sh%20-23=2.00% -> Sh%24=2.68%; Pres(24)=15/20; NVQ%=40.3%; slope=+0.24/yr",
+        "rationale": "Consistent post-2022 growth (+0.24/yr; 2.00%->2.68% in 2024, 15/20 shifts). Bifurcated between equivalence/RST checks (7/16, 100% MCQ in 2024) and counting relations/subsets (7/16, 71.4% NVQ in 2024)."
+      },
+      {
+        "chapter": "statistics",
+        "expected_q_per_shift": 0.63,
+        "confidence_range": [
+          0.19,
+          1.07
+        ],
+        "trend_2020_2024": "Counts 15/20/13/22/15 (tot 85); Sh%20-23=2.75% -> Sh%24=2.51%; Pres(24)=15/20; NVQ%=43.5%; slope=-0.20/yr",
+        "rationale": "Consistent 15/20 shifts in 2024 (~2.5-2.75% share). Dominated by variance/SD/mean-deviation (78/85 all-time, 14/15 in 2024). High historical NVQ% (43.5%) nudges expectation to 0.63/25, though 2024 saw 64.3% MCQ."
+      },
+      {
+        "chapter": "differentiation",
+        "expected_q_per_shift": 0.55,
+        "confidence_range": [
+          0.14,
+          0.96
+        ],
+        "trend_2020_2024": "Counts 10/4/9/13/15 (tot 51); Sh%20-23=1.41% -> Sh%24=2.51%; Pres(24)=13/20; NVQ%=27.5%; slope=+0.13/yr",
+        "rationale": "Jumped from 1.41% (2020-23) to 2.51% in 2024 (15 Qs, 13/20 shifts), led by successive-differentiation (5/15) and methods-of-differentiation (5/15). Blended 65/35 gives 0.55 Q/shift (~43% single-shift presence)."
+      },
+      {
+        "chapter": "parabola",
+        "expected_q_per_shift": 0.58,
+        "confidence_range": [
+          0.16,
+          1.0
+        ],
+        "trend_2020_2024": "Counts 11/18/23/19/12 (tot 83); Sh%20-23=2.79% -> Sh%24=2.01%; Pres(24)=9/20; NVQ%=33.7%; slope=-0.12/yr",
+        "rationale": "Highest-weight conic historically (83 total) and in 2024 (12 Qs, 2.01%), though appearing in only 9/20 shifts due to conic rotation. Combined Conics (parabola+ellipse+hyperbola) expects 1.44 Qs/shift (~78-84% chance of >=1 conic per shift)."
+      },
+      {
+        "chapter": "hyperbola",
+        "expected_q_per_shift": 0.44,
+        "confidence_range": [
+          0.08,
+          0.8
+        ],
+        "trend_2020_2024": "Counts 8/9/15/9/11 (tot 52); Sh%20-23=1.61% -> Sh%24=1.84%; Pres(24)=10/20; NVQ%=36.5%; slope=-0.02/yr",
+        "rationale": "Stable ~1.6-1.8% share (10/20 shifts in 2024, slope -0.02/yr). Reoriented post-2024 to basic-definition-and-parametric-representation (8/11 in 2024; eccentricity & foci triangle area) as normal-to-hyperbola dropped to 0."
+      },
+      {
+        "chapter": "inverse-trigonometric-functions",
+        "expected_q_per_shift": 0.42,
+        "confidence_range": [
+          0.06,
+          0.78
+        ],
+        "trend_2020_2024": "Counts 3/17/20/10/8 (tot 58); Sh%20-23=1.96% -> Sh%24=1.34%; Pres(24)=8/20; NVQ%=15.5%; slope=+0.04/yr",
+        "rationale": "Moderated from 2021-22 peak (17, 20) to 10 (2023) and 8 (2024, 8/20 shifts). Very low NVQ% (15.5%) helps preserve MCQ odds (~0.42 Q/shift), split between principal-value (4/8) and properties (3/8)."
+      },
+      {
+        "chapter": "ellipse",
+        "expected_q_per_shift": 0.42,
+        "confidence_range": [
+          0.07,
+          0.77
+        ],
+        "trend_2020_2024": "Counts 9/16/12/12/8 (tot 57); Sh%20-23=1.93% -> Sh%24=1.34%; Pres(24)=8/20; NVQ%=17.5%; slope=-0.22/yr",
+        "rationale": "Declining slope (-0.22/yr; 1.93%->1.34%, 8/20 shifts in 2024) as tangent-to-ellipse (18->0) and normal-to-ellipse (5->0) dropped. Nearly all 2024 weight sits in basic-definition/eccentricity/parametric problems (5/8, 100% MCQ)."
+      },
+      {
+        "chapter": "indefinite-integrals",
+        "expected_q_per_shift": 0.34,
+        "confidence_range": [
+          0.02,
+          0.66
+        ],
+        "trend_2020_2024": "Counts 9/10/4/9/8 (tot 40); Sh%20-23=1.26% -> Sh%24=1.34%; Pres(24)=8/20; NVQ%=25.0%; slope=-0.19/yr",
+        "rationale": "Low standalone frequency (~1.3% every period, 8/20 shifts in 2024) since integration is tested heavily inside Definite Integration and DEs. Driven by integration-by-substitution (6/8 in 2024)."
+      },
+      {
+        "chapter": "trigonometric-functions-and-equations",
+        "expected_q_per_shift": 0.22,
+        "confidence_range": [
+          0.0,
+          0.48
+        ],
+        "trend_2020_2024": "Counts 0/1/0/0/8 (tot 9); Sh%20-23=0.04% -> Sh%24=1.34%; Pres(24)=8/20; NVQ%=33.3%; slope=+0.26/yr",
+        "rationale": "Sharp 2024 anomaly: rose from 0,1,0,0 (2020-23) to 8 Qs (8/20 shifts, 1.34%) in 2024—likely absorbing Height & Distance deletions or reclassification from Trig Ratios. 65/35 blend conservatively projects 0.22 Q/shift (combined trig = 0.52 Q/shift)."
+      },
+      {
+        "chapter": "trigonometric-ratio-and-identites",
+        "expected_q_per_shift": 0.3,
+        "confidence_range": [
+          0.0,
+          0.6
+        ],
+        "trend_2020_2024": "Counts 5/9/7/6/7 (tot 34); Sh%20-23=1.06% -> Sh%24=1.17%; Pres(24)=7/20; NVQ%=14.7%; slope=-0.05/yr",
+        "rationale": "Steady low-weight chapter (1.06%->1.17%, 7/20 shifts in 2024). Low NVQ% (14.7%) gives slight MCQ edge. Frequently serves as an algebraic ingredient inside calculus and equations."
+      },
+      {
+        "chapter": "properties-of-triangle",
+        "expected_q_per_shift": 0.14,
+        "confidence_range": [
+          0.0,
+          0.35
+        ],
+        "trend_2020_2024": "Counts 1/6/1/2/4 (tot 14); Sh%20-23=0.39% -> Sh%24=0.67%; Pres(24)=4/20; NVQ%=35.7%; slope=+0.03/yr",
+        "rationale": "Minimal standalone presence (14 total; 4/20 shifts in 2024 via cosine-rule 2/2 and triangle centers 2/2). Although classical Solution of Triangles is de-emphasized, basic cosine-rule/triangle-center geometry retains small residual weight (0.14 Q/shift)."
+      }
+    ],
+    "deleted_chapters_predicted_zero": [
+      {
+        "chapter": "mathematical-reasoning",
+        "historical_total_2020_2024": 86,
+        "count_2024": 0,
+        "reason": "Explicitly deleted in the post-2024 rationalized JEE Main syllabus; dropped from 16/24/23/23 (3.38% share) to 0/20 shifts in 2024. Predicted 0 in 2025."
+      },
+      {
+        "chapter": "height-and-distance",
+        "historical_total_2020_2024": 21,
+        "count_2024": 0,
+        "reason": "Explicitly deleted in the post-2024 rationalized JEE Main syllabus; dropped from 4/8/7/2 (0.83% share) to 0/20 shifts in 2024. Predicted 0 in 2025."
+      },
+      {
+        "chapter": "mathematical-induction",
+        "historical_total_2020_2024": 0,
+        "count_2024": 0,
+        "reason": "Explicitly deleted in the post-2024 rationalized JEE Main syllabus (already absent as a standalone tag in 2020-2024). Predicted 0 in 2025."
+      },
+      {
+        "chapter": "logarithm",
+        "historical_total_2020_2024": 7,
+        "count_2024": 0,
+        "reason": "Not a standalone syllabus unit; appeared only 1/2/0/4/0 (0/20 shifts in 2024) as standalone questions. Retained only as an algebraic helper inside Functions/Calculus/Equations."
+      }
+    ],
+    "deleted_subtopics_predicted_near_zero": [
+      {
+        "chapter": "3d-geometry",
+        "subtopic": "plane-in-space",
+        "historical_total_2020_2024": 54,
+        "count_2024": 0,
+        "reason": "3D Planes deleted in post-2024 syllabus; fell from 54 total to 0 in 2024 (lines-and-plane also fell from 89 in 2020-23 to 2 residual items in 2024)."
+      },
+      {
+        "chapter": "application-of-derivatives",
+        "subtopic": "tangent-and-normal",
+        "historical_total_2020_2024": 29,
+        "count_2024": 0,
+        "reason": "Tangent & Normal deleted in post-2024 syllabus; dropped from 29 total to 0 in 2024."
+      },
+      {
+        "chapter": "limits-continuity-and-differentiability",
+        "subtopic": "rolle-theorem-and-lagrange-mean-value-theorem",
+        "historical_total_2020_2024": 0,
+        "count_2024": 0,
+        "reason": "Rolle's and Lagrange's Mean Value Theorems explicitly deleted in the post-2024 rationalized syllabus."
+      },
+      {
+        "chapter": "ellipse",
+        "subtopic": "tangent-to-ellipse & normal-to-ellipse",
+        "historical_total_2020_2024": 23,
+        "count_2024": 0,
+        "reason": "Both dropped to 0 in 2024 (18->0 tangents, 5->0 normals); normal-to-hyperbola also dropped 8->0."
+      },
+      {
+        "chapter": "hyperbola",
+        "subtopic": "normal-to-hyperbola",
+        "historical_total_2020_2024": 8,
+        "count_2024": 0,
+        "reason": "Dropped to 0 in 2024 alongside conic-tangent/normal syllabus rationalization."
+      }
+    ],
+    "predicted_paper_25q": [
+      {
+        "q_no": 1,
+        "type": "mcq",
+        "chapter": "3d-geometry",
+        "topic": "lines-in-space",
+        "exact_archetype_or_formula": "Mirror image / foot of perpendicular of a point P(x0,y0,z0) in a symmetric-form line (x-x1)/a = (y-y1)/b = (z-z1)/c, OR point on line at distance d from P forming a triangle; linear combination of image coordinates.",
+        "sample_predicted_stem": "If the mirror image of the point P(2, -1, 5) in the line (x - 1)/2 = (y + 2)/1 = (z - 3)/2 is (alpha, beta, gamma), then 9(alpha + beta + gamma) is equal to:",
+        "confidence_pct": 85,
+        "reasoning": "3D Geometry is #1 overall (20/20 shifts in 2024, Exp25=1.86) and lines-in-space alone appeared in 20/20 shifts with 36 Qs (1.80/shift in 2024) after 3D Planes were removed. Exact mirror-image/distance-on-line stem pattern is the dominant 2024 MCQ template."
+      },
+      {
+        "q_no": 2,
+        "type": "mcq",
+        "chapter": "definite-integration",
+        "topic": "properties-of-definite-integration",
+        "exact_archetype_or_formula": "King's property int_a^b f(x)dx = int_a^b f(a+b-x)dx or trigonometric even-power / reflection symmetry yielding a*pi + b*sqrt(3) with rational a, b, asking for p*a + q*b.",
+        "sample_predicted_stem": "If int_0^{pi/2} (sin^4 x + cos^4 x) / (1 + e^{x - pi/4}) dx = a*pi + b, where a and b are rational numbers, then 16a + 4b is equal to:",
+        "confidence_pct": 82,
+        "reasoning": "Definite Integration is tied #1 in 2024 (43 Qs, 20/20 shifts, Exp25=1.76), and properties-of-definite-integration represents 163/206 Qs all-time and 34/43 Qs (19/20 shifts) in 2024. The a*pi + b*sqrt(3) rational-combination MCQ format recurs heavily."
+      },
+      {
+        "q_no": 3,
+        "type": "mcq",
+        "chapter": "matrices-and-determinants",
+        "topic": "solutions-of-system-of-linear-equations-in-two-or-three-variables-using-determinants-and-matrices",
+        "exact_archetype_or_formula": "Cramer's rule for a 3x3 linear system with two parameters (lambda, mu): Delta = 0 and Delta_1 = Delta_2 = Delta_3 = 0 for infinitely many solutions (or Delta_i != 0 for no solution), asking for a linear/product expression in parameters.",
+        "sample_predicted_stem": "If the system of equations x + 2y - z = 4, 2x + 3y + lambda*z = 7, and 4x + 7y + 2z = mu has infinitely many solutions, then 2*lambda + mu is equal to:",
+        "confidence_pct": 62,
+        "reasoning": "Matrices & Determinants is #2 in Exp25 (1.79, 20/20 shifts in 2024). Linear-system solvability is the #1 topic (81/225 all-time, 15/40 in 2024, 15/20 shifts, 73.3% MCQ in 2024)."
+      },
+      {
+        "q_no": 4,
+        "type": "mcq",
+        "chapter": "matrices-and-determinants",
+        "topic": "adjoint-of-a-matrix",
+        "exact_archetype_or_formula": "Determinant of nested adjoints and scalar multiples for an n x n matrix: |adj(adj(kA))| = k^{n(n-1)^2} |A|^{(n-1)^2}, adj(AB) = adj(B)adj(A), and A*adj(A) = |A|I (alternate: trace-of-a-matrix identity).",
+        "sample_predicted_stem": "Let A be a 3 x 3 invertible matrix such that |A| = 3 and B = 2*adj(adj(A)). Then the value of |adj(2B)| is equal to:",
+        "confidence_pct": 32,
+        "reasoning": "Second slot for Matrices & Determinants (Exp25=1.79; P(X>=2)=53.4%). Following NCERT's removal of elementary determinant row/col operations, properties-of-determinants fell 11->3 while adjoint-of-a-matrix surged 0->0->0->2->6 (6/20 shifts in 2024, 66.7% MCQ) and trace-of-a-matrix rose 1->4."
+      },
+      {
+        "q_no": 5,
+        "type": "mcq",
+        "chapter": "differential-equations",
+        "topic": "solution-of-differential-equations-by-method-of-separation-variables-and-homogeneous",
+        "exact_archetype_or_formula": "Variable-separable, substitution (u = ax + by), or homogeneous (y = vx) first-order ODE with initial condition y(x0) = y0, evaluating a nonlinear expression in y(x1).",
+        "sample_predicted_stem": "Let y = y(x) be the solution of the differential equation dy/dx = (x + y)^2 + (x + y) - 1, with y(0) = 1. Then the value of (1 + y(1))/(2 + y(1)) is:",
+        "confidence_pct": 58,
+        "reasoning": "Differential Equations surged to 6.19% in 2024 (37 Qs, 20/20 shifts, Exp25=1.49, 74.2% MCQ). Separable/homogeneous ODEs are the #1 topic (77/159 all-time, 20/37 in 2024, 15/20 shifts)."
+      },
+      {
+        "q_no": 6,
+        "type": "mcq",
+        "chapter": "differential-equations",
+        "topic": "linear-differential-equations",
+        "exact_archetype_or_formula": "First-order linear ODE dy/dx + P(x)y = Q(x) (or dx/dy + P(y)x = Q(y)) solved via integrating factor IF = exp(int P(x)dx), finding y(x1) or parameter from initial/asymptotic condition.",
+        "sample_predicted_stem": "Let y = y(x) be the solution of the differential equation (1 + x^2) dy/dx + 2xy = 4x^2 + 3 with y(0) = 1. Then 6*y(1) is equal to:",
+        "confidence_pct": 50,
+        "reasoning": "Second slot for Differential Equations (Exp25=1.49; P(X>=2)=43.9%). Linear ODEs appeared in 12/20 shifts in 2024 (15/37 Qs, 66.7% MCQ) and together with separable/homogeneous cover 90% of the chapter."
+      },
+      {
+        "q_no": 7,
+        "type": "mcq",
+        "chapter": "vector-algebra",
+        "topic": "vector-or-cross-product-of-two-vectors-and-its-applications",
+        "exact_archetype_or_formula": "Vector equation involving iterated cross products c = ((a x b) x b) x b or solving c x b = a x b with c.d = k to recover vector c, its magnitude |c|^2, or angle/projection.",
+        "sample_predicted_stem": "Let a = 2i - j + k, b = i + 2j - k, and c be a vector such that b x c = b x a and c.(a + b) = 8. Then |c|^2 is equal to:",
+        "confidence_pct": 68,
+        "reasoning": "Vector Algebra is #5 in Exp25 (1.44, 20/20 shifts in 2024, +0.56/yr). Cross product & applications jumped to 25/35 Qs (17/20 shifts, 72% MCQ in 2024) as scalar triple product dropped to 2/35."
+      },
+      {
+        "q_no": 8,
+        "type": "mcq",
+        "chapter": "probability",
+        "topic": "classical-defininition-of-probability",
+        "exact_archetype_or_formula": "Classical probability on a discrete integer set {1,...,N} or ordered pairs (x,y) with inclusion-exclusion for divisibility / inequality conditions |x - y| > k.",
+        "sample_predicted_stem": "An integer is chosen at random from the integers 1, 2, 3, ..., 60. The probability that the chosen integer is divisible by at least one of 3, 5, and 8 is:",
+        "confidence_pct": 32,
+        "reasoning": "Probability has 20/20 shift presence in 2024 (Exp25=1.16) and the lowest NVQ% among major chapters (20.0%), giving it a strong MCQ advantage in 2025's 20+5 format. Classical probability is its #1 topic (34/135 all-time, 7/26 in 2024, 85.7% MCQ); backups are Bayes (4/20, 0% NVQ) and conditional probability (4/20)."
+      },
+      {
+        "q_no": 9,
+        "type": "mcq",
+        "chapter": "limits-continuity-and-differentiability",
+        "topic": "continuity",
+        "exact_archetype_or_formula": "Piecewise function continuity at x = x0 combining algebraic/modulus factorization, trigonometric sin(u)/u, or 1^infty exponential limit exp(lim g(x)(f(x)-1)) to determine unknown parameters (a, b).",
+        "sample_predicted_stem": "Let f(x) = { a*(1 - cos(4x))/x^2 for x < 0; b for x = 0; ((1 + 3x)/(1 + x))^(2/x) for x > 0 } be continuous at x = 0. Then the value of log_e(8a) + log_e(b) is equal to:",
+        "confidence_pct": 38,
+        "reasoning": "LCD has Exp25=1.22 (17/20 shifts in 2024). Continuity is the #1 topic in 2024 (9/28 Qs, 9/20 shifts, 77.8% MCQ), outranking differentiability (7/28, 42.9% NVQ) and trig limits (5/28, 60% NVQ) specifically for MCQ slots."
+      },
+      {
+        "q_no": 10,
+        "type": "mcq",
+        "chapter": "application-of-derivatives",
+        "topic": "maxima-and-minima",
+        "exact_archetype_or_formula": "Finding local extrema / points of maxima-minima or intervals of increase/decrease for an explicit function (polynomial + fractional power or trig) or composite g(x) given sign of f''(x) > 0.",
+        "sample_predicted_stem": "Let g(x) = 2*f(x/2) + f(6 - x), where f''(x) > 0 for all x in (0, 6). If g is strictly decreasing in (0, alpha) and strictly increasing in (alpha, 6), then 3*alpha is equal to:",
+        "confidence_pct": 50,
+        "reasoning": "AOD has Exp25=1.14 (18/20 shifts in 2024, 75.6% MCQ). With Tangent & Normal (29->0) and Rolle/LMVT deleted, maxima-and-minima absorbed the bulk of AOD (14/26 Qs, 12/20 shifts, 71.4% MCQ in 2024)."
+      },
+      {
+        "q_no": 11,
+        "type": "mcq",
+        "chapter": "complex-numbers",
+        "topic": "algebra-of-complex-numbers",
+        "exact_archetype_or_formula": "Algebraic simplification using z + z_bar = 2Re(z), z - z_bar = 2i*Im(z) combined with circle locus |z - z0| = r to find extrema of |z|, OR roots of unity (x^2 + x + 1 = 0) powers.",
+        "sample_predicted_stem": "Let S = { z in C : |z - 2| = 2 and (z + z_bar) + i(z - z_bar) = 4 }. If z1 and z2 in S achieve the maximum and minimum values of |z| respectively, then |z1|^2 + |z2|^2 is equal to:",
+        "confidence_pct": 40,
+        "reasoning": "Complex Numbers is 19/20 in 2024 (Exp25=1.01, 72% MCQ). algebra-of-complex-numbers climbed monotonically every year (2->3->5->7->10 Qs, 9/20 shifts, 70% MCQ in 2024) and frequently bridges with coordinate geometry locus (6/20)."
+      },
+      {
+        "q_no": 12,
+        "type": "mcq",
+        "chapter": "straight-lines-and-pair-of-straight-lines",
+        "topic": "distance-of-a-point-from-a-line",
+        "exact_archetype_or_formula": "Perpendicular distance |ax0 + by0 + c|/sqrt(a^2 + b^2), reflection/foot of perpendicular of a point across a line, or line at prescribed distance forming a triangle with coordinate axes/vertices.",
+        "sample_predicted_stem": "If the perpendicular distance of the point P(alpha, 2) from the line 3x - 4y + 5 = 0 is 3 units and the line 4x + 3y - 30 = 0 passes through the foot of the perpendicular from P to the first line, then the value of alpha is:",
+        "confidence_pct": 25,
+        "reasoning": "Straight Lines jumped 12->24 Qs in 2024 (17/20 shifts, Exp25=0.91, 76.7% MCQ). distance-of-a-point-from-a-line jumped from 1 Q/yr (2020-23) to 6 Qs (5/20 shifts, 83.3% MCQ) in 2024; various-forms (5/20) and angle-between-two-lines (4/20) are key alternates."
+      },
+      {
+        "q_no": 13,
+        "type": "mcq",
+        "chapter": "functions",
+        "topic": "composite-functions",
+        "exact_archetype_or_formula": "Composition of rational/piecewise/trigonometric functions (f o g)(x) or functional relation a*f(x) + b*f(1/x) = h(x) followed by evaluating sum/derivative/invertibility (or one-one/onto check).",
+        "sample_predicted_stem": "Let f(x) = (x - 1)/(x + 1), x != -1, and g(x) = (x + 1)/(x - 1), x != 1. If h(x) = f(f(x)) + g(f(x)), then the number of elements in the set { x in R : h(x) = -5/2 } is:",
+        "confidence_pct": 28,
+        "reasoning": "Functions climbed steadily (+0.39/yr; 17/20 shifts in 2024, Exp25=0.89). composite-functions led 2024 with 6/22 Qs (6/20 shifts, 83.3% MCQ), closely followed by classification-of-functions (5/22), range (4/22), and domain (4/22)."
+      },
+      {
+        "q_no": 14,
+        "type": "mcq",
+        "chapter": "area-under-the-curves",
+        "topic": "area-bounded-between-the-curves",
+        "exact_archetype_or_formula": "Area enclosed between two parabolas / parabola and line / modulus curve and line using int_a^b (y_upper - y_lower) dx (or parametric parabola area optimization).",
+        "sample_predicted_stem": "The area (in sq. units) of the region bounded by the curves y = x^2 - 4x + 3 and y = |x - 1| is equal to:",
+        "confidence_pct": 58,
+        "reasoning": "Area Under the Curves has 20/20 presence in 2024 (Exp25=0.84; 54.5% MCQ in 2024) and is 95.9% concentrated in a single topic: area-bounded-between-the-curves (93/97 all-time, 22/22 in 2024)."
+      },
+      {
+        "q_no": 15,
+        "type": "mcq",
+        "chapter": "circle",
+        "topic": "basic-theorems-of-a-circle",
+        "exact_archetype_or_formula": "Circle center-radius geometry, chord-length/perpendicular-bisector theorem, orthogonal circles, or circle passing through intersection/touching coordinate axes to find center, radius, or area.",
+        "sample_predicted_stem": "A circle C passes through the points A(1, 2) and B(3, 4) and its center lies on the line 2x + y = 5. If a chord of C of length 4 units is bisected at the point P(h, k), then the locus of P is a circle of radius:",
+        "confidence_pct": 24,
+        "reasoning": "Circle appeared in 18/20 shifts in 2024 (Exp25=0.82, slope +0.12/yr). basic-theorems-of-a-circle was its #1 topic in 2024 with 5/20 Qs (5/20 shifts, 100% MCQ), ahead of common tangents (3/20) and tangent/chord-midpoint (2/20 each)."
+      },
+      {
+        "q_no": 16,
+        "type": "mcq",
+        "chapter": "quadratic-equation-and-inequalities",
+        "topic": "relation-between-roots-and-coefficients",
+        "exact_archetype_or_formula": "Vieta's formulas (alpha + beta = -b/a, alpha*beta = c/a) linked with Newton's recurrence a_n = p*alpha^n + q*beta^n or AP/GP coefficient condition, OR exponential/quadratic substitution (a + sqrt(b))^x + (a - sqrt(b))^x = C.",
+        "sample_predicted_stem": "Let alpha and beta be the roots of the equation x^2 - 5x + 2 = 0. If a_n = alpha^n + beta^n for n >= 1, then the value of (a_10 + 2*a_8) / a_9 is equal to:",
+        "confidence_pct": 38,
+        "reasoning": "Quadratic Equations appeared in 17/20 shifts in 2024 (Exp25=0.81). relation-between-roots-and-coefficients dominates (46/108 all-time, 9/18 in 2024, 9/20 shifts, 77.8% MCQ in 2024)."
+      },
+      {
+        "q_no": 17,
+        "type": "mcq",
+        "chapter": "statistics",
+        "topic": "calculation-of-standard-deviation,-variance-and-mean-deviation-of-grouped-and-ungrouped-data",
+        "exact_archetype_or_formula": "Shifted sums sum(x_i - alpha) and sum(x_i - beta)^2 to recover mean and variance sigma^2 = (1/n)sum(x_i^2) - mean^2, OR finding two missing observations (a, b) from mean/median & variance/mean-deviation.",
+        "sample_predicted_stem": "Consider 8 observations x1, x2, ..., x8 such that sum_{i=1}^8 (x_i - 3) = 16 and sum_{i=1}^8 (x_i - 6)^2 = 40. If the mean and variance of these observations are mu and sigma^2 respectively, then mu + 2*sigma^2 is equal to:",
+        "confidence_pct": 44,
+        "reasoning": "Statistics appeared in 15/20 shifts in 2024 (Exp25=0.63, 64.3% MCQ in 2024). Ultra-concentrated: 78/85 all-time (91.8%) and 14/15 in 2024 are standard-deviation/variance/mean-deviation problems using shifted-sum formulas."
+      },
+      {
+        "q_no": 18,
+        "type": "mcq",
+        "chapter": "sets-and-relations",
+        "topic": "symmetric,-transitive-and-reflexive-properties",
+        "exact_archetype_or_formula": "Evaluating two binary relations R1, R2 on R, N x N, or power set P(S) for reflexive, symmetric, transitive, and equivalence properties (Statement/option matching).",
+        "sample_predicted_stem": "Let R1 and R2 be two relations on N x N defined by (a, b) R1 (c, d) <=> a*d = b*c and (a, b) R2 (c, d) <=> a + c = b + d. Then:",
+        "confidence_pct": 28,
+        "reasoning": "Sets & Relations grew +0.24/yr to 16 Qs (15/20 shifts in 2024, Exp25=0.60). symmetric,-transitive-and-reflexive-properties is 100% MCQ in 2024 (7/7 MCQ, 7/20 shifts), cleanly separating it from counting-relations (71.4% NVQ)."
+      },
+      {
+        "q_no": 19,
+        "type": "mcq",
+        "chapter": "parabola",
+        "topic": "chord-of-parabola",
+        "exact_archetype_or_formula": "Focal chord / double ordinate / chord with given midpoint (T = S1) on y^2 = 4ax, finding length, ratio of focal segments, or locus of midpoint/intersection with line.",
+        "sample_predicted_stem": "Let P(at^2, 2at) be a point on the parabola y^2 = 8x such that the focal chord through P has length 18 units. If the chord intersects the parabola again at Q, then the square of the distance between the midpoint of PQ and the focus is:",
+        "confidence_pct": 18,
+        "reasoning": "Conic Sections combined (parabola + ellipse + hyperbola) expect 1.44 Qs/shift (~78-84% chance of >=1 conic in a shift). Parabola is the top single conic (Exp25=0.58, 83 total, 12 in 2024) and chord-of-parabola led 2024 (4/12 Qs); note hyperbola basic-definition (8/11 in 2024, 7/20 shifts) is a strong conic rival."
+      },
+      {
+        "q_no": 20,
+        "type": "mcq",
+        "chapter": "differentiation",
+        "topic": "successive-differentiation",
+        "exact_archetype_or_formula": "Implicit/parametric/composite second-order derivative d^2y/dx^2 or derivative recurrence at a specified point x = x0 (often paired with inverse-trig or exp/trig substitution).",
+        "sample_predicted_stem": "If y = (tan^{-1} x)^2 for all x in R, then the value of (1 + x^2)^2 * y''(x) + 2x(1 + x^2) * y'(x) is equal to:",
+        "confidence_pct": 18,
+        "reasoning": "Differentiation rose sharply from 1.41% (2020-23) to 2.51% in 2024 (15 Qs, 13/20 shifts, Exp25=0.55). successive-differentiation grew 1->0->2->5->5 (60% MCQ in 2024), tied with methods-of-differentiation (5/15, 80% MCQ). Selected by Joint Poisson optimization over a 2nd vector slot (0.425 vs 0.422)."
+      },
+      {
+        "q_no": 21,
+        "type": "integer",
+        "chapter": "3d-geometry",
+        "topic": "lines-in-space",
+        "exact_archetype_or_formula": "Shortest distance between two skew lines r = a1 + lambda*b1 and r = a2 + mu*b2: d = |(a2 - a1).(b1 x b2)| / |b1 x b2|, reporting scaled integer k*d^2.",
+        "sample_predicted_stem": "Let d be the shortest distance between the lines (x - 1)/2 = (y + 1)/1 = (z - 2)/(-2) and (x - 3)/1 = (y - 1)/(-2) = z/2. Then 65*d^2 is equal to __________. [Verified ans: 36]",
+        "confidence_pct": 42,
+        "reasoning": "#1 Section B NVQ expectation (E[NVQ]=0.375). lines-in-space had 14 integer Qs across 20 shifts in 2024 (38.9% NVQ) and averages 1.80 Qs/shift—making a second lines-in-space question in Section B the single highest-probability numerical slot."
+      },
+      {
+        "q_no": 22,
+        "type": "integer",
+        "chapter": "definite-integration",
+        "topic": "newton-lebnitz-rule-of-differentiation",
+        "exact_archetype_or_formula": "Differentiating an integral-defined function F(g(x)) = int_a^{g(x)} h(t)f(t)dt using Newton-Leibniz rule d/dx[F(g(x))] = h(g(x))f(g(x))g'(x) to extract f(u) and evaluate a finite sum sum_{r=1}^N f(r).",
+        "sample_predicted_stem": "Let f: (0, inf) -> R be a continuous function and F(x) = int_0^x t*f(t) dt. If F(x^2) = x^6 + x^8 for all x > 0, then sum_{r=1}^5 f(r) is equal to __________. [Verified ans: 265]",
+        "confidence_pct": 20,
+        "reasoning": "#2 Section B NVQ expectation (E[NVQ]=0.344). newton-lebnitz-rule had 7/20 shifts and 42.9% NVQ in 2024 (both top sample stems in 2024 were [integer]). Covers the chapter's #2 topic alongside Q2's properties-of-definite-integration (note: a 2nd properties-of-definite-integration NVQ also has ~30-35% chance)."
+      },
+      {
+        "q_no": 23,
+        "type": "integer",
+        "chapter": "sequences-and-series",
+        "topic": "summation-of-series",
+        "exact_archetype_or_formula": "Telescoping partial-fraction summation (method of differences) such as 2k/(k^4 + k^2 + 1) = 1/(k^2 - k + 1) - 1/(k^2 + k + 1), or double sum sum_{k=1}^n S_k yielding an exact integer parameter.",
+        "sample_predicted_stem": "If sum_{k=1}^{10} k / (k^4 + k^2 + 1) = m / 111, where m is a positive integer, then m is equal to __________. [Verified ans: 55]",
+        "confidence_pct": 28,
+        "reasoning": "#3 Section B NVQ expectation (E[NVQ]=0.342; overall chapter 20/20 in 2024, Exp25=1.37). summation-of-series is 72/172 all-time and jumped to 55.6% NVQ in 2024 (5 integer Qs out of 9)."
+      },
+      {
+        "q_no": 24,
+        "type": "integer",
+        "chapter": "permutations-and-combinations",
+        "topic": "number-of-combinations",
+        "exact_archetype_or_formula": "Counting non-negative integer solutions to linear Diophantine equations x + ay + bz = N (iterating over largest-coefficient variable z and summing floor counts), or constrained selection/distribution.",
+        "sample_predicted_stem": "The number of elements in the set S = { (x, y, z) : x, y, z in Z, x + 2y + 3z = 30, x, y, z >= 0 } is equal to __________. [Verified ans: 91]",
+        "confidence_pct": 25,
+        "reasoning": "#4 Section B NVQ expectation (E[NVQ]=0.323). P&C carries the highest NVQ% of any retained Maths chapter (59.7% all-time), and number-of-combinations led 2024 (9/21 Qs, 8/20 shifts, 44.4% NVQ) with linear-Diophantine counting as a signature integer stem."
+      },
+      {
+        "q_no": 25,
+        "type": "integer",
+        "chapter": "binomial-theorem",
+        "topic": "problems-based-on-binomial-co-efficient-and-collection-of-binomial-co-efficient",
+        "exact_archetype_or_formula": "Weighted binomial-coefficient sum using r*C(n,r) = n*C(n-1,r-1) and r(r-1)*C(n,r) = n(n-1)*C(n-2,r-2) (alternate: general-term independent of x / divisibility remainder).",
+        "sample_predicted_stem": "If sum_{r=0}^{10} (r^2 + 3r + 1) * C(10, r) = alpha * 2^8, then alpha is equal to __________. [Verified ans: 174]",
+        "confidence_pct": 26,
+        "reasoning": "#5 Section B NVQ expectation (E[NVQ]=0.319). Binomial Theorem has 49.7% NVQ all-time; binomial-coefficient problems led 2024 (11/23 Qs, 9/20 shifts, 45.5% NVQ), while general-term had 60.0% NVQ (5/20 shifts) and is the top alternate."
+      }
+    ]
+  },
+  "statistical_baseline": {
+    "model": "recency_weighted_post_purge_v1",
+    "trained_on_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "trained_shifts": 109,
+    "trained_questions": 7917,
+    "subjects": {
+      "physics": [
+        {
+          "chapter": "atoms-and-nuclei",
+          "predicted_share_pct": 7.87,
+          "predicted_q_per_shift": 1.968,
+          "p_at_least_1_q_pct": 86.0,
+          "empirical_share_2024_pct": 8.28,
+          "empirical_share_2020_2023_pct": 6.21,
+          "empirical_nvq_pct": 34.4,
+          "slope_pct_per_yr": 0.748,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "heat-and-thermodynamics",
+          "predicted_share_pct": 7.54,
+          "predicted_q_per_shift": 1.884,
+          "p_at_least_1_q_pct": 84.8,
+          "empirical_share_2024_pct": 7.25,
+          "empirical_share_2020_2023_pct": 8.43,
+          "empirical_nvq_pct": 18.3,
+          "slope_pct_per_yr": -0.76,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "properties-of-matter",
+          "predicted_share_pct": 7.27,
+          "predicted_q_per_shift": 1.816,
+          "p_at_least_1_q_pct": 83.7,
+          "empirical_share_2024_pct": 7.25,
+          "empirical_share_2020_2023_pct": 6.41,
+          "empirical_nvq_pct": 37.0,
+          "slope_pct_per_yr": 0.488,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "units-and-measurements",
+          "predicted_share_pct": 6.06,
+          "predicted_q_per_shift": 1.515,
+          "p_at_least_1_q_pct": 78.0,
+          "empirical_share_2024_pct": 6.83,
+          "empirical_share_2020_2023_pct": 4.7,
+          "empirical_nvq_pct": 11.1,
+          "slope_pct_per_yr": 0.008,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "current-electricity",
+          "predicted_share_pct": 5.73,
+          "predicted_q_per_shift": 1.434,
+          "p_at_least_1_q_pct": 76.2,
+          "empirical_share_2024_pct": 5.8,
+          "empirical_share_2020_2023_pct": 5.15,
+          "empirical_nvq_pct": 38.5,
+          "slope_pct_per_yr": 0.289,
+          "shift_presence_2024": "18/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "gravitation",
+          "predicted_share_pct": 5.24,
+          "predicted_q_per_shift": 1.311,
+          "p_at_least_1_q_pct": 73.0,
+          "empirical_share_2024_pct": 4.97,
+          "empirical_share_2020_2023_pct": 5.3,
+          "empirical_nvq_pct": 8.5,
+          "slope_pct_per_yr": 0.104,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "electrostatics",
+          "predicted_share_pct": 4.65,
+          "predicted_q_per_shift": 1.164,
+          "p_at_least_1_q_pct": 68.8,
+          "empirical_share_2024_pct": 4.97,
+          "empirical_share_2020_2023_pct": 3.59,
+          "empirical_nvq_pct": 34.7,
+          "slope_pct_per_yr": 0.424,
+          "shift_presence_2024": "18/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "alternating-current",
+          "predicted_share_pct": 4.6,
+          "predicted_q_per_shift": 1.15,
+          "p_at_least_1_q_pct": 68.3,
+          "empirical_share_2024_pct": 4.76,
+          "empirical_share_2020_2023_pct": 4.09,
+          "empirical_nvq_pct": 36.5,
+          "slope_pct_per_yr": 0.259,
+          "shift_presence_2024": "16/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "magnetics",
+          "predicted_share_pct": 4.43,
+          "predicted_q_per_shift": 1.108,
+          "p_at_least_1_q_pct": 67.0,
+          "empirical_share_2024_pct": 4.76,
+          "empirical_share_2020_2023_pct": 3.69,
+          "empirical_nvq_pct": 30.2,
+          "slope_pct_per_yr": -0.054,
+          "shift_presence_2024": "17/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "dual-nature-of-radiation",
+          "predicted_share_pct": 4.29,
+          "predicted_q_per_shift": 1.074,
+          "p_at_least_1_q_pct": 65.8,
+          "empirical_share_2024_pct": 4.14,
+          "empirical_share_2020_2023_pct": 4.95,
+          "empirical_nvq_pct": 11.0,
+          "slope_pct_per_yr": -0.445,
+          "shift_presence_2024": "17/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "wave-optics",
+          "predicted_share_pct": 4.02,
+          "predicted_q_per_shift": 1.004,
+          "p_at_least_1_q_pct": 63.4,
+          "empirical_share_2024_pct": 4.55,
+          "empirical_share_2020_2023_pct": 3.08,
+          "empirical_nvq_pct": 42.2,
+          "slope_pct_per_yr": -0.025,
+          "shift_presence_2024": "17/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "geometrical-optics",
+          "predicted_share_pct": 3.83,
+          "predicted_q_per_shift": 0.958,
+          "p_at_least_1_q_pct": 61.6,
+          "empirical_share_2024_pct": 3.52,
+          "empirical_share_2020_2023_pct": 4.29,
+          "empirical_nvq_pct": 36.3,
+          "slope_pct_per_yr": -0.27,
+          "shift_presence_2024": "13/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "electromagnetic-waves",
+          "predicted_share_pct": 3.46,
+          "predicted_q_per_shift": 0.864,
+          "p_at_least_1_q_pct": 57.9,
+          "empirical_share_2024_pct": 3.11,
+          "empirical_share_2020_2023_pct": 4.29,
+          "empirical_nvq_pct": 17.0,
+          "slope_pct_per_yr": -0.474,
+          "shift_presence_2024": "15/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "rotational-motion",
+          "predicted_share_pct": 3.13,
+          "predicted_q_per_shift": 0.782,
+          "p_at_least_1_q_pct": 54.2,
+          "empirical_share_2024_pct": 3.11,
+          "empirical_share_2020_2023_pct": 3.54,
+          "empirical_nvq_pct": 58.8,
+          "slope_pct_per_yr": -0.455,
+          "shift_presence_2024": "13/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "motion-in-a-straight-line",
+          "predicted_share_pct": 3.12,
+          "predicted_q_per_shift": 0.78,
+          "p_at_least_1_q_pct": 54.1,
+          "empirical_share_2024_pct": 3.31,
+          "empirical_share_2020_2023_pct": 2.37,
+          "empirical_nvq_pct": 30.2,
+          "slope_pct_per_yr": 0.429,
+          "shift_presence_2024": "14/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "simple-harmonic-motion",
+          "predicted_share_pct": 2.94,
+          "predicted_q_per_shift": 0.734,
+          "p_at_least_1_q_pct": 52.0,
+          "empirical_share_2024_pct": 2.9,
+          "empirical_share_2020_2023_pct": 3.18,
+          "empirical_nvq_pct": 40.3,
+          "slope_pct_per_yr": 0.031,
+          "shift_presence_2024": "13/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "electromagnetic-induction",
+          "predicted_share_pct": 2.92,
+          "predicted_q_per_shift": 0.731,
+          "p_at_least_1_q_pct": 51.8,
+          "empirical_share_2024_pct": 3.11,
+          "empirical_share_2020_2023_pct": 2.22,
+          "empirical_nvq_pct": 50.8,
+          "slope_pct_per_yr": 0.212,
+          "shift_presence_2024": "11/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "laws-of-motion",
+          "predicted_share_pct": 2.91,
+          "predicted_q_per_shift": 0.727,
+          "p_at_least_1_q_pct": 51.7,
+          "empirical_share_2024_pct": 3.31,
+          "empirical_share_2020_2023_pct": 2.07,
+          "empirical_nvq_pct": 22.8,
+          "slope_pct_per_yr": 0.22,
+          "shift_presence_2024": "12/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "work-power-and-energy",
+          "predicted_share_pct": 2.49,
+          "predicted_q_per_shift": 0.624,
+          "p_at_least_1_q_pct": 46.4,
+          "empirical_share_2024_pct": 2.28,
+          "empirical_share_2020_2023_pct": 2.63,
+          "empirical_nvq_pct": 47.6,
+          "slope_pct_per_yr": 0.115,
+          "shift_presence_2024": "9/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "waves",
+          "predicted_share_pct": 2.32,
+          "predicted_q_per_shift": 0.579,
+          "p_at_least_1_q_pct": 44.0,
+          "empirical_share_2024_pct": 1.86,
+          "empirical_share_2020_2023_pct": 3.33,
+          "empirical_nvq_pct": 57.3,
+          "slope_pct_per_yr": -0.512,
+          "shift_presence_2024": "9/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "circular-motion",
+          "predicted_share_pct": 2.05,
+          "predicted_q_per_shift": 0.512,
+          "p_at_least_1_q_pct": 40.1,
+          "empirical_share_2024_pct": 2.07,
+          "empirical_share_2020_2023_pct": 1.57,
+          "empirical_nvq_pct": 14.6,
+          "slope_pct_per_yr": 0.375,
+          "shift_presence_2024": "8/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "center-of-mass",
+          "predicted_share_pct": 1.96,
+          "predicted_q_per_shift": 0.491,
+          "p_at_least_1_q_pct": 38.8,
+          "empirical_share_2024_pct": 1.86,
+          "empirical_share_2020_2023_pct": 2.32,
+          "empirical_nvq_pct": 36.4,
+          "slope_pct_per_yr": -0.369,
+          "shift_presence_2024": "6/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "motion-in-a-plane",
+          "predicted_share_pct": 1.94,
+          "predicted_q_per_shift": 0.484,
+          "p_at_least_1_q_pct": 38.4,
+          "empirical_share_2024_pct": 1.66,
+          "empirical_share_2020_2023_pct": 2.17,
+          "empirical_nvq_pct": 29.4,
+          "slope_pct_per_yr": 0.048,
+          "shift_presence_2024": "6/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "capacitor",
+          "predicted_share_pct": 1.82,
+          "predicted_q_per_shift": 0.456,
+          "p_at_least_1_q_pct": 36.6,
+          "empirical_share_2024_pct": 1.66,
+          "empirical_share_2020_2023_pct": 2.22,
+          "empirical_nvq_pct": 36.5,
+          "slope_pct_per_yr": -0.217,
+          "shift_presence_2024": "7/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "magnetic-properties-of-matter",
+          "predicted_share_pct": 1.32,
+          "predicted_q_per_shift": 0.329,
+          "p_at_least_1_q_pct": 28.1,
+          "empirical_share_2024_pct": 1.04,
+          "empirical_share_2020_2023_pct": 1.67,
+          "empirical_nvq_pct": 21.1,
+          "slope_pct_per_yr": 0.064,
+          "shift_presence_2024": "5/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "vector-algebra",
+          "predicted_share_pct": 1.18,
+          "predicted_q_per_shift": 0.296,
+          "p_at_least_1_q_pct": 25.6,
+          "empirical_share_2024_pct": 1.24,
+          "empirical_share_2020_2023_pct": 0.96,
+          "empirical_nvq_pct": 44.0,
+          "slope_pct_per_yr": 0.158,
+          "shift_presence_2024": "6/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "electronic-devices",
+          "predicted_share_pct": 0.9,
+          "predicted_q_per_shift": 0.226,
+          "p_at_least_1_q_pct": 20.2,
+          "empirical_share_2024_pct": 0.41,
+          "empirical_share_2020_2023_pct": 1.97,
+          "empirical_nvq_pct": 19.5,
+          "slope_pct_per_yr": -0.272,
+          "shift_presence_2024": "2/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "communication-systems",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.0,
+          "empirical_share_2020_2023_pct": 3.59,
+          "empirical_nvq_pct": 26.8,
+          "slope_pct_per_yr": -0.113,
+          "shift_presence_2024": "0/20",
+          "is_deleted": true
+        }
+      ],
+      "chemistry": [
+        {
+          "chapter": "coordination-compounds",
+          "predicted_share_pct": 10.38,
+          "predicted_q_per_shift": 2.595,
+          "p_at_least_1_q_pct": 92.5,
+          "empirical_share_2024_pct": 10.46,
+          "empirical_share_2020_2023_pct": 7.83,
+          "empirical_nvq_pct": 30.6,
+          "slope_pct_per_yr": -0.014,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "chemical-bonding-and-molecular-structure",
+          "predicted_share_pct": 9.5,
+          "predicted_q_per_shift": 2.376,
+          "p_at_least_1_q_pct": 90.7,
+          "empirical_share_2024_pct": 10.02,
+          "empirical_share_2020_2023_pct": 5.62,
+          "empirical_nvq_pct": 38.0,
+          "slope_pct_per_yr": 1.004,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "d-and-f-block-elements",
+          "predicted_share_pct": 7.56,
+          "predicted_q_per_shift": 1.889,
+          "p_at_least_1_q_pct": 84.9,
+          "empirical_share_2024_pct": 7.41,
+          "empirical_share_2020_2023_pct": 5.78,
+          "empirical_nvq_pct": 24.1,
+          "slope_pct_per_yr": 0.529,
+          "shift_presence_2024": "18/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "some-basic-concepts-of-chemistry",
+          "predicted_share_pct": 6.74,
+          "predicted_q_per_shift": 1.684,
+          "p_at_least_1_q_pct": 81.4,
+          "empirical_share_2024_pct": 5.88,
+          "empirical_share_2020_2023_pct": 6.7,
+          "empirical_nvq_pct": 72.8,
+          "slope_pct_per_yr": -0.188,
+          "shift_presence_2024": "19/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "p-block-elements",
+          "predicted_share_pct": 6.48,
+          "predicted_q_per_shift": 1.619,
+          "p_at_least_1_q_pct": 80.2,
+          "empirical_share_2024_pct": 7.41,
+          "empirical_share_2020_2023_pct": 2.38,
+          "empirical_nvq_pct": 9.0,
+          "slope_pct_per_yr": 1.258,
+          "shift_presence_2024": "18/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "electrochemistry",
+          "predicted_share_pct": 6.31,
+          "predicted_q_per_shift": 1.577,
+          "p_at_least_1_q_pct": 79.3,
+          "empirical_share_2024_pct": 6.32,
+          "empirical_share_2020_2023_pct": 4.54,
+          "empirical_nvq_pct": 64.6,
+          "slope_pct_per_yr": 0.31,
+          "shift_presence_2024": "17/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "structure-of-atom",
+          "predicted_share_pct": 5.29,
+          "predicted_q_per_shift": 1.322,
+          "p_at_least_1_q_pct": 73.3,
+          "empirical_share_2024_pct": 4.79,
+          "empirical_share_2020_2023_pct": 4.75,
+          "empirical_nvq_pct": 45.5,
+          "slope_pct_per_yr": 0.121,
+          "shift_presence_2024": "18/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "periodic-table-and-periodicity",
+          "predicted_share_pct": 5.08,
+          "predicted_q_per_shift": 1.269,
+          "p_at_least_1_q_pct": 71.9,
+          "empirical_share_2024_pct": 5.45,
+          "empirical_share_2020_2023_pct": 3.62,
+          "empirical_nvq_pct": 4.3,
+          "slope_pct_per_yr": -0.249,
+          "shift_presence_2024": "15/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "thermodynamics",
+          "predicted_share_pct": 4.67,
+          "predicted_q_per_shift": 1.167,
+          "p_at_least_1_q_pct": 68.9,
+          "empirical_share_2024_pct": 4.36,
+          "empirical_share_2020_2023_pct": 4.21,
+          "empirical_nvq_pct": 80.6,
+          "slope_pct_per_yr": -0.103,
+          "shift_presence_2024": "18/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "basics-of-organic-chemistry",
+          "predicted_share_pct": 4.39,
+          "predicted_q_per_shift": 1.098,
+          "p_at_least_1_q_pct": 66.6,
+          "empirical_share_2024_pct": 5.01,
+          "empirical_share_2020_2023_pct": 2.11,
+          "empirical_nvq_pct": 24.2,
+          "slope_pct_per_yr": 0.457,
+          "shift_presence_2024": "15/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "biomolecules",
+          "predicted_share_pct": 4.27,
+          "predicted_q_per_shift": 1.068,
+          "p_at_least_1_q_pct": 65.6,
+          "empirical_share_2024_pct": 4.14,
+          "empirical_share_2020_2023_pct": 3.73,
+          "empirical_nvq_pct": 22.7,
+          "slope_pct_per_yr": -0.114,
+          "shift_presence_2024": "17/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "chemical-kinetics-and-nuclear-chemistry",
+          "predicted_share_pct": 4.13,
+          "predicted_q_per_shift": 1.033,
+          "p_at_least_1_q_pct": 64.4,
+          "empirical_share_2024_pct": 3.7,
+          "empirical_share_2020_2023_pct": 3.94,
+          "empirical_nvq_pct": 83.3,
+          "slope_pct_per_yr": -0.07,
+          "shift_presence_2024": "17/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "practical-organic-chemistry",
+          "predicted_share_pct": 4.08,
+          "predicted_q_per_shift": 1.019,
+          "p_at_least_1_q_pct": 63.9,
+          "empirical_share_2024_pct": 3.92,
+          "empirical_share_2020_2023_pct": 3.29,
+          "empirical_nvq_pct": 29.1,
+          "slope_pct_per_yr": 0.314,
+          "shift_presence_2024": "14/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "solutions",
+          "predicted_share_pct": 3.59,
+          "predicted_q_per_shift": 0.897,
+          "p_at_least_1_q_pct": 59.2,
+          "empirical_share_2024_pct": 2.83,
+          "empirical_share_2020_2023_pct": 4.16,
+          "empirical_nvq_pct": 77.8,
+          "slope_pct_per_yr": -0.123,
+          "shift_presence_2024": "13/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "compounds-containing-nitrogen",
+          "predicted_share_pct": 3.03,
+          "predicted_q_per_shift": 0.759,
+          "p_at_least_1_q_pct": 53.2,
+          "empirical_share_2024_pct": 3.27,
+          "empirical_share_2020_2023_pct": 1.78,
+          "empirical_nvq_pct": 29.2,
+          "slope_pct_per_yr": 0.394,
+          "shift_presence_2024": "11/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "redox-reactions",
+          "predicted_share_pct": 3.03,
+          "predicted_q_per_shift": 0.757,
+          "p_at_least_1_q_pct": 53.1,
+          "empirical_share_2024_pct": 3.27,
+          "empirical_share_2020_2023_pct": 1.73,
+          "empirical_nvq_pct": 48.9,
+          "slope_pct_per_yr": 0.199,
+          "shift_presence_2024": "11/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "chemical-equilibrium",
+          "predicted_share_pct": 2.44,
+          "predicted_q_per_shift": 0.611,
+          "p_at_least_1_q_pct": 45.7,
+          "empirical_share_2024_pct": 2.18,
+          "empirical_share_2020_2023_pct": 2.59,
+          "empirical_nvq_pct": 69.0,
+          "slope_pct_per_yr": -0.174,
+          "shift_presence_2024": "10/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "ionic-equilibrium",
+          "predicted_share_pct": 2.42,
+          "predicted_q_per_shift": 0.605,
+          "p_at_least_1_q_pct": 45.4,
+          "empirical_share_2024_pct": 1.96,
+          "empirical_share_2020_2023_pct": 2.97,
+          "empirical_nvq_pct": 51.6,
+          "slope_pct_per_yr": -0.448,
+          "shift_presence_2024": "8/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "alcohols-phenols-and-ethers",
+          "predicted_share_pct": 2.26,
+          "predicted_q_per_shift": 0.564,
+          "p_at_least_1_q_pct": 43.1,
+          "empirical_share_2024_pct": 2.18,
+          "empirical_share_2020_2023_pct": 1.46,
+          "empirical_nvq_pct": 16.2,
+          "slope_pct_per_yr": 0.394,
+          "shift_presence_2024": "8/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "aldehydes-ketones-and-carboxylic-acids",
+          "predicted_share_pct": 1.84,
+          "predicted_q_per_shift": 0.46,
+          "p_at_least_1_q_pct": 36.9,
+          "empirical_share_2024_pct": 1.96,
+          "empirical_share_2020_2023_pct": 1.4,
+          "empirical_nvq_pct": 40.0,
+          "slope_pct_per_yr": 0.015,
+          "shift_presence_2024": "9/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "haloalkanes-and-haloarenes",
+          "predicted_share_pct": 1.65,
+          "predicted_q_per_shift": 0.412,
+          "p_at_least_1_q_pct": 33.8,
+          "empirical_share_2024_pct": 1.96,
+          "empirical_share_2020_2023_pct": 0.54,
+          "empirical_nvq_pct": 15.8,
+          "slope_pct_per_yr": 0.324,
+          "shift_presence_2024": "8/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "hydrocarbons",
+          "predicted_share_pct": 0.87,
+          "predicted_q_per_shift": 0.218,
+          "p_at_least_1_q_pct": 19.6,
+          "empirical_share_2024_pct": 0.65,
+          "empirical_share_2020_2023_pct": 1.19,
+          "empirical_nvq_pct": 24.0,
+          "slope_pct_per_yr": -0.06,
+          "shift_presence_2024": "3/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "surface-chemistry",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.44,
+          "empirical_share_2020_2023_pct": 2.38,
+          "empirical_nvq_pct": 8.7,
+          "slope_pct_per_yr": -0.473,
+          "shift_presence_2024": "2/20",
+          "is_deleted": true
+        },
+        {
+          "chapter": "chemistry-in-everyday-life",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.44,
+          "empirical_share_2020_2023_pct": 0.49,
+          "empirical_nvq_pct": 9.1,
+          "slope_pct_per_yr": -0.022,
+          "shift_presence_2024": "2/20",
+          "is_deleted": true
+        },
+        {
+          "chapter": "isolation-of-elements",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.0,
+          "empirical_share_2020_2023_pct": 4.32,
+          "empirical_nvq_pct": 3.8,
+          "slope_pct_per_yr": -0.722,
+          "shift_presence_2024": "0/20",
+          "is_deleted": true
+        },
+        {
+          "chapter": "s-block-elements",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.0,
+          "empirical_share_2020_2023_pct": 3.56,
+          "empirical_nvq_pct": 3.0,
+          "slope_pct_per_yr": -0.174,
+          "shift_presence_2024": "0/20",
+          "is_deleted": true
+        },
+        {
+          "chapter": "environmental-chemistry",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.0,
+          "empirical_share_2020_2023_pct": 3.46,
+          "empirical_nvq_pct": 0.0,
+          "slope_pct_per_yr": -0.62,
+          "shift_presence_2024": "0/20",
+          "is_deleted": true
+        },
+        {
+          "chapter": "hydrogen",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.0,
+          "empirical_share_2020_2023_pct": 3.35,
+          "empirical_nvq_pct": 3.2,
+          "slope_pct_per_yr": -0.659,
+          "shift_presence_2024": "0/20",
+          "is_deleted": true
+        },
+        {
+          "chapter": "polymers",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.0,
+          "empirical_share_2020_2023_pct": 2.32,
+          "empirical_nvq_pct": 2.3,
+          "slope_pct_per_yr": -0.356,
+          "shift_presence_2024": "0/20",
+          "is_deleted": true
+        },
+        {
+          "chapter": "solid-state",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.0,
+          "empirical_share_2020_2023_pct": 2.11,
+          "empirical_nvq_pct": 59.0,
+          "slope_pct_per_yr": -0.446,
+          "shift_presence_2024": "0/20",
+          "is_deleted": true
+        },
+        {
+          "chapter": "gaseous-state",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.0,
+          "empirical_share_2020_2023_pct": 1.73,
+          "empirical_nvq_pct": 84.4,
+          "slope_pct_per_yr": -0.303,
+          "shift_presence_2024": "0/20",
+          "is_deleted": true
+        }
+      ],
+      "maths": [
+        {
+          "chapter": "3d-geometry",
+          "predicted_share_pct": 7.82,
+          "predicted_q_per_shift": 1.956,
+          "p_at_least_1_q_pct": 85.9,
+          "empirical_share_2024_pct": 7.19,
+          "empirical_share_2020_2023_pct": 7.58,
+          "empirical_nvq_pct": 32.6,
+          "slope_pct_per_yr": 0.893,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "definite-integration",
+          "predicted_share_pct": 6.99,
+          "predicted_q_per_shift": 1.746,
+          "p_at_least_1_q_pct": 82.6,
+          "empirical_share_2024_pct": 7.19,
+          "empirical_share_2020_2023_pct": 6.4,
+          "empirical_nvq_pct": 31.6,
+          "slope_pct_per_yr": 0.226,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "matrices-and-determinants",
+          "predicted_share_pct": 6.83,
+          "predicted_q_per_shift": 1.708,
+          "p_at_least_1_q_pct": 81.9,
+          "empirical_share_2024_pct": 6.69,
+          "empirical_share_2020_2023_pct": 7.27,
+          "empirical_nvq_pct": 28.4,
+          "slope_pct_per_yr": -0.351,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "vector-algebra",
+          "predicted_share_pct": 5.84,
+          "predicted_q_per_shift": 1.461,
+          "p_at_least_1_q_pct": 76.8,
+          "empirical_share_2024_pct": 5.85,
+          "empirical_share_2020_2023_pct": 5.07,
+          "empirical_nvq_pct": 28.7,
+          "slope_pct_per_yr": 0.56,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "differential-equations",
+          "predicted_share_pct": 5.76,
+          "predicted_q_per_shift": 1.441,
+          "p_at_least_1_q_pct": 76.3,
+          "empirical_share_2024_pct": 6.19,
+          "empirical_share_2020_2023_pct": 4.79,
+          "empirical_nvq_pct": 25.8,
+          "slope_pct_per_yr": 0.239,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "sequences-and-series",
+          "predicted_share_pct": 5.64,
+          "predicted_q_per_shift": 1.409,
+          "p_at_least_1_q_pct": 75.6,
+          "empirical_share_2024_pct": 5.69,
+          "empirical_share_2020_2023_pct": 5.42,
+          "empirical_nvq_pct": 40.1,
+          "slope_pct_per_yr": -0.149,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "limits-continuity-and-differentiability",
+          "predicted_share_pct": 4.52,
+          "predicted_q_per_shift": 1.129,
+          "p_at_least_1_q_pct": 67.7,
+          "empirical_share_2024_pct": 4.68,
+          "empirical_share_2020_2023_pct": 4.95,
+          "empirical_nvq_pct": 31.2,
+          "slope_pct_per_yr": -0.625,
+          "shift_presence_2024": "17/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "binomial-theorem",
+          "predicted_share_pct": 4.44,
+          "predicted_q_per_shift": 1.111,
+          "p_at_least_1_q_pct": 67.1,
+          "empirical_share_2024_pct": 3.85,
+          "empirical_share_2020_2023_pct": 5.19,
+          "empirical_nvq_pct": 49.7,
+          "slope_pct_per_yr": 0.006,
+          "shift_presence_2024": "18/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "probability",
+          "predicted_share_pct": 4.39,
+          "predicted_q_per_shift": 1.097,
+          "p_at_least_1_q_pct": 66.6,
+          "empirical_share_2024_pct": 4.35,
+          "empirical_share_2020_2023_pct": 4.28,
+          "empirical_nvq_pct": 20.0,
+          "slope_pct_per_yr": 0.017,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "application-of-derivatives",
+          "predicted_share_pct": 4.17,
+          "predicted_q_per_shift": 1.043,
+          "p_at_least_1_q_pct": 64.7,
+          "empirical_share_2024_pct": 4.35,
+          "empirical_share_2020_2023_pct": 4.28,
+          "empirical_nvq_pct": 24.4,
+          "slope_pct_per_yr": -0.545,
+          "shift_presence_2024": "18/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "permutations-and-combinations",
+          "predicted_share_pct": 4.01,
+          "predicted_q_per_shift": 1.003,
+          "p_at_least_1_q_pct": 63.3,
+          "empirical_share_2024_pct": 3.51,
+          "empirical_share_2020_2023_pct": 4.24,
+          "empirical_nvq_pct": 59.7,
+          "slope_pct_per_yr": 0.249,
+          "shift_presence_2024": "16/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "complex-numbers",
+          "predicted_share_pct": 3.93,
+          "predicted_q_per_shift": 0.984,
+          "p_at_least_1_q_pct": 62.6,
+          "empirical_share_2024_pct": 4.01,
+          "empirical_share_2020_2023_pct": 3.69,
+          "empirical_nvq_pct": 28.0,
+          "slope_pct_per_yr": 0.009,
+          "shift_presence_2024": "19/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "functions",
+          "predicted_share_pct": 3.65,
+          "predicted_q_per_shift": 0.913,
+          "p_at_least_1_q_pct": 59.9,
+          "empirical_share_2024_pct": 3.68,
+          "empirical_share_2020_2023_pct": 3.06,
+          "empirical_nvq_pct": 30.0,
+          "slope_pct_per_yr": 0.39,
+          "shift_presence_2024": "17/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "area-under-the-curves",
+          "predicted_share_pct": 3.61,
+          "predicted_q_per_shift": 0.902,
+          "p_at_least_1_q_pct": 59.4,
+          "empirical_share_2024_pct": 3.68,
+          "empirical_share_2020_2023_pct": 2.95,
+          "empirical_nvq_pct": 39.2,
+          "slope_pct_per_yr": 0.329,
+          "shift_presence_2024": "20/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "straight-lines-and-pair-of-straight-lines",
+          "predicted_share_pct": 3.47,
+          "predicted_q_per_shift": 0.867,
+          "p_at_least_1_q_pct": 58.0,
+          "empirical_share_2024_pct": 4.01,
+          "empirical_share_2020_2023_pct": 2.44,
+          "empirical_nvq_pct": 23.3,
+          "slope_pct_per_yr": 0.145,
+          "shift_presence_2024": "17/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "circle",
+          "predicted_share_pct": 3.32,
+          "predicted_q_per_shift": 0.83,
+          "p_at_least_1_q_pct": 56.4,
+          "empirical_share_2024_pct": 3.34,
+          "empirical_share_2020_2023_pct": 3.14,
+          "empirical_nvq_pct": 34.0,
+          "slope_pct_per_yr": 0.119,
+          "shift_presence_2024": "18/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "quadratic-equation-and-inequalities",
+          "predicted_share_pct": 3.16,
+          "predicted_q_per_shift": 0.789,
+          "p_at_least_1_q_pct": 54.6,
+          "empirical_share_2024_pct": 3.01,
+          "empirical_share_2020_2023_pct": 3.54,
+          "empirical_nvq_pct": 33.3,
+          "slope_pct_per_yr": -0.316,
+          "shift_presence_2024": "17/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "sets-and-relations",
+          "predicted_share_pct": 2.58,
+          "predicted_q_per_shift": 0.645,
+          "p_at_least_1_q_pct": 47.5,
+          "empirical_share_2024_pct": 2.68,
+          "empirical_share_2020_2023_pct": 2.0,
+          "empirical_nvq_pct": 40.3,
+          "slope_pct_per_yr": 0.237,
+          "shift_presence_2024": "15/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "statistics",
+          "predicted_share_pct": 2.57,
+          "predicted_q_per_shift": 0.642,
+          "p_at_least_1_q_pct": 47.4,
+          "empirical_share_2024_pct": 2.51,
+          "empirical_share_2020_2023_pct": 2.75,
+          "empirical_nvq_pct": 43.5,
+          "slope_pct_per_yr": -0.2,
+          "shift_presence_2024": "15/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "parabola",
+          "predicted_share_pct": 2.34,
+          "predicted_q_per_shift": 0.584,
+          "p_at_least_1_q_pct": 44.2,
+          "empirical_share_2024_pct": 2.01,
+          "empirical_share_2020_2023_pct": 2.79,
+          "empirical_nvq_pct": 33.7,
+          "slope_pct_per_yr": -0.116,
+          "shift_presence_2024": "9/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "differentiation",
+          "predicted_share_pct": 2.21,
+          "predicted_q_per_shift": 0.553,
+          "p_at_least_1_q_pct": 42.5,
+          "empirical_share_2024_pct": 2.51,
+          "empirical_share_2020_2023_pct": 1.41,
+          "empirical_nvq_pct": 27.5,
+          "slope_pct_per_yr": 0.133,
+          "shift_presence_2024": "13/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "hyperbola",
+          "predicted_share_pct": 1.79,
+          "predicted_q_per_shift": 0.449,
+          "p_at_least_1_q_pct": 36.2,
+          "empirical_share_2024_pct": 1.84,
+          "empirical_share_2020_2023_pct": 1.61,
+          "empirical_nvq_pct": 36.5,
+          "slope_pct_per_yr": -0.023,
+          "shift_presence_2024": "10/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "inverse-trigonometric-functions",
+          "predicted_share_pct": 1.61,
+          "predicted_q_per_shift": 0.403,
+          "p_at_least_1_q_pct": 33.2,
+          "empirical_share_2024_pct": 1.34,
+          "empirical_share_2020_2023_pct": 1.96,
+          "empirical_nvq_pct": 15.5,
+          "slope_pct_per_yr": 0.036,
+          "shift_presence_2024": "8/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "ellipse",
+          "predicted_share_pct": 1.49,
+          "predicted_q_per_shift": 0.374,
+          "p_at_least_1_q_pct": 31.2,
+          "empirical_share_2024_pct": 1.34,
+          "empirical_share_2020_2023_pct": 1.93,
+          "empirical_nvq_pct": 17.5,
+          "slope_pct_per_yr": -0.223,
+          "shift_presence_2024": "8/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "indefinite-integrals",
+          "predicted_share_pct": 1.25,
+          "predicted_q_per_shift": 0.311,
+          "p_at_least_1_q_pct": 26.8,
+          "empirical_share_2024_pct": 1.34,
+          "empirical_share_2020_2023_pct": 1.26,
+          "empirical_nvq_pct": 25.0,
+          "slope_pct_per_yr": -0.186,
+          "shift_presence_2024": "8/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "trigonometric-ratio-and-identites",
+          "predicted_share_pct": 1.12,
+          "predicted_q_per_shift": 0.279,
+          "p_at_least_1_q_pct": 24.3,
+          "empirical_share_2024_pct": 1.17,
+          "empirical_share_2020_2023_pct": 1.06,
+          "empirical_nvq_pct": 14.7,
+          "slope_pct_per_yr": -0.049,
+          "shift_presence_2024": "7/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "trigonometric-functions-and-equations",
+          "predicted_share_pct": 0.93,
+          "predicted_q_per_shift": 0.232,
+          "p_at_least_1_q_pct": 20.7,
+          "empirical_share_2024_pct": 1.34,
+          "empirical_share_2020_2023_pct": 0.04,
+          "empirical_nvq_pct": 33.3,
+          "slope_pct_per_yr": 0.255,
+          "shift_presence_2024": "8/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "properties-of-triangle",
+          "predicted_share_pct": 0.55,
+          "predicted_q_per_shift": 0.139,
+          "p_at_least_1_q_pct": 12.9,
+          "empirical_share_2024_pct": 0.67,
+          "empirical_share_2020_2023_pct": 0.39,
+          "empirical_nvq_pct": 35.7,
+          "slope_pct_per_yr": 0.033,
+          "shift_presence_2024": "4/20",
+          "is_deleted": false
+        },
+        {
+          "chapter": "mathematical-reasoning",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.0,
+          "empirical_share_2020_2023_pct": 3.38,
+          "empirical_nvq_pct": 2.3,
+          "slope_pct_per_yr": -0.791,
+          "shift_presence_2024": "0/20",
+          "is_deleted": true
+        },
+        {
+          "chapter": "height-and-distance",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.0,
+          "empirical_share_2020_2023_pct": 0.83,
+          "empirical_nvq_pct": 9.5,
+          "slope_pct_per_yr": -0.277,
+          "shift_presence_2024": "0/20",
+          "is_deleted": true
+        },
+        {
+          "chapter": "logarithm",
+          "predicted_share_pct": 0.0,
+          "predicted_q_per_shift": 0.0,
+          "p_at_least_1_q_pct": 0.0,
+          "empirical_share_2024_pct": 0.0,
+          "empirical_share_2020_2023_pct": 0.28,
+          "empirical_nvq_pct": 71.4,
+          "slope_pct_per_yr": -0.02,
+          "shift_presence_2024": "0/20",
+          "is_deleted": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# Raw scraped third-party question archives & cached HTML
+JEE_Backtest_2020_2025/papers/
+JEE_Backtest_2020_2025/analysis/all_questions_2020_2024.json
+**/edurack_*.html
+
+# Python / OS / Editor / Build artifacts
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+.vercel/
+.env
+.env.*

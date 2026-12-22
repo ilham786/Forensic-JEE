@@ -1,0 +1,1098 @@
+{
+  "meta": {
+    "subject": "Physics",
+    "exam": "JEE Main 2027",
+    "version": "v3.0",
+    "source_baseline": "v3_baseline_2027.json (2020-2026: 109 shifts + 2025/2026 censuses & forensics)",
+    "total_questions": 25,
+    "mcq_count": 20,
+    "nvq_count": 5,
+    "max_marks": 100,
+    "marking_scheme": "+4 correct, -1 incorrect MCQ, 0 unattempted / 0 incorrect NVQ",
+    "target_time_minutes": 42.3,
+    "answer_distribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "nvq_answers": {
+      "21": 30,
+      "22": 600,
+      "23": 12,
+      "24": 112,
+      "25": 278
+    },
+    "difficulty_distribution": {
+      "Easy": 5,
+      "Medium": 15,
+      "Hard": 5
+    },
+    "unit_coverage_count": 20,
+    "unit_slot_allocation": {
+      "Physics and Measurement": 1,
+      "Kinematics": 1,
+      "Laws of Motion": 1,
+      "Work, Energy and Power": 1,
+      "Rotational Motion": 1,
+      "Gravitation": 1,
+      "Properties of Solids and Liquids": 2,
+      "Thermodynamics": 1,
+      "Kinetic Theory of Gases": 1,
+      "Oscillations and Waves": 2,
+      "Electrostatics": 2,
+      "Magnetic Effects of Current and Magnetism": 1,
+      "Electromagnetic Induction and Alternating Currents": 1,
+      "Electromagnetic Waves": 1,
+      "Optics": 3,
+      "Dual Nature of Matter and Radiation": 1,
+      "Electronic Devices": 1,
+      "Current Electricity": 1,
+      "Atoms and Nuclei": 1,
+      "Experimental Skills": 1
+    },
+    "blueprint_pred_pct_sum": 99.97,
+    "blueprint_exp_q_sum": 24.98,
+    "total_study_hours": 133.0,
+    "blindspots_closed": [
+      "EM Waves (jumped to 3.6% in 2026 -> dedicated slot Q16)",
+      "Experimental Skills (jumped to 12 Qs / 2.5% in 2026 -> dedicated NVQ Q25)",
+      "SHM (dedicated slot Q11: spring cutting in parallel)",
+      "Circular Motion (dedicated slot Q3: banked road with friction)",
+      "Waves/Organ Pipes (dedicated slot Q12: closed vs open pipe harmonics)",
+      "Gravitation (dedicated slot Q6: exact large-altitude g_h = g_d trap)"
+    ],
+    "syllabus_safety": "2024-2026 NTA rationalized syllabus compliant (no radioactivity, transistors, communication systems, Doppler effect, Carnot engine, potentiometer, earth magnetism, Davisson-Germer, or cyclotron).",
+    "python_verification": "All 25 answers, distractors, and multi-path cross-checks passed."
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "type": "MCQ",
+      "nta_unit": "Physics and Measurement",
+      "chapter": "Units, Dimensions and Error Analysis",
+      "topic": "Percentage Error Propagation",
+      "archetype": "Multi-variable power-law error bound",
+      "rotation_watch": "Dimensional formula of unknown physical quantity in non-standard basis (e.g., Force, Velocity, Time)",
+      "nta_trap": "Subtracting denominator percentage errors instead of adding maximum absolute contributions, or ignoring exponents.",
+      "difficulty": "Easy",
+      "target_time_sec": 60,
+      "question_text": "A physical quantity $P$ is related to four measurable quantities $a, b, c,$ and $d$ as $P = \\dfrac{a^3 b^2}{\\sqrt{c}\\,d}$. The percentage errors in the measurements of $a, b, c,$ and $d$ are $1\\%, 3\\%, 4\\%,$ and $2\\%$, respectively. The maximum percentage error in the measurement of $P$ is:",
+      "options": {
+        "A": "$9\\%$",
+        "B": "$13\\%$",
+        "C": "$10\\%$",
+        "D": "$19\\%$"
+      },
+      "correct_answer": "B",
+      "solution": "For maximum percentage error, all fractional error terms add with the magnitudes of their exponents:\n$$\\frac{\\Delta P}{P}\\times 100\\% = 3\\left(\\frac{\\Delta a}{a}\\right) + 2\\left(\\frac{\\Delta b}{b}\\right) + \\frac{1}{2}\\left(\\frac{\\Delta c}{c}\\right) + 1\\left(\\frac{\\Delta d}{d}\\right)$$\nSubstituting values: $3(1\\%) + 2(3\\%) + \\frac{1}{2}(4\\%) + 1(2\\%) = 3\\% + 6\\% + 2\\% + 2\\% = 13\\%$.",
+      "confidence_pct": 88
+    },
+    {
+      "q_no": 2,
+      "type": "MCQ",
+      "nta_unit": "Kinematics",
+      "chapter": "Motion in a Plane",
+      "topic": "Oblique Projectile Motion",
+      "archetype": "Time interval between identical velocity inclination angles",
+      "rotation_watch": "Relative velocity (rain-man / river-boat minimum drift or shortest time) and 1D calculus kinematics ($a = v\\,dv/dx$)",
+      "nta_trap": "Reporting only the ascending instant ($t_1 = 1\\text{ s}$) instead of the time interval $\\Delta t = t_2 - t_1$ between ascending and descending instants.",
+      "difficulty": "Medium",
+      "target_time_sec": 105,
+      "question_text": "A projectile is launched from horizontal ground with an initial speed of $50\\text{ m/s}$ at an angle $\\theta$ above the horizontal such that $\\tan\\theta = \\dfrac{4}{3}$. Taking $g = 10\\text{ m/s}^2$, what is the time interval between the two instants when the velocity vector of the projectile makes an angle of $45^\\circ$ with the horizontal?",
+      "options": {
+        "A": "$1\\text{ s}$",
+        "B": "$4\\text{ s}$",
+        "C": "$8\\text{ s}$",
+        "D": "$6\\text{ s}$"
+      },
+      "correct_answer": "D",
+      "solution": "Given $\\tan\\theta = 4/3$, we have $\\cos\\theta = 3/5$ and $\\sin\\theta = 4/5$. Thus $u_x = 50(3/5) = 30\\text{ m/s}$ and $u_y = 50(4/5) = 40\\text{ m/s}$.\nWhen velocity makes $45^\\circ$ with the horizontal, $|v_y| = u_x \\tan 45^\\circ = 30\\text{ m/s}$, so $v_y = +30\\text{ m/s}$ (ascending) or $v_y = -30\\text{ m/s}$ (descending).\n- Ascending: $30 = 40 - 10t_1 \\implies t_1 = 1\\text{ s}$.\n- Descending: $-30 = 40 - 10t_2 \\implies t_2 = 7\\text{ s}$.\nTime interval $\\Delta t = t_2 - t_1 = 7 - 1 = 6\\text{ s}$.",
+      "confidence_pct": 80
+    },
+    {
+      "q_no": 3,
+      "type": "MCQ",
+      "nta_unit": "Laws of Motion",
+      "chapter": "Circular Motion Dynamics",
+      "topic": "Banked Curved Road with Friction",
+      "archetype": "Maximum safe speed on rough banked track",
+      "rotation_watch": "Conical pendulum tension/period or two-block friction slip threshold on an accelerating surface",
+      "nta_trap": "Ignoring the vertical component of static friction (writing $\\sqrt{Rg(\\tan\\theta+\\mu_s)}$) or falling back to the unbanked formula $\\sqrt{\\mu_s Rg}$.",
+      "difficulty": "Medium",
+      "target_time_sec": 100,
+      "question_text": "A car turns along a circular banked road of radius $R = 80\\text{ m}$ banked at an angle $\\theta$ satisfying $\\tan\\theta = \\dfrac{3}{4}$. If the coefficient of static friction between the tyres and the road is $\\mu_s = 0.5$, what is the maximum safe speed with which the car can negotiate the turn without skidding? (Take $g = 10\\text{ m/s}^2$.)",
+      "options": {
+        "A": "$40\\text{ m/s}$",
+        "B": "$20\\text{ m/s}$",
+        "C": "$10\\sqrt{10}\\text{ m/s}$",
+        "D": "$10\\sqrt{6}\\text{ m/s}$"
+      },
+      "correct_answer": "A",
+      "solution": "For maximum safe speed on a rough banked track, static friction acts downward along the incline:\n$$v_{\\max} = \\sqrt{Rg\\,\\frac{\\tan\\theta + \\mu_s}{1 - \\mu_s\\tan\\theta}}$$\nEvaluating the fraction: $\\tan\\theta + \\mu_s = \\frac{3}{4} + \\frac{1}{2} = \\frac{5}{4}$ and $1 - \\mu_s\\tan\\theta = 1 - \\frac{3}{8} = \\frac{5}{8}$.\nThus $\\frac{\\tan\\theta + \\mu_s}{1 - \\mu_s\\tan\\theta} = \\frac{5/4}{5/8} = 2$, giving $v_{\\max} = \\sqrt{80 \\times 10 \\times 2} = \\sqrt{1600} = 40\\text{ m/s}$.",
+      "confidence_pct": 82
+    },
+    {
+      "q_no": 4,
+      "type": "MCQ",
+      "nta_unit": "Work, Energy and Power",
+      "chapter": "Work, Energy and Power",
+      "topic": "Work-Energy Theorem with Spring and Friction",
+      "archetype": "Block compressing spring across a rough horizontal patch",
+      "rotation_watch": "Vertical circular motion minimum speed ($\\sqrt{5gR}$ string vs $\\sqrt{4gR}$ rod) or instantaneous power $P = \\vec{F}\\cdot\\vec{v}$",
+      "nta_trap": "Omitting friction work (getting $2/\\sqrt{5}\\text{ m}$) or flipping the sign of negative friction work (getting $1.0\\text{ m}$).",
+      "difficulty": "Medium",
+      "target_time_sec": 120,
+      "question_text": "A block of mass $m = 5\\text{ kg}$ slides on a smooth horizontal floor with speed $v = 4\\text{ m/s}$ and enters a rough horizontal patch of coefficient of kinetic friction $\\mu_k = 0.2$, where it immediately strikes the free end of a relaxed ideal spring of spring constant $k = 100\\text{ N/m}$ aligned along the motion. Taking $g = 10\\text{ m/s}^2$, the maximum compression of the spring is:",
+      "options": {
+        "A": "$1.0\\text{ m}$",
+        "B": "$0.6\\text{ m}$",
+        "C": "$0.8\\text{ m}$",
+        "D": "$\\dfrac{2}{\\sqrt{5}}\\text{ m}$"
+      },
+      "correct_answer": "C",
+      "solution": "Kinetic friction magnitude $f_k = \\mu_k m g = 0.2 \\times 5 \\times 10 = 10\\text{ N}$. By the work-energy theorem between impact and maximum compression $x$ (where the block momentarily stops):\n$$W_f + W_s = \\Delta K \\implies -f_k x - \\frac{1}{2}kx^2 = 0 - \\frac{1}{2}mv^2$$\nSubstituting values: $50x^2 + 10x = 40 \\implies 5x^2 + x - 4 = 0 \\implies (5x - 4)(x + 1) = 0$.\nTaking the positive root gives $x = 0.8\\text{ m}$.",
+      "confidence_pct": 81
+    },
+    {
+      "q_no": 5,
+      "type": "MCQ",
+      "nta_unit": "Rotational Motion",
+      "chapter": "System of Particles and Rotational Motion",
+      "topic": "Pure Rolling on an Inclined Plane",
+      "archetype": "Time-of-descent ratio of rolling rigid bodies",
+      "rotation_watch": "Parallel/perpendicular axis theorem moment of inertia (cut disc/cavity) or angular momentum conservation ($I_1\\omega_1 = I_2\\omega_2$)",
+      "nta_trap": "Confusing the time ratio $\\sqrt{a_h/a_s}$ with the speed ratio $\\sqrt{a_s/a_h}$ or omitting the square root from $s = \\frac{1}{2}at^2$.",
+      "difficulty": "Medium",
+      "target_time_sec": 95,
+      "question_text": "A uniform solid sphere and a thin hollow cylinder of the same mass and radius start from rest simultaneously and roll down without slipping through the same length along a fixed inclined plane. The ratio of the time taken by the solid sphere to that taken by the hollow cylinder to reach the bottom is:",
+      "options": {
+        "A": "$\\sqrt{\\dfrac{10}{7}}$",
+        "B": "$\\sqrt{\\dfrac{7}{10}}$",
+        "C": "$\\dfrac{7}{10}$",
+        "D": "$\\dfrac{10}{7}$"
+      },
+      "correct_answer": "B",
+      "solution": "Linear acceleration in pure rolling down an incline of angle $\\theta$ is $a = \\dfrac{g\\sin\\theta}{1 + I/(MR^2)}$.\n- Solid sphere: $I/(MR^2) = 2/5 \\implies a_s = \\dfrac{5}{7}g\\sin\\theta$.\n- Hollow cylinder: $I/(MR^2) = 1 \\implies a_h = \\dfrac{1}{2}g\\sin\\theta$.\nSince both travel the same distance $s$ from rest ($s = \\frac{1}{2}at^2$), $t \\propto 1/\\sqrt{a}$:\n$$\\frac{t_s}{t_h} = \\sqrt{\\frac{a_h}{a_s}} = \\sqrt{\\frac{1/2}{5/7}} = \\sqrt{\\frac{7}{10}}.$$",
+      "confidence_pct": 84
+    },
+    {
+      "q_no": 6,
+      "type": "MCQ",
+      "nta_unit": "Gravitation",
+      "chapter": "Gravitation",
+      "topic": "Variation of Acceleration Due to Gravity",
+      "archetype": "Exact altitude-depth equality trap ($h$ not small vs $R$)",
+      "rotation_watch": "Escape velocity from planet of scaled mass/radius or satellite binding/orbital energy ($E = -GMm/2r$)",
+      "nta_trap": "Blindly applying the small-height approximation $d = 2h$ when $h = R/2$ is comparable to Earth's radius $R$.",
+      "difficulty": "Easy",
+      "target_time_sec": 75,
+      "question_text": "Assuming the Earth to be a uniform solid sphere of radius $R$, at what depth $d$ below its surface is the acceleration due to gravity equal to its value at an altitude $h = \\dfrac{R}{2}$ above the surface?",
+      "options": {
+        "A": "$\\dfrac{5R}{9}$",
+        "B": "$R$",
+        "C": "$\\dfrac{4R}{9}$",
+        "D": "$\\dfrac{R}{2}$"
+      },
+      "correct_answer": "A",
+      "solution": "Because $h = R/2$ is NOT negligible compared to $R$, we must use the exact inverse-square formula above the surface:\n$$g_h = \\frac{g}{(1 + h/R)^2} = \\frac{g}{(1 + 1/2)^2} = \\frac{4}{9}g.$$\nBelow the surface of a uniform sphere, $g_d = g\\left(1 - \\dfrac{d}{R}\\right)$. Equating $g_d = g_h$:\n$$1 - \\frac{d}{R} = \\frac{4}{9} \\implies d = \\frac{5R}{9}.$$",
+      "confidence_pct": 85
+    },
+    {
+      "q_no": 7,
+      "type": "MCQ",
+      "nta_unit": "Properties of Solids and Liquids",
+      "chapter": "Mechanical Properties of Solids",
+      "topic": "Young's Modulus and Constant-Volume Wire Scaling",
+      "archetype": "Force scaling for identical elongation at constant volume",
+      "rotation_watch": "Elastic potential energy density ($\\frac{1}{2}\\sigma\\varepsilon$), thermal stress ($Y\\alpha\\Delta T$), or bulk modulus compressibility",
+      "nta_trap": "Scaling force only with cross-sectional area ($F \\propto r^2 \\to 4F$) and forgetting that constant volume enforces $L \\propto 1/r^2$.",
+      "difficulty": "Medium",
+      "target_time_sec": 85,
+      "question_text": "Two cylindrical wires are made of the same material and have the exact same volume. The radius of the second wire is twice that of the first wire ($r_2 = 2r_1$). If a tensile force $F$ produces an elongation $\\Delta l$ in the first wire, what tensile force is required to produce the same elongation $\\Delta l$ in the second wire?",
+      "options": {
+        "A": "$4F$",
+        "B": "$2F$",
+        "C": "$8F$",
+        "D": "$16F$"
+      },
+      "correct_answer": "D",
+      "solution": "Since volume $V = A L$ is constant, $L = V/A$. Substituting into Hooke's law $\\Delta l = \\dfrac{FL}{YA}$ gives:\n$$\\Delta l = \\frac{FV}{YA^2} \\implies F = \\frac{YA^2\\Delta l}{V}.$$\nFor identical $Y, V,$ and $\\Delta l$, $F \\propto A^2 \\propto r^4$. Since $r_2 = 2r_1$, we get $F_2 = 2^4 F = 16F$.",
+      "confidence_pct": 86
+    },
+    {
+      "q_no": 8,
+      "type": "MCQ",
+      "nta_unit": "Properties of Solids and Liquids",
+      "chapter": "Mechanical Properties of Fluids",
+      "topic": "Surface Tension and Surface Energy",
+      "archetype": "Work done in splitting a liquid drop into $n$ identical droplets",
+      "rotation_watch": "Terminal velocity via Stokes' law ($v_T \\propto r^2$ on coalescing drops) or Bernoulli's principle / capillary rise",
+      "nta_trap": "Forgetting to subtract the initial surface area ($n^{1/3}$ instead of $n^{1/3}-1$) or confusing area ratio $n^{2/3}$ with $(n^{1/3}-1)$.",
+      "difficulty": "Medium",
+      "target_time_sec": 100,
+      "question_text": "What is the work done in atomizing (breaking) a spherical water drop of radius $R = 1\\text{ mm}$ into $64$ identical smaller spherical droplets? Take the surface tension of water $T = 0.07\\text{ N/m}$ and $\\pi = \\dfrac{22}{7}$.",
+      "options": {
+        "A": "$3.52\\,\\mu\\text{J}$",
+        "B": "$13.20\\,\\mu\\text{J}$",
+        "C": "$2.64\\,\\mu\\text{J}$",
+        "D": "$0.88\\,\\mu\\text{J}$"
+      },
+      "correct_answer": "C",
+      "solution": "Volume conservation gives $64\\left(\\frac{4}{3}\\pi r^3\\right) = \\frac{4}{3}\\pi R^3 \\implies r = R/4$.\nIncrease in surface area:\n$$\\Delta A = 64(4\\pi r^2) - 4\\pi R^2 = 4\\pi R^2\\left(64^{1/3} - 1\\right) = 4\\pi R^2(4 - 1) = 12\\pi R^2.$$\nWork done $W = T\\Delta A = 0.07 \\times 12 \\times \\frac{22}{7} \\times (10^{-3})^2 = 0.01 \\times 12 \\times 22 \\times 10^{-6} = 2.64\\,\\mu\\text{J}$.",
+      "confidence_pct": 83
+    },
+    {
+      "q_no": 9,
+      "type": "MCQ",
+      "nta_unit": "Thermodynamics",
+      "chapter": "Thermodynamics",
+      "topic": "Polytropic Process and Molar Heat Capacity",
+      "archetype": "Molar heat capacity from implicit $P$-$V$ law $P^a V^b = \\text{const}$",
+      "rotation_watch": "First law work calculation on a closed $P$-$V$ indicator cycle (triangle/rectangle area + clockwise/CCW sign)",
+      "nta_trap": "Taking exponent $x = 2$ instead of rewriting $P^2 V = C$ as $P V^{1/2} = C$, or substituting $C_P$ instead of $C_V$ in $C = C_V + R/(1-x)$.",
+      "difficulty": "Medium",
+      "target_time_sec": 95,
+      "question_text": "One mole of an ideal rigid diatomic gas undergoes a quasistatic polytropic process governed by the relation $P^2 V = \\text{constant}$. The molar heat capacity $C$ of the gas for this process is:",
+      "options": {
+        "A": "$\\dfrac{9}{2}R$",
+        "B": "$\\dfrac{7}{2}R$",
+        "C": "$\\dfrac{3}{2}R$",
+        "D": "$\\dfrac{11}{2}R$"
+      },
+      "correct_answer": "A",
+      "solution": "Rewriting $P^2 V = \\text{constant}$ in the standard polytropic form $P V^x = \\text{constant}$ gives $P V^{1/2} = \\text{constant}$, so $x = \\frac{1}{2}$.\nFor a rigid diatomic gas ($f = 5$), $C_V = \\frac{5}{2}R$. Therefore:\n$$C = C_V + \\frac{R}{1 - x} = \\frac{5}{2}R + \\frac{R}{1 - 1/2} = \\frac{5}{2}R + 2R = \\frac{9}{2}R.$$",
+      "confidence_pct": 80
+    },
+    {
+      "q_no": 10,
+      "type": "MCQ",
+      "nta_unit": "Kinetic Theory of Gases",
+      "chapter": "Kinetic Theory of Gases",
+      "topic": "Specific Heat Ratio of Ideal Gas Mixture",
+      "archetype": "Adiabatic exponent $\\gamma_{\\text{mix}}$ of monatomic + diatomic gas blend",
+      "rotation_watch": "RMS / average / most probable speed ratios across gases at different temperatures ($v_{\\text{rms}} = \\sqrt{3RT/M}$) or mean free path",
+      "nta_trap": "Taking a mole-weighted average of $\\gamma_1$ and $\\gamma_2$ (yielding $71/45$) instead of weighting $C_V$ and $C_P$ separately.",
+      "difficulty": "Easy",
+      "target_time_sec": 80,
+      "question_text": "A gaseous mixture consists of $2\\text{ moles}$ of a monatomic ideal gas ($\\text{He}$) and $1\\text{ mole}$ of a rigid diatomic ideal gas ($\\text{N}_2$). The adiabatic exponent $\\gamma_{\\text{mix}} = \\dfrac{C_{P,\\text{mix}}}{C_{V,\\text{mix}}}$ of the mixture is:",
+      "options": {
+        "A": "$\\dfrac{19}{13}$",
+        "B": "$\\dfrac{23}{15}$",
+        "C": "$\\dfrac{71}{45}$",
+        "D": "$\\dfrac{17}{11}$"
+      },
+      "correct_answer": "D",
+      "solution": "We must average molar heat capacities, not $\\gamma$ values:\n$$C_{V,\\text{mix}} = \\frac{n_1 C_{V1} + n_2 C_{V2}}{n_1 + n_2} = \\frac{2\\left(\\frac{3}{2}R\\right) + 1\\left(\\frac{5}{2}R\\right)}{2 + 1} = \\frac{11}{6}R.$$\nThen $C_{P,\\text{mix}} = C_{V,\\text{mix}} + R = \\frac{17}{6}R$, so $\\gamma_{\\text{mix}} = \\dfrac{17/6}{11/6} = \\dfrac{17}{11}$.",
+      "confidence_pct": 85
+    },
+    {
+      "q_no": 11,
+      "type": "MCQ",
+      "nta_unit": "Oscillations and Waves",
+      "chapter": "Oscillations (SHM)",
+      "topic": "Spring-Block SHM and Spring Cutting",
+      "archetype": "Cutting a spring in given ratio and reconnecting pieces in parallel",
+      "rotation_watch": "SHM phase-circle minimum travel time (e.g., $x=A/2 \\to A\\sqrt{3}/2$) or kinetic-vs-potential energy position ($K=3U \\implies x=A/2$)",
+      "nta_trap": "Assuming that recombining the two cut segments always restores the original stiffness $k$ (true in series, false in parallel).",
+      "difficulty": "Medium",
+      "target_time_sec": 100,
+      "question_text": "A block of mass $m$ suspended from a uniform ideal spring of force constant $k$ performs vertical SHM with time period $T$. The spring is cut into two segments whose lengths are in the ratio $1 : 3$, and the two segments are then connected in parallel to suspend the same block. The new time period of oscillation is:",
+      "options": {
+        "A": "$\\dfrac{T}{2}$",
+        "B": "$\\dfrac{\\sqrt{3}}{4}T$",
+        "C": "$\\dfrac{4}{\\sqrt{3}}T$",
+        "D": "$T$"
+      },
+      "correct_answer": "B",
+      "solution": "For a uniform spring, $k \\propto 1/l$. Dividing length $l$ into $l_1 = l/4$ and $l_2 = 3l/4$ gives:\n$$k_1 = 4k, \\qquad k_2 = \\frac{4}{3}k.$$\nIn parallel, stiffnesses add: $k_{\\text{eff}} = k_1 + k_2 = 4k + \\frac{4}{3}k = \\frac{16}{3}k$.\nSince $T \\propto 1/\\sqrt{k}$, the new period is $T' = T\\sqrt{\\dfrac{k}{k_{\\text{eff}}}} = T\\sqrt{\\dfrac{3}{16}} = \\dfrac{\\sqrt{3}}{4}T$.",
+      "confidence_pct": 82
+    },
+    {
+      "q_no": 12,
+      "type": "MCQ",
+      "nta_unit": "Oscillations and Waves",
+      "chapter": "Waves",
+      "topic": "Organ Pipes and Standing Waves",
+      "archetype": "Matching harmonic/overtone frequencies of closed and open organ pipes",
+      "rotation_watch": "Resonance tube column with end correction ($e = \\frac{l_2 - 3l_1}{2}$) or beat frequency with stretched string tension tuning",
+      "nta_trap": "Confusing 'second overtone' of an open pipe (3rd harmonic, $3v/2L_2$) with either the 2nd harmonic or the closed-pipe odd-harmonic rule ($5v/2L_2$).",
+      "difficulty": "Medium",
+      "target_time_sec": 85,
+      "question_text": "The fundamental frequency of a closed organ pipe of length $L_1$ is equal to the second overtone frequency of an open organ pipe of length $L_2$. Neglecting end corrections, what is the ratio $\\dfrac{L_1}{L_2}$?",
+      "options": {
+        "A": "$\\dfrac{1}{4}$",
+        "B": "$6$",
+        "C": "$\\dfrac{1}{6}$",
+        "D": "$\\dfrac{1}{10}$"
+      },
+      "correct_answer": "C",
+      "solution": "Fundamental frequency of a closed organ pipe: $f_{c,1} = \\dfrac{v}{4L_1}$.\nAn open organ pipe supports all integer harmonics ($f_n = nv/2L_2$), so its second overtone is the **third harmonic**: $f_{o,3} = \\dfrac{3v}{2L_2}$.\nEquating both: $\\dfrac{v}{4L_1} = \\dfrac{3v}{2L_2} \\implies \\dfrac{L_1}{L_2} = \\dfrac{2}{12} = \\dfrac{1}{6}$.",
+      "confidence_pct": 83
+    },
+    {
+      "q_no": 13,
+      "type": "MCQ",
+      "nta_unit": "Electrostatics",
+      "chapter": "Electric Charges, Fields and Potential",
+      "topic": "Concentric Conducting Spherical Shells and Earthing",
+      "archetype": "Potential of charged outer shell after earthing inner concentric shell",
+      "rotation_watch": "Electric flux through a cube/hemisphere via Gauss's law or torque/work done rotating an electric dipole in a uniform field",
+      "nta_trap": "Assuming earthing the inner shell sets the outer shell potential to zero, or ignoring the induced charge $q = -Q/3$ on the inner shell.",
+      "difficulty": "Hard",
+      "target_time_sec": 140,
+      "question_text": "Two thin concentric conducting spherical shells of radii $R$ and $3R$ are placed in vacuum. The outer shell is given a charge $+Q$, while the inner shell is connected to earth (grounded). In electrostatic equilibrium, the electric potential of the outer shell is:",
+      "options": {
+        "A": "$\\dfrac{Q}{18\\pi\\varepsilon_0 R}$",
+        "B": "$\\dfrac{Q}{12\\pi\\varepsilon_0 R}$",
+        "C": "$0$",
+        "D": "$\\dfrac{Q}{9\\pi\\varepsilon_0 R}$"
+      },
+      "correct_answer": "A",
+      "solution": "Let the induced charge on the grounded inner shell be $q$. Its potential must vanish:\n$$V_{\\text{inner}} = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q}{R} + \\frac{Q}{3R}\\right) = 0 \\implies q = -\\frac{Q}{3}.$$\nNow the potential of the outer shell (radius $3R$) is the superposition of contributions from both shells:\n$$V_{\\text{outer}} = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q}{3R} + \\frac{Q}{3R}\\right) = \\frac{1}{4\\pi\\varepsilon_0}\\cdot\\frac{2Q/3}{3R} = \\frac{Q}{18\\pi\\varepsilon_0 R}.$$",
+      "confidence_pct": 79
+    },
+    {
+      "q_no": 14,
+      "type": "MCQ",
+      "nta_unit": "Magnetic Effects of Current and Magnetism",
+      "chapter": "Moving Charges and Magnetism",
+      "topic": "Biot-Savart Law and Superposition of Magnetic Fields",
+      "archetype": "Net field at the common center of orthogonal concentric circular loops",
+      "rotation_watch": "Radius/time-period ratio of proton, deuteron, and $\\alpha$-particle in uniform $\\vec{B}$, or magnetic field of wire bent into arc + straight segments",
+      "nta_trap": "Adding the two orthogonal magnetic field vectors algebraically ($3+4=7$) or forgetting the $2R$ radius in the outer loop.",
+      "difficulty": "Medium",
+      "target_time_sec": 95,
+      "question_text": "Two concentric thin circular coils of radii $R$ and $2R$ are placed in mutually perpendicular planes with their centers coinciding at the origin. If the coils carry steady currents $3I$ and $8I$ respectively, the magnitude of the net magnetic field at their common center is:",
+      "options": {
+        "A": "$\\dfrac{7\\mu_0 I}{2R}$",
+        "B": "$\\dfrac{\\mu_0 I}{2R}$",
+        "C": "$\\dfrac{\\sqrt{73}\\,\\mu_0 I}{2R}$",
+        "D": "$\\dfrac{5\\mu_0 I}{2R}$"
+      },
+      "correct_answer": "D",
+      "solution": "The magnetic fields produced at the common center by the two coils are:\n$$B_1 = \\frac{\\mu_0(3I)}{2R} = \\frac{3\\mu_0 I}{2R}, \\qquad B_2 = \\frac{\\mu_0(8I)}{2(2R)} = \\frac{4\\mu_0 I}{2R}.$$\nBecause the coils lie in mutually perpendicular planes, $\\vec{B}_1 \\perp \\vec{B}_2$:\n$$B_{\\text{net}} = \\sqrt{B_1^2 + B_2^2} = \\sqrt{3^2 + 4^2}\\,\\frac{\\mu_0 I}{2R} = \\frac{5\\mu_0 I}{2R}.$$",
+      "confidence_pct": 85
+    },
+    {
+      "q_no": 15,
+      "type": "MCQ",
+      "nta_unit": "Electromagnetic Induction and Alternating Currents",
+      "chapter": "Alternating Currents",
+      "topic": "Series LCR Circuit Power Dissipation",
+      "archetype": "Average power from sinusoidal peak voltage and reactances",
+      "rotation_watch": "Motional EMF in rotating rod ($\\frac{1}{2}B\\omega L^2$) or ideal/lossy transformer turns-ratio current step-down",
+      "nta_trap": "Computing apparent power $V_{\\text{rms}}I_{\\text{rms}}$ without $\\cos\\phi$, forgetting $\\sqrt{2}$ peak-to-RMS conversion, or assuming resonance ($Z=R$).",
+      "difficulty": "Medium",
+      "target_time_sec": 100,
+      "question_text": "A series $LCR$ circuit with resistance $R = 40\\,\\Omega$, inductive reactance $X_L = 80\\,\\Omega$, and capacitive reactance $X_C = 50\\,\\Omega$ is connected to an AC voltage source $V(t) = 200\\sqrt{2}\\sin(100\\pi t)\\text{ V}$. The average power dissipated in the circuit is:",
+      "options": {
+        "A": "$800\\text{ W}$",
+        "B": "$640\\text{ W}$",
+        "C": "$1280\\text{ W}$",
+        "D": "$1000\\text{ W}$"
+      },
+      "correct_answer": "B",
+      "solution": "From the source equation, $V_{\\text{rms}} = \\dfrac{V_0}{\\sqrt{2}} = 200\\text{ V}$.\nImpedance: $Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{40^2 + (80 - 50)^2} = \\sqrt{1600 + 900} = 50\\,\\Omega$.\nRMS current: $I_{\\text{rms}} = \\dfrac{V_{\\text{rms}}}{Z} = \\dfrac{200}{50} = 4\\text{ A}$.\nAverage power: $P_{\\text{avg}} = I_{\\text{rms}}^2 R = 4^2 \\times 40 = 640\\text{ W}$ (equivalently $V_{\\text{rms}}I_{\\text{rms}}\\cos\\phi = 200 \\times 4 \\times 0.8 = 640\\text{ W}$).",
+      "confidence_pct": 87
+    },
+    {
+      "q_no": 16,
+      "type": "MCQ",
+      "nta_unit": "Electromagnetic Waves",
+      "chapter": "Electromagnetic Waves",
+      "topic": "Plane EM Wave Field Relation and Direction",
+      "archetype": "Deriving magnetic field vector $\\vec{B}(x,t)$ from given $\\vec{E}(x,t)$",
+      "rotation_watch": "Intensity $I = \\frac{1}{2}\\varepsilon_0 c E_0^2$, radiation pressure ($I/c$ absorbing vs $2I/c$ reflecting), or displacement current $I_d = \\varepsilon_0\\,d\\Phi_E/dt$",
+      "nta_trap": "Reversing the sign of $\\hat{B}$ from $\\hat{E}\\times\\hat{B} = \\hat{v}$, flipping the $(kx - \\omega t)$ phase sign, or multiplying $E_0\\cdot c$ instead of dividing $E_0/c$.",
+      "difficulty": "Easy",
+      "target_time_sec": 75,
+      "question_text": "The electric field of a plane electromagnetic wave propagating in vacuum is given by $\\vec{E} = 60\\sin\\!\\left(4\\pi\\times 10^6 x - 1.2\\pi\\times 10^{15} t\\right)\\hat{j}\\text{ V/m}$. The corresponding magnetic field vector $\\vec{B}$ of the wave is:",
+      "options": {
+        "A": "$\\vec{B} = 2\\times 10^{-7}\\sin\\!\\left(4\\pi\\times 10^6 x - 1.2\\pi\\times 10^{15} t\\right)(-\\hat{k})\\text{ T}$",
+        "B": "$\\vec{B} = 2\\times 10^{-7}\\sin\\!\\left(4\\pi\\times 10^6 x + 1.2\\pi\\times 10^{15} t\\right)\\hat{k}\\text{ T}$",
+        "C": "$\\vec{B} = 2\\times 10^{-7}\\sin\\!\\left(4\\pi\\times 10^6 x - 1.2\\pi\\times 10^{15} t\\right)\\hat{k}\\text{ T}$",
+        "D": "$\\vec{B} = 1.8\\times 10^{10}\\sin\\!\\left(4\\pi\\times 10^6 x - 1.2\\pi\\times 10^{15} t\\right)\\hat{k}\\text{ T}$"
+      },
+      "correct_answer": "C",
+      "solution": "Wave speed check: $c = \\dfrac{\\omega}{k} = \\dfrac{1.2\\pi\\times 10^{15}}{4\\pi\\times 10^6} = 3\\times 10^8\\text{ m/s}$.\nAmplitude: $B_0 = \\dfrac{E_0}{c} = \\dfrac{60}{3\\times 10^8} = 2\\times 10^{-7}\\text{ T}$.\nThe phase $(kx - \\omega t)$ means propagation is along $+\\hat{i}$. Since $\\hat{E}\\times\\hat{B} = \\hat{v}$, we need $\\hat{j}\\times\\hat{B} = +\\hat{i} \\implies \\hat{B} = +\\hat{k}$, with the exact same phase factor.",
+      "confidence_pct": 89
+    },
+    {
+      "q_no": 17,
+      "type": "MCQ",
+      "nta_unit": "Optics",
+      "chapter": "Wave Optics",
+      "topic": "Young's Double-Slit Experiment with Thin Slab",
+      "archetype": "Fringe pattern shift upon inserting dielectric sheet before one slit",
+      "rotation_watch": "Single-slit diffraction central maximum angular width ($2\\lambda/a$) or bichromatic YDSE minimum coincidence distance",
+      "nta_trap": "Using $\\mu t$ instead of optical path difference $(\\mu - 1)t$, or shifting the central maximum away from the covered slit instead of toward it.",
+      "difficulty": "Medium",
+      "target_time_sec": 90,
+      "question_text": "In a Young's double-slit experiment using monochromatic light of wavelength $\\lambda = 600\\text{ nm}$, the slit separation is $d = 1\\text{ mm}$ and the screen is kept at a distance $D = 1\\text{ m}$. A thin transparent glass sheet of thickness $t = 2.4\\,\\mu\\text{m}$ and refractive index $\\mu = 1.5$ is introduced in front of one of the slits. What happens to the central bright fringe?",
+      "options": {
+        "A": "Shifts by $3.6\\text{ mm}$ toward the covered slit",
+        "B": "Shifts by $1.2\\text{ mm}$ away from the covered slit",
+        "C": "Shifts by $0.6\\text{ mm}$ toward the covered slit",
+        "D": "Shifts by $1.2\\text{ mm}$ toward the covered slit"
+      },
+      "correct_answer": "D",
+      "solution": "Introducing a sheet of refractive index $\\mu$ and thickness $t$ introduces an extra optical path $(\\mu - 1)t$ in that beam. To maintain zero net path difference, the central maximum shifts **toward the covered slit** by:\n$$\\Delta y = \\frac{(\\mu - 1)tD}{d} = \\frac{(1.5 - 1)(2.4\\times 10^{-6})(1)}{1\\times 10^{-3}} = 1.2\\times 10^{-3}\\text{ m} = 1.2\\text{ mm}.$$\n(Note: $\\beta = \\lambda D/d = 0.6\\text{ mm}$, so the shift equals $2\\beta$.)",
+      "confidence_pct": 87
+    },
+    {
+      "q_no": 18,
+      "type": "MCQ",
+      "nta_unit": "Optics",
+      "chapter": "Wave Optics",
+      "topic": "Polarization — Brewster's Law and Malus's Law",
+      "archetype": "Crossed polaroids with intermediate analyzer set at Brewster's angle",
+      "rotation_watch": "Single-slit diffraction minimum condition ($a\\sin\\theta = n\\lambda$) vs YDSE maximum condition, or prism minimum deviation formula",
+      "nta_trap": "Omitting the initial factor of $1/2$ for unpolarized light passing through $P_1$, or using $\\cos^2 60^\\circ$ twice instead of $\\cos^2 60^\\circ\\cos^2 30^\\circ$.",
+      "difficulty": "Easy",
+      "target_time_sec": 85,
+      "question_text": "Unpolarized light of intensity $I_0$ is incident normally on a pair of crossed ideal Polaroids $P_1$ and $P_2$ (pass axes perpendicular to each other). A third ideal Polaroid $P_3$ is inserted between them such that its pass axis makes an angle $\\theta_B$ with the pass axis of $P_1$, where $\\theta_B$ is the Brewster's (polarizing) angle for light travelling from air into glass of refractive index $\\mu = \\sqrt{3}$. The intensity of light emerging from $P_2$ is:",
+      "options": {
+        "A": "$\\dfrac{3I_0}{32}$",
+        "B": "$\\dfrac{3I_0}{16}$",
+        "C": "$\\dfrac{I_0}{32}$",
+        "D": "$\\dfrac{I_0}{8}$"
+      },
+      "correct_answer": "A",
+      "solution": "By Brewster's law, $\\tan\\theta_B = \\mu = \\sqrt{3} \\implies \\theta_B = 60^\\circ$.\n1. After $P_1$ (unpolarized input): $I_1 = \\dfrac{I_0}{2}$.\n2. After $P_3$ (angle $60^\\circ$ from $P_1$): $I_3 = I_1\\cos^2 60^\\circ = \\dfrac{I_0}{2}\\cdot\\dfrac{1}{4} = \\dfrac{I_0}{8}$.\n3. After $P_2$ (angle $90^\\circ - 60^\\circ = 30^\\circ$ from $P_3$): $I_2 = I_3\\cos^2 30^\\circ = \\dfrac{I_0}{8}\\cdot\\dfrac{3}{4} = \\dfrac{3I_0}{32}$.",
+      "confidence_pct": 84
+    },
+    {
+      "q_no": 19,
+      "type": "MCQ",
+      "nta_unit": "Dual Nature of Matter and Radiation",
+      "chapter": "Dual Nature of Matter and Radiation",
+      "topic": "Photoelectric Effect and de Broglie Wavelength",
+      "archetype": "Ratio of minimum de Broglie wavelengths for two incident wavelengths",
+      "rotation_watch": "Stopping potential vs frequency straight-line graph slope ($h/e$) and intercept ($-\\phi_0/e$), or photon flux/force on a surface",
+      "nta_trap": "Forgetting the square root in $\\lambda_{\\text{dB}} \\propto 1/\\sqrt{K_{\\max}}$, inverting the ratio, or omitting work function subtraction.",
+      "difficulty": "Medium",
+      "target_time_sec": 90,
+      "question_text": "Monochromatic light of wavelength $\\lambda_1 = 310\\text{ nm}$ is incident on a metal surface having work function $\\phi_0 = 2.0\\text{ eV}$, and the minimum de Broglie wavelength of the emitted photoelectrons is $\\lambda_{\\text{dB},1}$. When the light is replaced by monochromatic radiation of wavelength $\\lambda_2 = 124\\text{ nm}$, the minimum de Broglie wavelength becomes $\\lambda_{\\text{dB},2}$. Taking $hc = 1240\\text{ eV}\\cdot\\text{nm}$, the ratio $\\lambda_{\\text{dB},1} : \\lambda_{\\text{dB},2}$ is:",
+      "options": {
+        "A": "$1 : 2$",
+        "B": "$2 : 1$",
+        "C": "$4 : 1$",
+        "D": "$\\sqrt{5} : \\sqrt{2}$"
+      },
+      "correct_answer": "B",
+      "solution": "Maximum kinetic energies from Einstein's photoelectric equation:\n- $K_{\\max,1} = \\dfrac{1240}{310} - 2.0 = 4.0 - 2.0 = 2.0\\text{ eV}$.\n- $K_{\\max,2} = \\dfrac{1240}{124} - 2.0 = 10.0 - 2.0 = 8.0\\text{ eV}$.\nMinimum de Broglie wavelength corresponds to maximum kinetic energy: $\\lambda_{\\text{dB,min}} = \\dfrac{h}{\\sqrt{2mK_{\\max}}} \\propto \\dfrac{1}{\\sqrt{K_{\\max}}}$.\n$$\\frac{\\lambda_{\\text{dB},1}}{\\lambda_{\\text{dB},2}} = \\sqrt{\\frac{K_{\\max,2}}{K_{\\max,1}}} = \\sqrt{\\frac{8.0}{2.0}} = 2 \\implies 2 : 1.$$",
+      "confidence_pct": 85
+    },
+    {
+      "q_no": 20,
+      "type": "MCQ",
+      "nta_unit": "Electronic Devices",
+      "chapter": "Semiconductor Electronics",
+      "topic": "Zener Diode Voltage Regulator",
+      "archetype": "Calculating Zener current under fixed load and unregulated input",
+      "rotation_watch": "Logic gate circuits (NAND/NOR universal realizations, De Morgan's simplification, and digital pulse truth tables)",
+      "nta_trap": "Reporting total series current $I_s = 20\\text{ mA}$ or load current $I_L = 5\\text{ mA}$ instead of $I_Z = I_s - I_L$, or adding currents.",
+      "difficulty": "Medium",
+      "target_time_sec": 95,
+      "question_text": "A Zener diode of breakdown voltage $V_Z = 6\\text{ V}$ is used as a voltage regulator with a DC input voltage $V_{\\text{in}} = 14\\text{ V}$ connected through a series resistor $R_s = 400\\,\\Omega$. A load resistor $R_L = 1200\\,\\Omega$ is connected in parallel across the Zener diode. What is the steady current flowing through the Zener diode?",
+      "options": {
+        "A": "$20\\text{ mA}$",
+        "B": "$5\\text{ mA}$",
+        "C": "$15\\text{ mA}$",
+        "D": "$25\\text{ mA}$"
+      },
+      "correct_answer": "C",
+      "solution": "First verify breakdown: without the Zener diode, $V_{\\text{open}} = V_{\\text{in}}\\dfrac{R_L}{R_s + R_L} = 14\\times\\dfrac{1200}{1600} = 10.5\\text{ V} > 6\\text{ V}$, so the Zener diode operates in breakdown and clamps the output at $V_Z = 6\\text{ V}$.\n- Series current: $I_s = \\dfrac{V_{\\text{in}} - V_Z}{R_s} = \\dfrac{14 - 6}{400} = 0.020\\text{ A} = 20\\text{ mA}$.\n- Load current: $I_L = \\dfrac{V_Z}{R_L} = \\dfrac{6}{1200} = 0.005\\text{ A} = 5\\text{ mA}$.\n- Zener current: $I_Z = I_s - I_L = 20 - 5 = 15\\text{ mA}$.",
+      "confidence_pct": 83
+    },
+    {
+      "q_no": 21,
+      "type": "NVQ",
+      "nta_unit": "Optics",
+      "chapter": "Ray Optics and Optical Instruments",
+      "topic": "Silvered Lens and Lens Maker's Formula",
+      "archetype": "Image formation distance by a silvered equiconvex lens",
+      "rotation_watch": "Lens immersed in liquid of refractive index $\\mu_l$ (sign flip when $\\mu_l > \\mu_g$) or total internal reflection critical angle at prism face",
+      "nta_trap": "Forgetting the double pass through the lens ($2/f_L$ instead of $1/f_L$) or using the lens formula instead of the mirror formula for the silvered system.",
+      "difficulty": "Hard",
+      "target_time_sec": 155,
+      "question_text": "A thin equiconvex lens made of glass ($\\mu = 1.5$) has radii of curvature of magnitude $R = 40\\text{ cm}$ for both faces. One of its curved surfaces is silvered so that the combination acts as a curved mirror. A point object is placed on the principal axis at a distance of $15\\text{ cm}$ in front of the unsilvered face. Find the distance of the final image from the lens (in $\\text{cm}$).",
+      "options": null,
+      "correct_answer": "30",
+      "solution": "1. Focal length of the equiconvex lens by Lens Maker's formula:\n$$\\frac{1}{f_L} = (\\mu - 1)\\left(\\frac{1}{R} - \\frac{1}{-R}\\right) = (1.5 - 1)\\left(\\frac{2}{40}\\right) = \\frac{1}{40}\\text{ cm}^{-1} \\implies f_L = +40\\text{ cm}.$$\n2. Focal length of the concave silvered surface: $f_m = -\\dfrac{R}{2} = -20\\text{ cm}$.\n3. Light refracts through the lens twice and reflects once off the mirror, so the equivalent mirror focal length $F$ satisfies:\n$$\\frac{1}{F} = \\frac{1}{f_m} - \\frac{2}{f_L} = -\\frac{1}{20} - \\frac{2}{40} = -\\frac{1}{10}\\text{ cm}^{-1} \\implies F = -10\\text{ cm}.$$\n4. Applying the mirror formula with $u = -15\\text{ cm}$:\n$$\\frac{1}{v} + \\frac{1}{-15} = \\frac{1}{-10} \\implies \\frac{1}{v} = -\\frac{1}{10} + \\frac{1}{15} = -\\frac{1}{30} \\implies v = -30\\text{ cm}.$$\nHence the real image is formed at a distance of $30\\text{ cm}$ in front of the unsilvered face.",
+      "confidence_pct": 81
+    },
+    {
+      "q_no": 22,
+      "type": "NVQ",
+      "nta_unit": "Electrostatics",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "topic": "Dielectric Insertion and Charge Sharing Energy Loss",
+      "archetype": "Heat dissipated when a dielectric-filled isolated capacitor shares charge with an uncharged capacitor",
+      "rotation_watch": "Partially filled parallel-plate capacitor with conducting/dielectric slab of thickness $t < d$ ($C = \\varepsilon_0 A / (d - t + t/K)$)",
+      "nta_trap": "Keeping voltage constant instead of charge constant during dielectric insertion after disconnecting the battery, or computing loss relative to $U_0$ before dielectric insertion.",
+      "difficulty": "Hard",
+      "target_time_sec": 150,
+      "question_text": "An air-filled parallel plate capacitor of capacitance $C_1 = 4\\,\\mu\\text{F}$ is charged to a potential difference of $60\\text{ V}$ and then disconnected from the battery. A dielectric slab of dielectric constant $K = 3$ is now completely inserted between its plates so as to fill the entire space. Thereafter, this capacitor is connected in parallel across an uncharged capacitor of capacitance $C_2 = 4\\,\\mu\\text{F}$. Find the heat dissipated (in $\\mu\\text{J}$) in the connecting wires after the parallel connection is made.",
+      "options": null,
+      "correct_answer": "600",
+      "solution": "1. Charge stored before disconnecting: $q = C_1 V_1 = 4 \\times 60 = 240\\,\\mu\\text{C}$.\n2. After disconnecting and completely filling with dielectric $K = 3$, charge stays conserved while capacitance becomes $C_1' = KC_1 = 12\\,\\mu\\text{F}$, so the potential drops to:\n$$V_1' = \\frac{q}{C_1'} = \\frac{240}{12} = 20\\text{ V}.$$\n3. Energy lost as heat during parallel charge sharing with uncharged $C_2 = 4\\,\\mu\\text{F}$ ($V_2 = 0$):\n$$\\Delta U_{\\text{loss}} = \\frac{1}{2}\\frac{C_1' C_2}{C_1' + C_2}(V_1' - V_2)^2 = \\frac{1}{2}\\cdot\\frac{12\\times 4}{12 + 4}(20)^2 = \\frac{1}{2}(3)(400) = 600\\,\\mu\\text{J}.$$\n(Cross-check: $U_i = q^2/(2C_1') = 2400\\,\\mu\\text{J}$, $U_f = q^2/[2(C_1'+C_2)] = 1800\\,\\mu\\text{J} \\implies \\Delta U = 600\\,\\mu\\text{J}$.)",
+      "confidence_pct": 82
+    },
+    {
+      "q_no": 23,
+      "type": "NVQ",
+      "nta_unit": "Current Electricity",
+      "chapter": "Current Electricity",
+      "topic": "Parallel Combination of Non-Ideal Cells",
+      "archetype": "Power dissipated in external resistor driven by oppositely oriented cells",
+      "rotation_watch": "Galvanometer-to-ammeter/voltmeter shunt and multiplier resistance calculation, or balanced Wheatstone/ladder resistor reduction",
+      "nta_trap": "Adding $\\varepsilon_1/r_1 + \\varepsilon_2/r_2$ instead of subtracting when the two cells are joined with opposite polarities, or naively taking $(\\varepsilon_1 - \\varepsilon_2)/2$.",
+      "difficulty": "Hard",
+      "target_time_sec": 140,
+      "question_text": "Two non-ideal cells of EMFs $\\varepsilon_1 = 42\\text{ V}$ (internal resistance $r_1 = 6\\,\\Omega$) and $\\varepsilon_2 = 6\\text{ V}$ (internal resistance $r_2 = 3\\,\\Omega$) are connected in parallel with opposite polarities (the positive terminal of the first cell is connected to the negative terminal of the second cell, and vice versa). An external resistor $R = 3\\,\\Omega$ is connected across the common junction terminals. Find the electrical power dissipated in the external resistor $R$ (in $\\text{W}$).",
+      "options": null,
+      "correct_answer": "12",
+      "solution": "Let the node connected to the positive terminal of $\\varepsilon_1$ (and negative terminal of $\\varepsilon_2$) be at potential $V$, with the opposite node at $0\\text{ V}$.\nUsing Kirchhoff's current law (KCL):\n$$\\frac{V - 42}{6} + \\frac{V + 6}{3} + \\frac{V}{3} = 0.$$\nMultiplying by $6$: $(V - 42) + 2(V + 6) + 2V = 0 \\implies 5V - 30 = 0 \\implies V = 6\\text{ V}$.\nPower dissipated in $R = 3\\,\\Omega$: $P = \\dfrac{V^2}{R} = \\dfrac{6^2}{3} = 12\\text{ W}$.\n(Cross-check via Thevenin equivalent: $\\varepsilon_{\\text{eq}} = \\frac{42/6 - 6/3}{1/6 + 1/3} = 10\\text{ V}$, $r_{\\text{eq}} = 2\\,\\Omega$, $I = \\frac{10}{3+2} = 2\\text{ A}$, $P = I^2 R = 12\\text{ W}$.)",
+      "confidence_pct": 80
+    },
+    {
+      "q_no": 24,
+      "type": "NVQ",
+      "nta_unit": "Atoms and Nuclei",
+      "chapter": "Nuclei",
+      "topic": "Nuclear Binding Energy, Q-value and Fission Kinematics",
+      "archetype": "Kinetic energy share of the lighter fission fragment from BE/A data",
+      "rotation_watch": "Bohr hydrogen atom spectral line wavelength ratios (Lyman/Balmer/Paschen series) or nuclear radius/density scaling ($R = R_0 A^{1/3}$)",
+      "nta_trap": "Stopping at the total $Q$-value ($168\\text{ MeV}$) or assigning the smaller kinetic energy fraction ($1/3$) to the lighter fragment instead of $2/3$ ($K \\propto 1/m$).",
+      "difficulty": "Hard",
+      "target_time_sec": 135,
+      "question_text": "A stationary parent nucleus $X$ of mass number $A = 240$ and binding energy per nucleon $7.6\\text{ MeV}$ undergoes fission into two daughter nuclei $Y_1$ ($A_1 = 80$, binding energy per nucleon $8.5\\text{ MeV}$) and $Y_2$ ($A_2 = 160$, binding energy per nucleon $8.2\\text{ MeV}$). Assuming the entire released energy appears as the kinetic energy of the two fragments and their masses are proportional to their mass numbers, find the kinetic energy of the lighter fragment $Y_1$ (in $\\text{MeV}$).",
+      "options": null,
+      "correct_answer": "112",
+      "solution": "1. Total energy released ($Q$-value):\n$$Q = \\text{BE}_{\\text{products}} - \\text{BE}_{\\text{reactant}} = (80\\times 8.5 + 160\\times 8.2) - (240\\times 7.6) = (680 + 1312) - 1824 = 168\\text{ MeV}.$$\n2. By conservation of linear momentum, $|\\vec{p}_1| = |\\vec{p}_2|$. Since $K = p^2/(2m)$, kinetic energy splits inversely with mass:\n$$\\frac{K_1}{K_2} = \\frac{m_2}{m_1} = \\frac{160}{80} = 2 \\implies K_1 = \\frac{2}{2 + 1}Q = \\frac{2}{3}(168) = 112\\text{ MeV}.$$",
+      "confidence_pct": 81
+    },
+    {
+      "q_no": 25,
+      "type": "NVQ",
+      "nta_unit": "Experimental Skills",
+      "chapter": "Measurement Instruments (Experimental Skills)",
+      "topic": "Screw Gauge with Zero Error",
+      "archetype": "Corrected wire diameter reading from screw gauge pitch, divisions, and positive zero error",
+      "rotation_watch": "Vernier Callipers least count with non-standard scale ($n\\,\\text{VSD} = (n-1)\\,\\text{MSD}$) or meter bridge null-point shift with parallel shunt",
+      "nta_trap": "Adding a positive zero error instead of subtracting it, or assuming least count is $1/50 = 0.02\\text{ mm}$ instead of $\\text{pitch}/50 = 0.01\\text{ mm}$.",
+      "difficulty": "Medium",
+      "target_time_sec": 90,
+      "question_text": "A screw gauge has a pitch of $0.5\\text{ mm}$ and $50$ equal divisions on its circular scale. When the studs are in firm contact with nothing between them, the zero mark of the circular scale lies $4$ divisions below the reference line (i.e., the $4^{\\text{th}}$ division coincides with the reference line, giving a positive zero error). While measuring the diameter of a uniform wire, the main scale reads $2.5\\text{ mm}$ and the $32^{\\text{nd}}$ division of the circular scale coincides with the reference line. If the corrected diameter of the wire is $x \\times 10^{-2}\\text{ mm}$, find the value of $x$.",
+      "options": null,
+      "correct_answer": "278",
+      "solution": "1. Least count: $\\text{LC} = \\dfrac{\\text{Pitch}}{N} = \\dfrac{0.5\\text{ mm}}{50} = 0.01\\text{ mm}$.\n2. Positive zero error: $e = +4 \\times 0.01\\text{ mm} = +0.04\\text{ mm}$.\n3. Observed reading: $\\text{MSR} + \\text{CSR}\\times\\text{LC} = 2.5 + 32(0.01) = 2.82\\text{ mm}$.\n4. Corrected diameter: $d = \\text{Observed} - e = 2.82 - 0.04 = 2.78\\text{ mm} = 278 \\times 10^{-2}\\text{ mm}$.\nTherefore, $x = 278$.",
+      "confidence_pct": 86
+    }
+  ],
+  "study_blueprint": [
+    {
+      "unit": "Optics",
+      "tier": 1,
+      "pred_2027_pct": 11.1,
+      "exp_q_per_shift": 2.77,
+      "y2024_pct": 6.3,
+      "y2025_pct": 13.3,
+      "y2026_pct": 11.8,
+      "trend": "falling",
+      "nvq_risk": "High",
+      "study_hours": 16,
+      "predicted_topics": [
+        "Lens Maker's formula, silvered lenses & liquid immersion",
+        "Young's double-slit experiment (thin slab shift & bichromatic)",
+        "Single-slit diffraction & Brewster's/Malus's polarization",
+        "Prism minimum deviation & total internal reflection",
+        "Optical instruments (compound microscope & telescope magnification)"
+      ],
+      "predicted_subtopics": [
+        "1/F = 1/f_m - 2/f_L and (mu_g/mu_l - 1)(1/R1 - 1/R2)",
+        "Delta_y = (mu - 1)tD/d and fringe width beta = lambda*D/d",
+        "Central max angular width 2*lambda/a; I = I0*cos^2(theta); tan(theta_B) = mu",
+        "mu = sin((A + delta_m)/2) / sin(A/2); sin(theta_c) = mu_2/mu_1"
+      ],
+      "key_trap": "Forgetting 2/f_L in silvered lenses, using mu*t instead of (mu-1)t in YDSE, and confusing 'width' vs 'half-width' in single-slit diffraction."
+    },
+    {
+      "unit": "Electrostatics",
+      "tier": 1,
+      "pred_2027_pct": 8.67,
+      "exp_q_per_shift": 2.17,
+      "y2024_pct": 6.5,
+      "y2025_pct": 10.7,
+      "y2026_pct": 8.2,
+      "trend": "falling",
+      "nvq_risk": "High",
+      "study_hours": 12,
+      "predicted_topics": [
+        "Concentric conducting spherical shells & earthing",
+        "Capacitors with dielectric/conducting slabs & energy loss",
+        "Gauss's law flux (cube, hemisphere, non-uniform E-field)",
+        "Electric dipole torque, potential energy & axial/equatorial field"
+      ],
+      "predicted_subtopics": [
+        "V_inner = k(q/R1 + Q/R2) = 0; E_shell(r) = k*q_enc/r^2",
+        "C = eps0*A / (d - t + t/K); Delta_U = 0.5*[C1*C2/(C1+C2)]*(V1-V2)^2",
+        "Phi = integral(E.dA) = q_enc/eps0; corner charge flux = q/(24*eps0)",
+        "tau = p*E*sin(theta); U = -p.E; W = p*E*(cos_1 - cos_2)"
+      ],
+      "key_trap": "Keeping V constant instead of Q constant when inserting a dielectric after disconnecting the battery, and mis-assigning induced charges on earthed shells."
+    },
+    {
+      "unit": "Properties of Solids and Liquids",
+      "tier": 1,
+      "pred_2027_pct": 8.5,
+      "exp_q_per_shift": 2.13,
+      "y2024_pct": 8.2,
+      "y2025_pct": 9.1,
+      "y2026_pct": 8.2,
+      "trend": "falling",
+      "nvq_risk": "High",
+      "study_hours": 11,
+      "predicted_topics": [
+        "Young's modulus, constant-volume scaling & elastic energy density",
+        "Surface tension, excess pressure in bubbles & coalescing drops",
+        "Stokes' law terminal velocity & viscosity",
+        "Bernoulli's principle, Torricelli efflux & capillary rise",
+        "Thermal expansion, calorimetry & heat conduction/Stefan-Boltzmann"
+      ],
+      "predicted_subtopics": [
+        "Delta_l = FL/(YA); u = 0.5*stress*strain = stress^2/(2Y); F_th = Y*A*alpha*dT",
+        "W = 4*pi*R^2*T*(n^(1/3) - 1); Delta_P = 4T/r (bubble) vs 2T/r (drop)",
+        "v_T = 2*r^2*(rho - sigma)*g/(9*eta); h = 2T*cos(theta)/(rho*g*r)",
+        "P + 0.5*rho*v^2 + rho*g*h = const; dQ/dt = k*A*dT/L = sigma*e*A*T^4"
+      ],
+      "key_trap": "Using 2T/r instead of 4T/r for soap bubbles, ignoring L proportional to 1/r^2 in constant-volume wires, and forgetting (n^(1/3) - 1) in drop splitting."
+    },
+    {
+      "unit": "Magnetic Effects of Current and Magnetism",
+      "tier": 1,
+      "pred_2027_pct": 6.25,
+      "exp_q_per_shift": 1.56,
+      "y2024_pct": 6.5,
+      "y2025_pct": 6.3,
+      "y2026_pct": 6.1,
+      "trend": "steady",
+      "nvq_risk": "Med",
+      "study_hours": 9,
+      "predicted_topics": [
+        "Biot-Savart law for circular arcs, concentric coils & finite wires",
+        "Charged particle trajectories (p, d, alpha) in uniform B-field",
+        "Ampere's law inside/outside cylindrical conductors & solenoids",
+        "Force/torque on current loops & dia/para/ferromagnetic properties"
+      ],
+      "predicted_subtopics": [
+        "B_arc = mu0*I*theta/(4*pi*R); B_wire = mu0*I*(sin_1+sin_2)/(4*pi*d)",
+        "r = mv/(qB) = sqrt(2mK)/(qB); T = 2*pi*m/(qB)",
+        "B_in(r) = mu0*I*r/(2*pi*R^2); tau = M*B*sin(theta); U = -M.B",
+        "chi_dia < 0 (temp independent), chi_para = C/T > 0, chi_ferro >> 1"
+      ],
+      "key_trap": "Adding orthogonal magnetic fields linearly instead of quadratically, and misapplying radius ratios when comparing equal-KE vs equal-momentum charged particles."
+    },
+    {
+      "unit": "Rotational Motion",
+      "tier": 1,
+      "pred_2027_pct": 5.77,
+      "exp_q_per_shift": 1.44,
+      "y2024_pct": 5.2,
+      "y2025_pct": 6.5,
+      "y2026_pct": 5.5,
+      "trend": "falling",
+      "nvq_risk": "High",
+      "study_hours": 10,
+      "predicted_topics": [
+        "Moment of inertia (parallel/perpendicular axes & cavity cutouts)",
+        "Pure rolling kinematics & dynamics on inclined planes",
+        "Conservation of angular momentum (collapsing/adding mass)",
+        "Toppling vs slipping & rotational work-kinetic energy"
+      ],
+      "predicted_subtopics": [
+        "I = I_cm + M*d^2; I_z = I_x + I_y; I_cavity = I_full - I_removed",
+        "a = g*sin(theta)/(1 + I/MR^2); v = sqrt(2gh/(1 + I/MR^2)); f_s = I*a/R^2",
+        "L_i = L_f => I_1*omega_1 = I_2*omega_2; K_rot = L^2/(2I)",
+        "Instantaneous point speed v_p = 2*v_cm*sin(phi/2) in pure rolling"
+      ],
+      "key_trap": "Using the mass of the remaining body instead of removed cavity mass in parallel-axis shifts, and inverting time vs speed ratios on inclines."
+    },
+    {
+      "unit": "Current Electricity",
+      "tier": 1,
+      "pred_2027_pct": 5.63,
+      "exp_q_per_shift": 1.41,
+      "y2024_pct": 8.3,
+      "y2025_pct": 4.6,
+      "y2026_pct": 5.1,
+      "trend": "steady",
+      "nvq_risk": "High",
+      "study_hours": 8,
+      "predicted_topics": [
+        "Parallel/series non-ideal cells & maximum power transfer",
+        "Galvanometer conversion to ammeter/voltmeter (shunt/multiplier)",
+        "Symmetric resistor networks & Wheatstone bridge",
+        "Drift velocity, resistivity temperature dependence & bulb ratings"
+      ],
+      "predicted_subtopics": [
+        "E_eq = (E1/r1 +- E2/r2)/(1/r1 + 1/r2); P_max = E^2/(4r) at R = r",
+        "S = I_g*G/(I - I_g); R_series = V/I_g - G",
+        "R_eq via folding/mirror symmetry; balanced bridge R1/R2 = R3/R4",
+        "v_d = e*E*tau/m; I = n*e*A*v_d; P_series = (1/P1 + 1/P2)^(-1)"
+      ],
+      "key_trap": "Adding EMFs when cells are connected with opposite polarities in parallel, and using P1+P2 for bulbs wired in series instead of parallel."
+    },
+    {
+      "unit": "Atoms and Nuclei",
+      "tier": 1,
+      "pred_2027_pct": 5.3,
+      "exp_q_per_shift": 1.33,
+      "y2024_pct": 6.5,
+      "y2025_pct": 4.8,
+      "y2026_pct": 5.1,
+      "trend": "steady",
+      "nvq_risk": "Med",
+      "study_hours": 6,
+      "predicted_topics": [
+        "Bohr hydrogen/H-like ion radii, speeds, energies & spectral series",
+        "Nuclear binding energy per nucleon, mass defect & Q-value",
+        "Fission/fusion kinematics via momentum conservation",
+        "Nuclear radius & constant nuclear density scaling"
+      ],
+      "predicted_subtopics": [
+        "r_n = 0.529*n^2/Z A; E_n = -13.6*Z^2/n^2 eV; 1/lambda = R*Z^2*(1/n1^2 - 1/n2^2)",
+        "Q = BE_products - BE_reactants = (m_reactants - m_products)*931.5 MeV",
+        "K_1/K_2 = m_2/m_1 => K_1 = [m_2/(m_1+m_2)]*Q",
+        "R = R_0*A^(1/3); nuclear density rho = constant (independent of A)"
+      ],
+      "key_trap": "Omitting Z^2 for He+/Li2+ ions, subtracting BE in the wrong order for Q-value, and ignoring radioactivity's removal from the 2024-2026 syllabus."
+    },
+    {
+      "unit": "Physics and Measurement",
+      "tier": 1,
+      "pred_2027_pct": 5.28,
+      "exp_q_per_shift": 1.32,
+      "y2024_pct": 5.0,
+      "y2025_pct": 6.1,
+      "y2026_pct": 4.8,
+      "trend": "falling",
+      "nvq_risk": "Low",
+      "study_hours": 4,
+      "predicted_topics": [
+        "Maximum percentage error propagation in power laws",
+        "Dimensional homogeneity & non-standard fundamental bases",
+        "Significant figures & rounding arithmetic",
+        "Least count & instrumental error comparisons"
+      ],
+      "predicted_subtopics": [
+        "Delta_P/P = |a|*Delta_A/A + |b|*Delta_B/B + |c|*Delta_C/C",
+        "[X] = [F^a * V^b * T^c] or [E^a * L^b * M^c] via exponent matching",
+        "Add/subtract keeps least decimal places; mult/div keeps fewest sig figs"
+      ],
+      "key_trap": "Subtracting denominator percentage errors instead of adding them, and keeping too many significant figures after addition/subtraction."
+    },
+    {
+      "unit": "Electromagnetic Induction and Alternating Currents",
+      "tier": 1,
+      "pred_2027_pct": 5.27,
+      "exp_q_per_shift": 1.32,
+      "y2024_pct": 7.5,
+      "y2025_pct": 3.8,
+      "y2026_pct": 5.3,
+      "trend": "rising",
+      "nvq_risk": "Med",
+      "study_hours": 8,
+      "predicted_topics": [
+        "Series LCR resonance, impedance, phase angle & average power",
+        "Faraday's law & motional EMF (translating/rotating rods)",
+        "Self/mutual inductance, RL growth/decay & inductor energy",
+        "Transformers (ideal & efficiency losses) & quality factor"
+      ],
+      "predicted_subtopics": [
+        "Z = sqrt(R^2 + (XL - XC)^2); P_avg = V_rms*I_rms*cos(phi) = I_rms^2*R",
+        "omega_0 = 1/sqrt(LC); Q = (1/R)*sqrt(L/C); tan(phi) = (XL - XC)/R",
+        "e = -dPhi/dt; e_rod = B*v*L; e_rot = 0.5*B*omega*L^2",
+        "I(t) = I0*(1 - e^(-t/tau)), tau = L/R; U = 0.5*L*I^2; V_s/V_p = N_s/N_p"
+      ],
+      "key_trap": "Forgetting sqrt(2) between peak and RMS values, omitting cos(phi) in AC power, and forgetting the factor of 1/2 in rotating-rod EMF."
+    },
+    {
+      "unit": "Kinematics",
+      "tier": 2,
+      "pred_2027_pct": 5.0,
+      "exp_q_per_shift": 1.25,
+      "y2024_pct": 6.8,
+      "y2025_pct": 4.6,
+      "y2026_pct": 4.4,
+      "trend": "steady",
+      "nvq_risk": "Med",
+      "study_hours": 6,
+      "predicted_topics": [
+        "Oblique & horizontal projectile motion (range, height, velocity angle)",
+        "Calculus-based 1D kinematics (v(x), a = v*dv/dx, stopping distance)",
+        "Relative velocity (river-boat shortest path/time, rain-umbrella)",
+        "Kinematics graphs (v-t, a-t, x-t distance vs displacement)"
+      ],
+      "predicted_subtopics": [
+        "H = u^2*sin^2(theta)/(2g); R = u^2*sin(2*theta)/g; y = x*tan(theta) - gx^2/(2u^2*cos^2(theta))",
+        "Distance = integral(|v|dt); v^2 - u^2 = 2*integral(a dx)",
+        "Shortest crossing t = d/v_br; zero drift sin(theta) = v_r/v_br (requires v_br > v_r)",
+        "a_net = sqrt(a_t^2 + a_c^2) with a_c = v^2/R"
+      ],
+      "key_trap": "Equating distance with displacement on sign-changing v-t graphs, and reporting only the ascending time when two instants share the same height or speed angle."
+    },
+    {
+      "unit": "Oscillations and Waves",
+      "tier": 2,
+      "pred_2027_pct": 4.73,
+      "exp_q_per_shift": 1.18,
+      "y2024_pct": 4.5,
+      "y2025_pct": 4.4,
+      "y2026_pct": 5.1,
+      "trend": "rising",
+      "nvq_risk": "Med",
+      "study_hours": 7,
+      "predicted_topics": [
+        "SHM phase-circle travel times, KE/PE balance & velocity-position",
+        "Spring cutting, series/parallel combinations & simple pendulum variations",
+        "Closed vs open organ pipes (overtones, harmonics & end correction)",
+        "Standing waves on strings & beat frequency tuning (wax/filing)"
+      ],
+      "predicted_subtopics": [
+        "v = omega*sqrt(A^2 - x^2); K/U = (A^2 - x^2)/x^2; T_eff = 2*pi*sqrt(L/g_eff)",
+        "k1*l1 = k2*l2 = k*l; k_parallel = k1 + k2; 1/k_series = 1/k1 + 1/k2",
+        "f_closed = (2n-1)v/(4(L+e)); f_open = n*v/(2(L+2e)); e = (l2 - 3*l1)/2",
+        "f_string = (n/2L)*sqrt(T/mu); f_beat = |f1 - f2| (avoid Doppler — removed!)"
+      ],
+      "key_trap": "Confusing 'n-th overtone' with 'n-th harmonic' in closed vs open pipes, and assuming spring pieces recombined in parallel recover original stiffness k."
+    },
+    {
+      "unit": "Thermodynamics",
+      "tier": 2,
+      "pred_2027_pct": 3.85,
+      "exp_q_per_shift": 0.96,
+      "y2024_pct": 2.8,
+      "y2025_pct": 4.6,
+      "y2026_pct": 3.8,
+      "trend": "falling",
+      "nvq_risk": "Med",
+      "study_hours": 5,
+      "predicted_topics": [
+        "Polytropic processes (PV^x = C) & molar heat capacity",
+        "First law of thermodynamics across cyclic P-V, P-T, V-T graphs",
+        "Isothermal vs adiabatic work & TV^(gamma-1) = constant",
+        "Second law basics & process efficiency without relying on removed Carnot tricks"
+      ],
+      "predicted_subtopics": [
+        "C = C_V + R/(1 - x); Q = n*C*Delta_T; Delta_U = n*C_V*Delta_T",
+        "W_adiabatic = nR*(T1 - T2)/(gamma - 1); W_isothermal = nRT*ln(V2/V1)",
+        "Slope ratio: (dP/dV)_adiabatic = gamma*(dP/dV)_isothermal",
+        "Delta_U_cycle = 0 => Q_net = W_net (CW = +W, CCW = -W on P-V plane)"
+      ],
+      "key_trap": "Forgetting to invert exponent in P^a*V^b = C (x = b/a), flipping work sign on CCW P-V loops, and using C_P instead of C_V inside polytropic C."
+    },
+    {
+      "unit": "Electronic Devices",
+      "tier": 2,
+      "pred_2027_pct": 3.84,
+      "exp_q_per_shift": 0.96,
+      "y2024_pct": 3.2,
+      "y2025_pct": 3.8,
+      "y2026_pct": 4.2,
+      "trend": "steady",
+      "nvq_risk": "Low",
+      "study_hours": 5,
+      "predicted_topics": [
+        "Logic gates (AND/OR/NOT/NAND/NOR, De Morgan's & waveform truth tables)",
+        "Zener diode voltage regulator & breakdown check",
+        "Ideal/silicon p-n junction diode forward/reverse clipping circuits",
+        "Half-wave and full-wave bridge rectifiers (ripple frequency & V_dc)"
+      ],
+      "predicted_subtopics": [
+        "I_Z = I_s - I_L; check V_open = V_in*R_L/(R_s+R_L) > V_Z first",
+        "A_bar.B_bar = (A+B)_bar; A_bar + B_bar = (A.B)_bar; universal NAND/NOR reductions",
+        "Forward-biased Si barrier drop = 0.7 V; reverse-biased ideal diode = open circuit",
+        "Full-wave ripple freq = 2*f_in; half-wave = f_in (transistors removed!)"
+      ],
+      "key_trap": "Assuming the Zener is always in breakdown without checking V_open > V_Z, and forgetting that ideal diodes in parallel branches switch conduction order by node voltage."
+    },
+    {
+      "unit": "Dual Nature of Matter and Radiation",
+      "tier": 2,
+      "pred_2027_pct": 3.78,
+      "exp_q_per_shift": 0.94,
+      "y2024_pct": 4.2,
+      "y2025_pct": 4.0,
+      "y2026_pct": 3.4,
+      "trend": "steady",
+      "nvq_risk": "Med",
+      "study_hours": 4,
+      "predicted_topics": [
+        "Einstein's photoelectric equation & stopping potential graphs",
+        "de Broglie wavelength of electrons, protons & alpha particles",
+        "Photoelectric saturation current vs frequency & intensity effects",
+        "Radiation force & photon flux from laser power"
+      ],
+      "predicted_subtopics": [
+        "e*V_0 = hc/lambda - phi_0 = h*nu - h*nu_0 (use hc = 1240 eV*nm)",
+        "lambda_dB = h/sqrt(2mK) = h/sqrt(2mqV); lambda_e(A) = 12.27/sqrt(V)",
+        "Photon flux N/t = P*lambda/(hc); F_abs = P/c, F_ref = 2P/c",
+        "Intensity affects saturation current; frequency affects stopping potential"
+      ],
+      "key_trap": "Confusing stopping potential dependence on intensity vs frequency, and forgetting the square root when taking ratios of de Broglie wavelengths from kinetic energies."
+    },
+    {
+      "unit": "Work, Energy and Power",
+      "tier": 2,
+      "pred_2027_pct": 3.54,
+      "exp_q_per_shift": 0.88,
+      "y2024_pct": 3.5,
+      "y2025_pct": 4.0,
+      "y2026_pct": 3.2,
+      "trend": "falling",
+      "nvq_risk": "Med",
+      "study_hours": 5,
+      "predicted_topics": [
+        "Work-energy theorem with spring compression & kinetic friction",
+        "Vertical circular motion (string vs massless rod critical speeds)",
+        "1D/2D elastic & inelastic collisions (restitution e & fractional KE loss)",
+        "Variable force work & instantaneous/constant power curves"
+      ],
+      "predicted_subtopics": [
+        "W_all = K_f - K_i; W_noncons = E_f - E_i; F = -dU/dx",
+        "v_min(bottom, string) = sqrt(5gR); v_min(bottom, rod) = sqrt(4gR)",
+        "e = (v2 - v1)/(u1 - u2); Delta_K_loss = 0.5*[m1*m2/(m1+m2)]*(u1-u2)^2*(1-e^2)",
+        "P = F.v; constant power => v proportional to sqrt(t), x proportional to t^(3/2)"
+      ],
+      "key_trap": "Using sqrt(5gR) for a rigid rod instead of sqrt(4gR), and dropping friction work or flipping its sign inside the work-energy theorem."
+    },
+    {
+      "unit": "Laws of Motion",
+      "tier": 3,
+      "pred_2027_pct": 3.35,
+      "exp_q_per_shift": 0.84,
+      "y2024_pct": 4.7,
+      "y2025_pct": 1.9,
+      "y2026_pct": 3.8,
+      "trend": "rising",
+      "nvq_risk": "Low",
+      "study_hours": 5,
+      "predicted_topics": [
+        "Banked curved road with friction (v_max and v_min)",
+        "Block-on-block friction slip threshold & incline limiting angle",
+        "Constrained pulley wedges & pseudo-force in accelerating frames",
+        "Impulse-momentum change & variable-mass thrust intuition"
+      ],
+      "predicted_subtopics": [
+        "v_max = sqrt(Rg*(tan_t + mu)/(1 - mu*tan_t)); v_min = sqrt(Rg*(tan_t - mu)/(1 + mu*tan_t))",
+        "Static friction f_s <= mu_s*N (self-adjusting, not always mu_s*N!)",
+        "String constraint: sum(T.a) = 0; tension jumps vs spring force continuity",
+        "Impulse J = integral(F dt) = Delta_p (vector subtraction!)"
+      ],
+      "key_trap": "Blindly substituting f_s = mu_s*N when the block is at rest below limiting equilibrium, and dropping (1 - mu*tan_t) on banked tracks."
+    },
+    {
+      "unit": "Kinetic Theory of Gases",
+      "tier": 3,
+      "pred_2027_pct": 3.14,
+      "exp_q_per_shift": 0.78,
+      "y2024_pct": 2.8,
+      "y2025_pct": 2.5,
+      "y2026_pct": 3.8,
+      "trend": "rising",
+      "nvq_risk": "Low",
+      "study_hours": 3,
+      "predicted_topics": [
+        "Ideal gas mixture adiabatic exponent gamma_mix & C_V,mix",
+        "Maxwell speed ratios (v_rms, v_avg, v_mp) across T and M",
+        "Law of equipartition of energy & degrees of freedom",
+        "Mean free path scaling with pressure, temperature & diameter"
+      ],
+      "predicted_subtopics": [
+        "C_V,mix = (n1*C_V1 + n2*C_V2)/(n1 + n2); gamma_mix = 1 + R/C_V,mix",
+        "v_rms : v_avg : v_mp = sqrt(3) : sqrt(8/pi) : sqrt(2) = 1.73 : 1.60 : 1.41",
+        "U = (f/2)*n*R*T; gamma = 1 + 2/f (mono: 5/3, rigid di: 7/5)",
+        "lambda_mfp = k_B*T/(sqrt(2)*pi*d^2*P) = 1/(sqrt(2)*pi*n*d^2)"
+      ],
+      "key_trap": "Taking a direct weighted average of gamma values for mixtures, and forgetting Celsius-to-Kelvin conversion inside sqrt(T/M)."
+    },
+    {
+      "unit": "Electromagnetic Waves",
+      "tier": 3,
+      "pred_2027_pct": 2.64,
+      "exp_q_per_shift": 0.66,
+      "y2024_pct": 2.5,
+      "y2025_pct": 1.5,
+      "y2026_pct": 3.6,
+      "trend": "rising",
+      "nvq_risk": "Low",
+      "study_hours": 2.5,
+      "predicted_topics": [
+        "Wave equation E(x,t) <-> B(x,t) phase, speed & E_hat x B_hat direction",
+        "EM wave intensity, energy density & radiation pressure",
+        "Displacement current inside charging parallel-plate capacitors",
+        "EM spectrum ordering by wavelength/frequency & applications"
+      ],
+      "predicted_subtopics": [
+        "E_0/B_0 = c = omega/k = 1/sqrt(mu0*eps0); v_med = c/sqrt(mu_r*eps_r)",
+        "I = 0.5*eps0*c*E_0^2 = B_0^2*c/(2*mu0); u_E = u_B = 0.5*u_total",
+        "P_rad = I/c (absorbing), 2I/c (reflecting); I_d = eps0*dPhi_E/dt = C*dV/dt",
+        "Gamma < X-ray < UV < Visible < IR < Microwave < Radio (lambda ascending)"
+      ],
+      "key_trap": "Flipping the right-hand rule sign for B_hat, multiplying E_0*c instead of dividing E_0/c, and missing the factor of 2 in reflecting radiation pressure (high ROI: jumped to 3.6% in 2026!)."
+    },
+    {
+      "unit": "Gravitation",
+      "tier": 3,
+      "pred_2027_pct": 2.63,
+      "exp_q_per_shift": 0.66,
+      "y2024_pct": 3.2,
+      "y2025_pct": 2.7,
+      "y2026_pct": 2.3,
+      "trend": "steady",
+      "nvq_risk": "Med",
+      "study_hours": 3.5,
+      "predicted_topics": [
+        "Exact variation of g with altitude h vs depth d (large h trap)",
+        "Escape velocity & orbital velocity ratios/energies",
+        "Kepler's third law & elliptical orbit angular momentum conservation",
+        "Gravitational potential inside/outside uniform spherical shell & sphere"
+      ],
+      "predicted_subtopics": [
+        "g_h = g/(1 + h/R)^2; g_d = g*(1 - d/R); g_lat = g - omega^2*R*cos^2(lambda)",
+        "v_e = sqrt(2GM/R) = sqrt(2)*v_0; E_tot = -GMm/(2r) = -K = U/2",
+        "T^2 proportional to a^3; r_min*v_max = r_max*v_min",
+        "V_in(solid) = -GM*(3R^2 - r^2)/(2R^3); V_center = 1.5*V_surface"
+      ],
+      "key_trap": "Using d = 2h when altitude h is comparable to Earth's radius R, and missing the minus sign or factor of 1.5 in gravitational potential at the Earth's center."
+    },
+    {
+      "unit": "Experimental Skills",
+      "tier": 3,
+      "pred_2027_pct": 1.7,
+      "exp_q_per_shift": 0.42,
+      "y2024_pct": 1.8,
+      "y2025_pct": 0.6,
+      "y2026_pct": 2.5,
+      "trend": "rising",
+      "nvq_risk": "High",
+      "study_hours": 3,
+      "predicted_topics": [
+        "Screw gauge & Vernier callipers reading with +/- zero error",
+        "Meter bridge null-point shifts with series/parallel resistors",
+        "Simple pendulum T^2-L graph, focal length by parallax/u-v method",
+        "Resonance column tube & Searle's apparatus Young's modulus"
+      ],
+      "predicted_subtopics": [
+        "LC_SG = pitch/N; LC_VC = 1 MSD - 1 VSD; Corr = Obs - (+/- zero error)",
+        "R/S = l/(100 - l); fractional error minimized near l = 50 cm",
+        "g = 4*pi^2*(L/T^2); delta_g/g = delta_L/L + 2*delta_T/T",
+        "Prism min deviation plot & ohm-meter / voltmeter-ammeter parallax checks"
+      ],
+      "key_trap": "Adding positive zero error instead of subtracting it, and computing screw gauge LC as 1/N instead of pitch/N (huge ROI: jumped to 12 Qs / 2.5% in 2026!)."
+    }
+  ]
+}

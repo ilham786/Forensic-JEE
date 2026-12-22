@@ -1,0 +1,525 @@
+{
+  "subject": "maths",
+  "version": "v2.0_pendulum_aware_2020_2025",
+  "key_upgrades_from_2025_errors": [
+    "Applied the 2020-2025 damped pendulum equilibrium to correct v1.0 errors: raised Co-ordinate Geometry forecast from 12.7% to 12.8% (after 15.3% actual in 2025), tempered Limit, Continuity and Differentiability to 9.6% (damping the 6.9% -> 12.0% spike while keeping 3 discrete calculus slots), and dialed Three Dimensional Geometry to 7.4% (down from v1.0's 7.4%-vs-4.5% overshoot gap while respecting mean-reversion upward from 2025's 4.5% trough).",
+    "Expanded Conics breadth to eliminate 2025's surprise misses (S1 Q14 hyperbola LR, S2 Q16 ellipse-hyperbola shared foci): allocated dedicated slots to Circle (Q13 orthogonal common chord), Parabola (Q14 common tangents with circle), and confocal Ellipse + Hyperbola (Q15).",
+    "Fixed v1.0's zero-slot misses in Trigonometry/ITF, Statistics, and Indefinite Integration: added ITF principal-value extrema mirroring S1 Q11 (Q20), Statistics corrected-variance NVQ (Q23, 43.5% historical NVQ rate), and Indefinite e^x(f+f') integral mirroring S2 Q11 (Q11).",
+    "Added exact NTA-style relation counting on A = {1, 2, 3} (Q1: reflexive & transitive but not symmetric) and retained a dedicated Definite Integration King's property slot (Q10, 76% confidence) to prevent repeating v1.0's 82%-confidence Shift 2 miss.",
+    "Enforced compulsory Section B NVQ clustering (Q21-Q25) strictly on the top clean-integer NVQ% chapters from 2020-2024: P&C (59.7%), Binomial Theorem (49.7%), Statistics (43.5%), Sequence & Series (40.1%, combining AP + telescoping sigma), and Area Under Curves (39.2%).",
+    "Calibrated confidence_pct against empirical 2020-2025 presence rates and Round 1 buckets (65%+ only for 20/20 recycled skeletons; 34-48% for 8-10/20 chapters like Indefinite Integrals, ITF, Parabola, and Ellipse/Hyperbola) and excluded deleted plane-only 3D and VTP questions."
+  ],
+  "unit_weight_forecast": [
+    {
+      "unit": "Co-ordinate Geometry",
+      "predicted_2026_pct": 12.8,
+      "predicted_q_per_shift": 3.2,
+      "rationale": "Surged from 10.1% (2024) to 15.3% (2025, v1.0 missed by -2.6 pts). Damped equilibrium (12.46%-12.96% range) points to 12.8% (~3.2 Q/shift), spanning Straight Lines/Circles plus full Conics breadth (Parabola, Ellipse, Hyperbola)."
+    },
+    {
+      "unit": "Integral Calculus",
+      "predicted_2026_pct": 11.2,
+      "predicted_q_per_shift": 2.8,
+      "rationale": "Remarkably stable pillar (10.6% in 2024, 11.2% in 2025, damped base 11.16%). Definite Integration (20/20) and Area Under Curves (20/20) anchor 2 guaranteed slots with Indefinite Integration providing the 3rd (~2.8 Q/shift)."
+    },
+    {
+      "unit": "Limit, Continuity and Differentiability",
+      "predicted_2026_pct": 9.6,
+      "predicted_q_per_shift": 2.4,
+      "rationale": "Spiked +5.1 pts from 6.9% (2024) to 12.0% (2025). Pendulum damping trims ~2.4 pts toward the 9.14%-9.71% equilibrium (~2.4 Q/shift), covering Limits (0/0 or 1^inf), Continuity & Differentiability, and AOD Maxima/Minima."
+    },
+    {
+      "unit": "Three Dimensional Geometry",
+      "predicted_2026_pct": 7.4,
+      "predicted_q_per_shift": 1.85,
+      "rationale": "Dropped -5.4 pts from 9.9% (2024) to 4.5% (2025), creating v1.0's largest positive error (+2.9 pts). Damped mean-reversion (6.93%-7.92% range) lifts it modestly to 7.4% (~1.85 Q/shift), focused exclusively on lines in space (skew-line SD, foot/image of perpendicular)."
+    },
+    {
+      "unit": "Sets, Relations and Functions",
+      "predicted_2026_pct": 7.0,
+      "predicted_q_per_shift": 1.75,
+      "rationale": "Consistent upward stability (6.7% in 2024, 7.2% in 2025, damped 7.12%). Combines two distinct chapters (Sets & Relations 0.80 Q + Functions 1.10 Q), keeping relation counting on {1,2,3} and functional equations high priority."
+    },
+    {
+      "unit": "Complex Numbers and Quadratic Equations",
+      "predicted_2026_pct": 7.0,
+      "predicted_q_per_shift": 1.75,
+      "rationale": "Steady across both years (6.4% in 2024, 7.2% in 2025, damped 6.97%). Split naturally into Complex line-circle geometry and Quadratic roots/Newton sums."
+    },
+    {
+      "unit": "Matrices and Determinants",
+      "predicted_2026_pct": 6.8,
+      "predicted_q_per_shift": 1.7,
+      "rationale": "Rock-solid 20/20 anchor (6.9% in 2024, 6.5% in 2025, damped 6.84%). High structural recycling via Cramer's rule systems and adj(adj(kA)) determinant identities."
+    },
+    {
+      "unit": "Sequence and Series",
+      "predicted_2026_pct": 6.8,
+      "predicted_q_per_shift": 1.7,
+      "rationale": "Very stable 20/20 unit (6.9% in 2024, 6.5% in 2025, damped 6.84%) with 40.1% NVQ share, driven by AP/GP identities and telescoping sigma sums."
+    },
+    {
+      "unit": "Vector Algebra",
+      "predicted_2026_pct": 6.4,
+      "predicted_q_per_shift": 1.6,
+      "rationale": "Zero year-over-year swing (6.3% in 2024, 6.3% in 2025, damped 6.44%). Cross product and projection dominate post-syllabus-trim 2024-2025 papers."
+    },
+    {
+      "unit": "Statistics and Probability",
+      "predicted_2026_pct": 6.4,
+      "predicted_q_per_shift": 1.6,
+      "rationale": "Steady climb (5.9% in 2024, 6.5% in 2025, damped 6.35%). Covers both 20/20 Probability (Bayes/conditional) and Statistics variance (fixing v1.0's double-shift zero)."
+    },
+    {
+      "unit": "Permutations and Combinations",
+      "predicted_2026_pct": 5.0,
+      "predicted_q_per_shift": 1.25,
+      "rationale": "Fell -3.1 pts from 6.6% (2024) to 3.5% (2025). Pendulum rebounds toward 5.0% (damped 5.10%); highest NVQ propensity in Maths (59.7%), making it a prime Section B integer anchor."
+    },
+    {
+      "unit": "Differential Equations",
+      "predicted_2026_pct": 4.8,
+      "predicted_q_per_shift": 1.2,
+      "rationale": "Jumped +2.0 pts from 3.7% (2024) to 5.7% (2025). Damped back to 4.8% (statistical 4.85%), anchored by linear ODE dx/dy + P(y)x = Q(y) with 20/20 presence."
+    },
+    {
+      "unit": "Binomial Theorem and Its Simple Applications",
+      "predicted_2026_pct": 4.6,
+      "predicted_q_per_shift": 1.15,
+      "rationale": "Dropped -2.8 pts from 6.0% (2024) to 3.2% (2025). Pendulum pulls back up to 4.6% (damped 4.65%); second-highest NVQ share (49.7%), favoring weighted binomial sums like sum r*C(n,r)."
+    },
+    {
+      "unit": "Trigonometry",
+      "predicted_2026_pct": 4.2,
+      "predicted_q_per_shift": 1.05,
+      "rationale": "Rose slightly from 3.6% (2024) to 4.5% (2025); damped to 4.2% (statistical 4.16%). Must retain ITF coverage after v1.0 missed S1 Q11 with zero ITF slots."
+    }
+  ],
+  "questions_25": [
+    {
+      "q_no": 1,
+      "type": "mcq",
+      "nta_unit": "Sets, Relations and Functions",
+      "chapter": "sets-and-relations",
+      "topic": "symmetric-transitive-and-reflexive-properties",
+      "archetype": "Counting relations on {1,2,3} that are reflexive and transitive but not symmetric",
+      "question_text": "Let $A = \\{1, 2, 3\\}$. The number of relations on $A$ that are reflexive and transitive, but not symmetric, is:",
+      "options": {
+        "A": "$18$",
+        "B": "$24$",
+        "C": "$29$",
+        "D": "$21$"
+      },
+      "correct_answer": "B",
+      "solution": "Every reflexive relation contains $(1,1),(2,2),(3,3)$. Partition the $3$ unordered off-diagonal pairs $\\{1,2\\},\\{2,3\\},\\{1,3\\}$ by the number $k$ of bidirectional (symmetric) pairs. (i) $k=3$ or $k=2$: transitivity forces all $3$ pairs to be bidirectional, giving only symmetric relations ($0$ non-symmetric). (ii) $k=1$: choose the bidirectional pair in $3$ ways, say $1\\leftrightarrow 2$. To avoid forcing $1,2,3$ into one equivalence class, the third element $3$ can either send arrows to both $1,2$ ($1$ way) or receive arrows from both $1,2$ ($1$ way), giving $3\\times 2 = 6$ relations. (iii) $k=0$ (non-trivial partial orders on $3$ labelled elements, counted by off-diagonal directed edges): $1$ edge gives $6$; $2$ edges forming a source or sink (V/$\\Lambda$-shape) give $3+3=6$; $3$ edges forming a total order give $3!=6$, so $6+6+6=18$ relations. Total $= 6+18 = 24$ (which also equals $29$ preorders minus $5$ equivalence relations on $A$).",
+      "confidence_pct": 58
+    },
+    {
+      "q_no": 2,
+      "type": "mcq",
+      "nta_unit": "Sets, Relations and Functions",
+      "chapter": "functions",
+      "topic": "functional-equations",
+      "archetype": "Linear functional equation involving f(x) and f(1/x)",
+      "question_text": "Let $f : \\mathbb{R} \\setminus \\{0\\} \\to \\mathbb{R}$ be a function satisfying $2f(x) - 3f\\!\\left(\\dfrac{1}{x}\\right) = x^2$ for all $x \\neq 0$. Then the value of $f(2)$ is:",
+      "options": {
+        "A": "$\\dfrac{7}{4}$",
+        "B": "$-\\dfrac{5}{4}$",
+        "C": "$-\\dfrac{7}{4}$",
+        "D": "$\\dfrac{1}{4}$"
+      },
+      "correct_answer": "C",
+      "solution": "Replacing $x$ with $\\frac{1}{x}$ yields $2f\\!\\left(\\frac{1}{x}\\right) - 3f(x) = \\frac{1}{x^2}$. Multiplying the given equation by $2$ and the new equation by $3$ and adding eliminates $f\\!\\left(\\frac{1}{x}\\right)$: $(4-9)f(x) = 2x^2 + \\frac{3}{x^2}$, so $f(x) = -\\frac{2x^2}{5} - \\frac{3}{5x^2}$. Substituting $x=2$ gives $f(2) = -\\frac{8}{5} - \\frac{3}{20} = -\\frac{35}{20} = -\\frac{7}{4}$.",
+      "confidence_pct": 54
+    },
+    {
+      "q_no": 3,
+      "type": "mcq",
+      "nta_unit": "Complex Numbers and Quadratic Equations",
+      "chapter": "complex-numbers",
+      "topic": "applications-of-complex-numbers-in-coordinate-geometry",
+      "archetype": "Complex plane line-circle intersection and modulus sum",
+      "question_text": "Let $S_1 = \\{z \\in \\mathbb{C} : |z - 3 - 4i| = 5\\}$ and $S_2 = \\{z \\in \\mathbb{C} : \\operatorname{Re}((1 + i)z) = 4\\}$. If $S_1 \\cap S_2 = \\{z_1, z_2\\}$, then $|z_1|^2 + |z_2|^2$ is equal to:",
+      "options": {
+        "A": "$80$",
+        "B": "$82$",
+        "C": "$90$",
+        "D": "$98$"
+      },
+      "correct_answer": "C",
+      "solution": "Put $z = u + iv$ ($u, v \\in \\mathbb{R}$). Then $(1+i)z = (u-v) + i(u+v)$, so $S_2$ is the line $u - v = 4$, i.e. $u = v + 4$. Substituting into $S_1$: $(u-3)^2 + (v-4)^2 = 25 \\implies (v+1)^2 + (v-4)^2 = 25 \\implies 2v^2 - 6v - 8 = 0 \\implies (v-4)(v+1) = 0$. Hence $v = 4$ ($u = 8$, so $z_1 = 8 + 4i$) and $v = -1$ ($u = 3$, so $z_2 = 3 - i$). Therefore $|z_1|^2 + |z_2|^2 = (8^2+4^2) + (3^2+(-1)^2) = 80 + 10 = 90$.",
+      "confidence_pct": 66
+    },
+    {
+      "q_no": 4,
+      "type": "mcq",
+      "nta_unit": "Complex Numbers and Quadratic Equations",
+      "chapter": "quadratic-equation-and-inequalities",
+      "topic": "relation-between-roots-and-coefficients",
+      "archetype": "Newton recurrence relation for alpha^n - beta^n",
+      "question_text": "Let $\\alpha, \\beta$ be the roots of the quadratic equation $x^2 - 5x - 2 = 0$. If $a_n = \\alpha^n - \\beta^n$ for all integers $n \\ge 1$, then the value of $\\dfrac{a_{12} - 2a_{10}}{2a_{11}} + \\dfrac{a_{10} - 5a_9}{a_8}$ is:",
+      "options": {
+        "A": "$\\dfrac{9}{2}$",
+        "B": "$\\dfrac{1}{2}$",
+        "C": "$\\dfrac{7}{2}$",
+        "D": "$-\\dfrac{9}{2}$"
+      },
+      "correct_answer": "A",
+      "solution": "Since $\\alpha, \\beta$ satisfy $x^2 - 5x - 2 = 0$, we have $x^n = 5x^{n-1} + 2x^{n-2}$ for $n \\ge 3$. Subtracting the identities for $\\alpha$ and $\\beta$ gives $a_n - 5a_{n-1} - 2a_{n-2} = 0$. Thus $a_{12} - 2a_{10} = 5a_{11}$ and $a_{10} - 5a_9 = 2a_8$ (with $a_n \\neq 0$ since $\\alpha \\neq \\beta$ as $D=33>0$). Hence the given expression equals $\\frac{5a_{11}}{2a_{11}} + \\frac{2a_8}{a_8} = \\frac{5}{2} + 2 = \\frac{9}{2}$.",
+      "confidence_pct": 52
+    },
+    {
+      "q_no": 5,
+      "type": "mcq",
+      "nta_unit": "Matrices and Determinants",
+      "chapter": "matrices-and-determinants",
+      "topic": "properties-of-determinants",
+      "archetype": "Determinant of nested adjugate |adj(k1 adj(k2 A))| and scalar inverse",
+      "question_text": "Let $A$ be a $3 \\times 3$ real matrix with $|A| = 2$. Let $B = \\operatorname{adj}(2\\,\\operatorname{adj}(3A))$ and $C = 3A^{-1}$. If $|B|\\cdot |C| = 2^m \\cdot 3^n$ for integers $m$ and $n$, then $m + n$ is equal to:",
+      "options": {
+        "A": "$22$",
+        "B": "$26$",
+        "C": "$28$",
+        "D": "$24$"
+      },
+      "correct_answer": "D",
+      "solution": "For any $3 \\times 3$ matrix $M$ and scalar $k$, $|kM| = k^3|M|$ and $|\\operatorname{adj}(M)| = |M|^2$. Computing step by step: $|3A| = 3^3 |A| = 2 \\cdot 3^3$; $|\\operatorname{adj}(3A)| = (2 \\cdot 3^3)^2 = 2^2 \\cdot 3^6$; $|2\\,\\operatorname{adj}(3A)| = 2^3 \\cdot 2^2 \\cdot 3^6 = 2^5 \\cdot 3^6$; hence $|B| = (2^5 \\cdot 3^6)^2 = 2^{10} \\cdot 3^{12}$. Also $|C| = |3A^{-1}| = 3^3 |A|^{-1} = 2^{-1} \\cdot 3^3$. Therefore $|B|\\cdot |C| = 2^9 \\cdot 3^{15}$, giving $m = 9$, $n = 15$, and $m + n = 24$.",
+      "confidence_pct": 70
+    },
+    {
+      "q_no": 6,
+      "type": "mcq",
+      "nta_unit": "Matrices and Determinants",
+      "chapter": "matrices-and-determinants",
+      "topic": "solutions-of-system-of-linear-equations-in-two-or-three-variables-using-determinants-and-matrices",
+      "archetype": "Cramer's rule 3x3 system with infinitely many solutions",
+      "question_text": "If the system of linear equations\n$$x + y + z = 5, \\quad 2x + 3y + 5z = 14, \\quad x + 3y + \\lambda z = \\mu$$\nhas infinitely many solutions, then $\\lambda + \\mu$ is equal to:",
+      "options": {
+        "A": "$6$",
+        "B": "$20$",
+        "C": "$18$",
+        "D": "$22$"
+      },
+      "correct_answer": "B",
+      "solution": "For infinitely many solutions, $\\Delta = \\Delta_1 = \\Delta_2 = \\Delta_3 = 0$. Computing $\\Delta = \\begin{vmatrix}1 & 1 & 1 \\\\ 2 & 3 & 5 \\\\ 1 & 3 & \\lambda\\end{vmatrix} = 1(3\\lambda - 15) - 1(2\\lambda - 5) + 1(6 - 3) = \\lambda - 7 = 0 \\implies \\lambda = 7$. Setting $\\Delta_3 = \\begin{vmatrix}1 & 1 & 5 \\\\ 2 & 3 & 14 \\\\ 1 & 3 & \\mu\\end{vmatrix} = 1(3\\mu - 42) - 1(2\\mu - 14) + 5(6 - 3) = \\mu - 13 = 0 \\implies \\mu = 13$. At $(\\lambda, \\mu) = (7, 13)$, notice $\\text{Eq}_3 = -3\\,\\text{Eq}_1 + 2\\,\\text{Eq}_2$ (consistent, so $\\Delta_1 = \\Delta_2 = 0$ as well). Thus $\\lambda + \\mu = 7 + 13 = 20$.",
+      "confidence_pct": 72
+    },
+    {
+      "q_no": 7,
+      "type": "mcq",
+      "nta_unit": "Limit, Continuity and Differentiability",
+      "chapter": "limits-continuity-and-differentiability",
+      "topic": "limits-of-trigonometric-functions",
+      "archetype": "1^infinity indeterminate limit solved via Maclaurin expansions",
+      "question_text": "The value of $\\displaystyle \\lim_{x \\to 0} \\left(\\frac{e^{2x} + \\cos x + 2\\sin x}{2 + 4x}\\right)^{1/x^2}$ is:",
+      "options": {
+        "A": "$e^{3/4}$",
+        "B": "$e^{3/2}$",
+        "C": "$e^{5/4}$",
+        "D": "$e^{1/4}$"
+      },
+      "correct_answer": "A",
+      "solution": "As $x \\to 0$, the base approaches $\\frac{1+1+0}{2} = 1$ and the exponent goes to $\\infty$, so the limit has the $1^\\infty$ form and equals $\\exp\\!\\left(\\lim_{x\\to 0} \\frac{1}{x^2}\\left(\\frac{e^{2x}+\\cos x+2\\sin x}{2+4x} - 1\\right)\\right)$. Expanding the numerator to $O(x^2)$: $e^{2x} = 1 + 2x + 2x^2 + O(x^3)$, $\\cos x = 1 - \\frac{x^2}{2} + O(x^4)$, $2\\sin x = 2x + O(x^3)$. Their sum minus $(2+4x)$ is $\\frac{3}{2}x^2 + O(x^3)$. Dividing by $x^2(2+4x)$ and taking $x \\to 0$ yields $\\frac{3/2}{2} = \\frac{3}{4}$. Hence the limit is $e^{3/4}$.",
+      "confidence_pct": 68
+    },
+    {
+      "q_no": 8,
+      "type": "mcq",
+      "nta_unit": "Limit, Continuity and Differentiability",
+      "chapter": "limits-continuity-and-differentiability",
+      "topic": "differentiability",
+      "archetype": "Piecewise function continuity and differentiability parameter determination",
+      "question_text": "If the function\n$$f(x) = \\begin{cases} ax^2 + bx + 2, & 0 < x \\le 1 \\\\ 3\\ln x + 4x + 2b, & x > 1 \\end{cases}$$\nis differentiable at $x = 1$, then $a^2 + b^2$ is equal to:",
+      "options": {
+        "A": "$5$",
+        "B": "$13$",
+        "C": "$17$",
+        "D": "$10$"
+      },
+      "correct_answer": "D",
+      "solution": "Differentiability at $x=1$ requires both continuity and equality of one-sided derivatives at $x=1$. Continuity: $\\lim_{x\\to 1^-} f(x) = a + b + 2 = \\lim_{x\\to 1^+} f(x) = 3(0) + 4 + 2b \\implies a - b = 2$. Derivatives: $f'(1^-) = \\left.(2ax+b)\\right|_{x=1} = 2a + b$, and $f'(1^+) = \\left.\\left(\\frac{3}{x}+4\\right)\\right|_{x=1} = 7$. Setting $2a + b = 7$ and adding $a - b = 2$ gives $3a = 9 \\implies a = 3$, hence $b = 1$. Therefore $a^2 + b^2 = 9 + 1 = 10$.",
+      "confidence_pct": 62
+    },
+    {
+      "q_no": 9,
+      "type": "mcq",
+      "nta_unit": "Limit, Continuity and Differentiability",
+      "chapter": "application-of-derivatives",
+      "topic": "maxima-and-minima",
+      "archetype": "Absolute maximum and minimum of a quartic polynomial on a closed interval",
+      "question_text": "Let $M$ and $m$ be the absolute maximum and absolute minimum values, respectively, of the function $f(x) = 3x^4 - 8x^3 - 6x^2 + 24x + 5$ on the closed interval $[-2, 3]$. Then $M - m$ is equal to:",
+      "options": {
+        "A": "$32$",
+        "B": "$59$",
+        "C": "$64$",
+        "D": "$36$"
+      },
+      "correct_answer": "C",
+      "solution": "Differentiate: $f'(x) = 12x^3 - 24x^2 - 12x + 24 = 12(x-2)(x-1)(x+1)$. Critical points in $[-2, 3]$ are $x = -1, 1, 2$. Evaluate $f$ at all critical points and endpoints: $f(-2) = 48+64-24-48+5 = 45$, $f(-1) = 3+8-6-24+5 = -14$, $f(1) = 3-8-6+24+5 = 18$, $f(2) = 48-64-24+48+5 = 13$, and $f(3) = 243-216-54+72+5 = 50$. Thus $M = 50$ (at the right endpoint $x=3$) and $m = -14$ (at $x=-1$), so $M - m = 50 - (-14) = 64$.",
+      "confidence_pct": 66
+    },
+    {
+      "q_no": 10,
+      "type": "mcq",
+      "nta_unit": "Integral Calculus",
+      "chapter": "definite-integration",
+      "topic": "properties-of-definite-integration",
+      "archetype": "King's property eliminating 1/(1 + e^x) factor on symmetric interval",
+      "question_text": "The value of the definite integral $\\displaystyle I = \\int_{-\\pi/2}^{\\pi/2} \\frac{(x^2 + 1)\\cos x}{1 + e^x}\\,dx$ is:",
+      "options": {
+        "A": "$\\dfrac{\\pi^2}{2} - 2$",
+        "B": "$\\dfrac{\\pi^2}{4} - 1$",
+        "C": "$\\dfrac{\\pi^2}{4} - 2$",
+        "D": "$\\dfrac{\\pi^2}{4} + 1$"
+      },
+      "correct_answer": "B",
+      "solution": "Applying King's property ($x \\mapsto -x$): $I = \\int_{-\\pi/2}^{\\pi/2} \\frac{(x^2+1)\\cos x}{1 + e^{-x}}\\,dx$. Adding both expressions and using $\\frac{1}{1+e^x} + \\frac{1}{1+e^{-x}} = 1$ gives $2I = \\int_{-\\pi/2}^{\\pi/2} (x^2+1)\\cos x\\,dx = 2\\int_0^{\\pi/2} (x^2+1)\\cos x\\,dx$ (even integrand). Integrating by parts: $\\int_0^{\\pi/2} x^2\\cos x\\,dx = \\left[x^2\\sin x + 2x\\cos x - 2\\sin x\\right]_0^{\\pi/2} = \\frac{\\pi^2}{4} - 2$, and $\\int_0^{\\pi/2} \\cos x\\,dx = 1$. Hence $I = \\frac{\\pi^2}{4} - 2 + 1 = \\frac{\\pi^2}{4} - 1$.",
+      "confidence_pct": 76
+    },
+    {
+      "q_no": 11,
+      "type": "mcq",
+      "nta_unit": "Integral Calculus",
+      "chapter": "indefinite-integrals",
+      "topic": "integration-by-parts",
+      "archetype": "Indefinite integral of the form e^x(f(x) + f'(x))",
+      "question_text": "If $\\displaystyle \\int e^x \\frac{x^3 - x + 2}{(x^2 + 1)^2}\\,dx = e^x g(x) + C$, where $g(x)$ is a rational function of $x$ and $C$ is the constant of integration, then $g(2)$ is equal to:",
+      "options": {
+        "A": "$\\dfrac{3}{5}$",
+        "B": "$\\dfrac{1}{5}$",
+        "C": "$\\dfrac{2}{5}$",
+        "D": "$\\dfrac{4}{5}$"
+      },
+      "correct_answer": "A",
+      "solution": "Rewrite the numerator as $(x+1)(x^2+1) + (1 - 2x - x^2)$. Dividing by $(x^2+1)^2$ yields $\\frac{x+1}{x^2+1} + \\frac{(x^2+1) - 2x(x+1)}{(x^2+1)^2}$. Setting $g(x) = \\frac{x+1}{x^2+1}$, we verify $g'(x) = \\frac{1 - 2x - x^2}{(x^2+1)^2}$. Hence the integrand is $e^x(g(x) + g'(x)) = \\frac{d}{dx}\\!\\left(e^x g(x)\\right)$, so the integral equals $e^x\\frac{x+1}{x^2+1} + C$. Therefore $g(2) = \\frac{2+1}{4+1} = \\frac{3}{5}$.",
+      "confidence_pct": 34
+    },
+    {
+      "q_no": 12,
+      "type": "mcq",
+      "nta_unit": "Differential Equations",
+      "chapter": "differential-equations",
+      "topic": "linear-differential-equations",
+      "archetype": "First-order linear ODE dx/dy + P(y)x = Q(y) with initial condition",
+      "question_text": "If $x = x(y)$ is the solution of the differential equation $(y + 1)\\dfrac{dx}{dy} - x = 2(y + 1)^3 e^y$ ($y > -1$) satisfying $x(0) = 2$, then $x(1)$ is equal to:",
+      "options": {
+        "A": "$2(e + 1)$",
+        "B": "$4e$",
+        "C": "$4(e - 1)$",
+        "D": "$4(e + 1)$"
+      },
+      "correct_answer": "D",
+      "solution": "Divide by $(y+1)$ to obtain the linear ODE in $x$: $\\frac{dx}{dy} - \\frac{1}{y+1}x = 2(y+1)^2 e^y$. The integrating factor is $\\text{IF} = e^{\\int -\\frac{dy}{y+1}} = e^{-\\ln(y+1)} = \\frac{1}{y+1}$ (since $y > -1$). Multiplying through gives $\\frac{d}{dy}\\!\\left(\\frac{x}{y+1}\\right) = 2(y+1)e^y$. Integrating by parts: $\\frac{x}{y+1} = 2\\left[(y+1)e^y - e^y\\right] + C = 2ye^y + C$. Using $x(0) = 2$ gives $C = 2$, so $x(y) = 2(y+1)(ye^y + 1)$. Hence $x(1) = 4(e + 1)$.",
+      "confidence_pct": 70
+    },
+    {
+      "q_no": 13,
+      "type": "mcq",
+      "nta_unit": "Co-ordinate Geometry",
+      "chapter": "circle",
+      "topic": "basic-theorems-of-a-circle",
+      "archetype": "Orthogonal intersection of two circles and length of common chord",
+      "question_text": "If the circles $C_1 : x^2 + y^2 - 4x - 2y - 11 = 0$ and $C_2 : x^2 + y^2 - 10x - 10y + k = 0$ intersect orthogonally, then the length of their common chord is:",
+      "options": {
+        "A": "$\\dfrac{12}{5}$",
+        "B": "$\\dfrac{16}{5}$",
+        "C": "$\\dfrac{24}{5}$",
+        "D": "$\\dfrac{18}{5}$"
+      },
+      "correct_answer": "C",
+      "solution": "Here $(g_1, f_1, c_1) = (-2, -1, -11)$ and $(g_2, f_2, c_2) = (-5, -5, k)$. Orthogonality requires $2g_1g_2 + 2f_1f_2 = c_1 + c_2 \\implies 2(10) + 2(5) = -11 + k \\implies k = 41$. Thus $C_1$ has center $(2,1)$ and radius $r_1 = \\sqrt{4+1+11} = 4$; $C_2$ has center $(5,5)$ and radius $r_2 = \\sqrt{25+25-41} = 3$; center distance $d = \\sqrt{3^2+4^2} = 5$. Since the two radii meet at $90^\\circ$ at each intersection point, the altitude to the hypotenuse $d$ is half the common chord: $L = \\frac{2r_1r_2}{d} = \\frac{2\\times 4\\times 3}{5} = \\frac{24}{5}$.",
+      "confidence_pct": 64
+    },
+    {
+      "q_no": 14,
+      "type": "mcq",
+      "nta_unit": "Co-ordinate Geometry",
+      "chapter": "parabola",
+      "topic": "common-tangent",
+      "archetype": "Common tangents to circle and parabola via discriminant = 0 and contact quadrilateral area",
+      "question_text": "Two common tangents are drawn to the circle $x^2 + y^2 = 2$ and the parabola $y^2 = 8x$, touching the circle at $P, S$ and the parabola at $Q, R$. The area of the quadrilateral $PQRS$ is:",
+      "options": {
+        "A": "$12$",
+        "B": "$15$",
+        "C": "$18$",
+        "D": "$30$"
+      },
+      "correct_answer": "B",
+      "solution": "Let $y = mx + c$ be a common tangent. Tangency to $y^2 = 8x$ via discriminant $\\Delta = 0$ on $m^2x^2 + (2mc-8)x + c^2 = 0$ gives $mc = 2$, so $c = \\frac{2}{m}$. Tangency to $x^2+y^2=2$ requires $\\frac{|c|}{\\sqrt{1+m^2}} = \\sqrt{2} \\implies \\frac{4}{m^2} = 2(1+m^2) \\implies m^4 + m^2 - 2 = 0 \\implies m = \\pm 1$ (since $m^2 > 0$). Thus the tangents are $y = x + 2$ and $y = -x - 2$. For $y=x+2$: $x^2+(x+2)^2=2 \\implies (x+1)^2=0 \\implies P(-1,1)$; $(x+2)^2=8x \\implies (x-2)^2=0 \\implies Q(2,4)$. By symmetry, $S(-1,-1)$ and $R(2,-4)$. Quadrilateral $PQRS$ is an isosceles trapezium with parallel sides $PS = 2$, $QR = 8$, and height $2-(-1) = 3$, so its area is $\\frac{1}{2}(2+8)\\times 3 = 15$.",
+      "confidence_pct": 46
+    },
+    {
+      "q_no": 15,
+      "type": "mcq",
+      "nta_unit": "Co-ordinate Geometry",
+      "chapter": "ellipse",
+      "topic": "question-based-on-basic-definition-and-parametric-representation",
+      "archetype": "Confocal ellipse and hyperbola with eccentricity relation and latus rectum",
+      "question_text": "Let $H : \\dfrac{x^2}{A^2} - \\dfrac{y^2}{B^2} = 1$ ($A, B > 0$) be a hyperbola sharing the same foci as the ellipse $E : \\dfrac{x^2}{36} + \\dfrac{y^2}{20} = 1$. If the eccentricity of $H$ is twice the eccentricity of $E$, then the length of the latus rectum of $H$ is:",
+      "options": {
+        "A": "$\\dfrac{14}{3}$",
+        "B": "$\\dfrac{7}{3}$",
+        "C": "$\\dfrac{20}{3}$",
+        "D": "$\\dfrac{28}{3}$"
+      },
+      "correct_answer": "A",
+      "solution": "For ellipse $E$, $a^2 = 36$ ($a=6$) and $b^2 = 20$, so $c = \\sqrt{a^2 - b^2} = \\sqrt{16} = 4$ (foci $(\\pm 4, 0)$) and $e_E = \\frac{c}{a} = \\frac{4}{6} = \\frac{2}{3}$. Since $H$ is confocal with $E$, its focal distance is also $c = 4$, and its eccentricity is $e_H = 2e_E = \\frac{4}{3}$. Therefore $A = \\frac{c}{e_H} = \\frac{4}{4/3} = 3$, and $B^2 = c^2 - A^2 = 16 - 9 = 7$. The latus rectum of $H$ is $\\frac{2B^2}{A} = \\frac{2\\times 7}{3} = \\frac{14}{3}$.",
+      "confidence_pct": 44
+    },
+    {
+      "q_no": 16,
+      "type": "mcq",
+      "nta_unit": "Three Dimensional Geometry",
+      "chapter": "3d-geometry",
+      "topic": "lines-in-space",
+      "archetype": "Shortest distance between two skew lines in symmetric form",
+      "question_text": "The shortest distance between the skew lines\n$$\\frac{x - 1}{2} = \\frac{y - 3}{-1} = \\frac{z + 1}{1} \\quad \\text{and} \\quad \\frac{x - 3}{1} = \\frac{y - 5}{1} = \\frac{z - 1}{-1}$$\nis:",
+      "options": {
+        "A": "$\\sqrt{2}$",
+        "B": "$4\\sqrt{2}$",
+        "C": "$\\dfrac{2}{\\sqrt{3}}$",
+        "D": "$2\\sqrt{2}$"
+      },
+      "correct_answer": "D",
+      "solution": "Take $\\vec{a}_1 = (1, 3, -1)$, $\\vec{b}_1 = (2, -1, 1)$ and $\\vec{a}_2 = (3, 5, 1)$, $\\vec{b}_2 = (1, 1, -1)$. Then $\\vec{a}_2 - \\vec{a}_1 = (2, 2, 2)$, and $\\vec{b}_1 \\times \\vec{b}_2 = \\begin{vmatrix}\\hat{i} & \\hat{j} & \\hat{k} \\\\ 2 & -1 & 1 \\\\ 1 & 1 & -1\\end{vmatrix} = (0, 3, 3)$, with $|\\vec{b}_1 \\times \\vec{b}_2| = 3\\sqrt{2}$. Hence the shortest distance is $d = \\frac{|(\\vec{a}_2 - \\vec{a}_1)\\cdot(\\vec{b}_1 \\times \\vec{b}_2)|}{|\\vec{b}_1 \\times \\vec{b}_2|} = \\frac{|0 + 6 + 6|}{3\\sqrt{2}} = \\frac{12}{3\\sqrt{2}} = 2\\sqrt{2}$.",
+      "confidence_pct": 74
+    },
+    {
+      "q_no": 17,
+      "type": "mcq",
+      "nta_unit": "Three Dimensional Geometry",
+      "chapter": "3d-geometry",
+      "topic": "lines-in-space",
+      "archetype": "Foot of perpendicular and image of a point in a 3D line",
+      "question_text": "If $Q(\\alpha, \\beta, \\gamma)$ is the image of the point $P(4, 3, 5)$ in the line $\\dfrac{x - 1}{1} = \\dfrac{y - 3}{-2} = \\dfrac{z - 2}{2}$, then the distance of $Q$ from the point $(3, 3, 3)$ is:",
+      "options": {
+        "A": "$\\sqrt{6}$",
+        "B": "$3$",
+        "C": "$5$",
+        "D": "$4$"
+      },
+      "correct_answer": "C",
+      "solution": "A general point (foot of perpendicular $M$) on the line is $(1+t, 3-2t, 2+2t)$. Then $\\overrightarrow{PM} = (t-3, -2t, 2t-3)$. Setting $\\overrightarrow{PM}\\cdot (1, -2, 2) = 0$ gives $(t-3) + 4t + 2(2t-3) = 0 \\implies 9t - 9 = 0 \\implies t = 1$. Thus $M = (2, 1, 4)$. Since $M$ is the midpoint of $PQ$, $Q = 2M - P = (4-4, 2-3, 8-5) = (0, -1, 3)$. The distance of $Q$ from $(3, 3, 3)$ is $\\sqrt{(0-3)^2 + (-1-3)^2 + (3-3)^2} = \\sqrt{9+16} = 5$.",
+      "confidence_pct": 65
+    },
+    {
+      "q_no": 18,
+      "type": "mcq",
+      "nta_unit": "Vector Algebra",
+      "chapter": "vector-algebra",
+      "topic": "vector-or-cross-product-of-two-vectors-and-its-applications",
+      "archetype": "Solving vector equation a x c = b, a . c = k and scalar projection",
+      "question_text": "Let $\\vec{a} = \\hat{i} + \\hat{j}$ and $\\vec{b} = \\hat{i} - \\hat{j} + 2\\hat{k}$. If $\\vec{c}$ is a vector such that $\\vec{a} \\times \\vec{c} = \\vec{b}$ and $\\vec{a} \\cdot \\vec{c} = 4$, then the length of the projection of $\\vec{c}$ on $\\vec{a} + \\vec{b}$ is:",
+      "options": {
+        "A": "$\\sqrt{2}$",
+        "B": "$\\dfrac{1}{\\sqrt{2}}$",
+        "C": "$2\\sqrt{2}$",
+        "D": "$2$"
+      },
+      "correct_answer": "A",
+      "solution": "Note that $\\vec{a}\\cdot\\vec{b} = 1 - 1 + 0 = 0$, so the equation $\\vec{a}\\times\\vec{c} = \\vec{b}$ is consistent. Taking the cross product with $\\vec{a}$ on the left gives $\\vec{a}\\times(\\vec{a}\\times\\vec{c}) = \\vec{a}\\times\\vec{b} \\implies (\\vec{a}\\cdot\\vec{c})\\vec{a} - |\\vec{a}|^2\\vec{c} = \\vec{a}\\times\\vec{b}$. Here $|\\vec{a}|^2 = 2$, $\\vec{a}\\cdot\\vec{c} = 4$, and $\\vec{a}\\times\\vec{b} = (2, -2, -2)$. Thus $4(1,1,0) - 2\\vec{c} = (2,-2,-2) \\implies 2\\vec{c} = (2,6,2) \\implies \\vec{c} = (1,3,1)$. Now $\\vec{a}+\\vec{b} = (2,0,2)$ has magnitude $2\\sqrt{2}$, so the length of the projection of $\\vec{c}$ on $\\vec{a}+\\vec{b}$ is $\\frac{|\\vec{c}\\cdot(\\vec{a}+\\vec{b})|}{|\\vec{a}+\\vec{b}|} = \\frac{|2+0+2|}{2\\sqrt{2}} = \\sqrt{2}$.",
+      "confidence_pct": 68
+    },
+    {
+      "q_no": 19,
+      "type": "mcq",
+      "nta_unit": "Statistics and Probability",
+      "chapter": "probability",
+      "topic": "conditional-probability-and-multiplication-theorem",
+      "archetype": "Bayes' theorem with die-weighted urn selection and sampling without replacement",
+      "question_text": "Three urns $U_1, U_2,$ and $U_3$ contain $(2\\text{ white}, 2\\text{ black})$, $(3\\text{ white}, 3\\text{ black})$, and $(4\\text{ white}, 2\\text{ black})$ balls, respectively. A fair six-sided die is rolled: if $1$ appears, $U_1$ is chosen; if $2$ or $3$ appears, $U_2$ is chosen; if $4, 5,$ or $6$ appears, $U_3$ is chosen. Two balls are drawn at random without replacement from the chosen urn and are found to be one white and one black. The probability that they were drawn from $U_2$ is:",
+      "options": {
+        "A": "$\\dfrac{1}{3}$",
+        "B": "$\\dfrac{9}{26}$",
+        "C": "$\\dfrac{6}{13}$",
+        "D": "$\\dfrac{5}{26}$"
+      },
+      "correct_answer": "B",
+      "solution": "Let $E$ be the event of drawing one white and one black ball. Prior probabilities: $P(U_1)=\\frac{1}{6}$, $P(U_2)=\\frac{2}{6}$, $P(U_3)=\\frac{3}{6}$. Conditional probabilities: $P(E|U_1)=\\frac{2\\times 2}{\\binom{4}{2}}=\\frac{4}{6}=\\frac{2}{3}$, $P(E|U_2)=\\frac{3\\times 3}{\\binom{6}{2}}=\\frac{9}{15}=\\frac{3}{5}$, and $P(E|U_3)=\\frac{4\\times 2}{\\binom{6}{2}}=\\frac{8}{15}$. Joint probabilities: $P(U_1\\cap E)=\\frac{1}{9}=\\frac{5}{45}$, $P(U_2\\cap E)=\\frac{1}{5}=\\frac{9}{45}$, $P(U_3\\cap E)=\\frac{4}{15}=\\frac{12}{45}$. By Bayes' theorem, $P(U_2|E) = \\frac{9/45}{(5+9+12)/45} = \\frac{9}{26}$.",
+      "confidence_pct": 64
+    },
+    {
+      "q_no": 20,
+      "type": "mcq",
+      "nta_unit": "Trigonometry",
+      "chapter": "inverse-trigonometric-functions",
+      "topic": "domain-and-range-of-inverse-trigonometric-functions",
+      "archetype": "Extrema of quadratic expression in arcsin x and arccos x over principal range",
+      "question_text": "Let $M$ and $m$ be the maximum and minimum values, respectively, of the function $f(x) = 2(\\sin^{-1} x)^2 + (\\cos^{-1} x)^2$ for $x \\in [-1, 1]$. Then $M + m$ is equal to:",
+      "options": {
+        "A": "$\\dfrac{2\\pi^2}{3}$",
+        "B": "$\\dfrac{3\\pi^2}{2}$",
+        "C": "$\\dfrac{4\\pi^2}{3}$",
+        "D": "$\\dfrac{5\\pi^2}{3}$"
+      },
+      "correct_answer": "D",
+      "solution": "Set $t = \\sin^{-1} x \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, so $\\cos^{-1} x = \\frac{\\pi}{2} - t$. Then $f(x) = 2t^2 + \\left(\\frac{\\pi}{2} - t\\right)^2 = 3t^2 - \\pi t + \\frac{\\pi^2}{4} = 3\\left(t - \\frac{\\pi}{6}\\right)^2 + \\frac{\\pi^2}{6}$. Since $t = \\frac{\\pi}{6}$ lies in $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, the minimum value is $m = \\frac{\\pi^2}{6}$ (at $x = \\frac{1}{2}$). The endpoint farthest from $\\frac{\\pi}{6}$ is $t = -\\frac{\\pi}{2}$ (at $x = -1$), giving the maximum value $M = 2\\left(-\\frac{\\pi}{2}\\right)^2 + \\pi^2 = \\frac{3\\pi^2}{2}$. Hence $M + m = \\frac{3\\pi^2}{2} + \\frac{\\pi^2}{6} = \\frac{5\\pi^2}{3}$.",
+      "confidence_pct": 38
+    },
+    {
+      "q_no": 21,
+      "type": "integer",
+      "nta_unit": "Permutations and Combinations",
+      "chapter": "permutations-and-combinations",
+      "topic": "conditional-permutations",
+      "archetype": "Counting 5-digit numbers exceeding a threshold and divisible by 5 without repetition",
+      "question_text": "The number of $5$-digit numbers greater than $40000$ that can be formed using the digits $0, 1, 2, 3, 4, 5, 6$ without repetition, such that the number is divisible by $5$, is ________.",
+      "options": null,
+      "correct_answer": "300",
+      "solution": "A number is divisible by $5$ iff its units digit is $0$ or $5$, and a $5$-digit number of distinct digits from $\\{0,\\dots,6\\}$ exceeds $40000$ iff its ten-thousands digit is in $\\{4, 5, 6\\}$. Case 1 (units digit $= 0$): ten-thousands digit has $3$ choices ($4, 5,$ or $6$), and the middle $3$ digits can be filled from the remaining $5$ digits in $5\\times 4\\times 3 = 60$ ways, giving $3\\times 60 = 180$. Case 2 (units digit $= 5$): ten-thousands digit has $2$ choices ($4$ or $6$), and the middle $3$ digits can be filled from the remaining $5$ digits in $60$ ways, giving $2\\times 60 = 120$. Total $= 180 + 120 = 300$.",
+      "confidence_pct": 60
+    },
+    {
+      "q_no": 22,
+      "type": "integer",
+      "nta_unit": "Binomial Theorem and Its Simple Applications",
+      "chapter": "binomial-theorem",
+      "topic": "problems-based-on-binomial-co-efficient-and-collection-of-binomial-co-efficient",
+      "archetype": "Weighted binomial sum sum r * C(n, r) * a^r",
+      "question_text": "If $\\displaystyle \\sum_{r=0}^{9} (r + 1)\\binom{9}{r} 3^r = k \\cdot 4^8$, then the value of $k$ is ________.",
+      "options": null,
+      "correct_answer": "31",
+      "solution": "Split the sum as $\\sum_{r=1}^{9} r\\binom{9}{r}3^r + \\sum_{r=0}^{9} \\binom{9}{r}3^r$. Using $r\\binom{9}{r} = 9\\binom{8}{r-1}$, the first sum equals $9\\cdot 3\\sum_{r=1}^{9}\\binom{8}{r-1}3^{r-1} = 27(1+3)^8 = 27\\cdot 4^8$. The second sum equals $(1+3)^9 = 4^9 = 4\\cdot 4^8$. Adding both gives $(27 + 4)\\cdot 4^8 = 31\\cdot 4^8$, so $k = 31$.",
+      "confidence_pct": 65
+    },
+    {
+      "q_no": 23,
+      "type": "integer",
+      "nta_unit": "Statistics and Probability",
+      "chapter": "statistics",
+      "topic": "calculation-of-standard-deviation,-variance-and-mean-deviation-of-grouped-and-ungrouped-data",
+      "archetype": "Corrected mean and variance after replacing two misrecorded observations",
+      "question_text": "The mean and variance of $10$ observations are $12$ and $15$, respectively. Later, it was found that two observations were wrongly recorded as $8$ and $16$ instead of their correct values $11$ and $23$, respectively. The correct variance of the $10$ observations is ________.",
+      "options": null,
+      "correct_answer": "23",
+      "solution": "Incorrect $\\sum x_i = 10\\times 12 = 120$ and incorrect $\\sum x_i^2 = 10(\\sigma^2 + \\bar{x}^2) = 10(15 + 144) = 1590$. Replacing $(8, 16)$ with $(11, 23)$: correct $\\sum x_i = 120 - (8+16) + (11+23) = 130$, so correct mean $\\bar{x}_{\\text{new}} = 13$. Correct $\\sum x_i^2 = 1590 - (8^2+16^2) + (11^2+23^2) = 1590 - 320 + 650 = 1920$. Thus the correct variance is $\\frac{1920}{10} - 13^2 = 192 - 169 = 23$.",
+      "confidence_pct": 62
+    },
+    {
+      "q_no": 24,
+      "type": "integer",
+      "nta_unit": "Sequence and Series",
+      "chapter": "sequences-and-series",
+      "topic": "summation-of-series",
+      "archetype": "AP parameter determination followed by rationalized telescoping sigma sum",
+      "question_text": "Let $a_1, a_2, a_3, \\ldots$ be an arithmetic progression of positive terms such that $a_1 = 4$ and $a_2 + a_5 = 23$. If $\\displaystyle \\sum_{k=1}^{n} \\frac{1}{\\sqrt{a_k} + \\sqrt{a_{k+1}}} = 4$, then the value of $n$ is ________.",
+      "options": null,
+      "correct_answer": "64",
+      "solution": "Let $d$ be the common difference. Then $a_2 + a_5 = (4+d) + (4+4d) = 8 + 5d = 23 \\implies d = 3$. Rationalizing each term gives $\\frac{1}{\\sqrt{a_k}+\\sqrt{a_{k+1}}} = \\frac{\\sqrt{a_{k+1}}-\\sqrt{a_k}}{a_{k+1}-a_k} = \\frac{\\sqrt{a_{k+1}}-\\sqrt{a_k}}{3}$. Summing from $k=1$ to $n$ telescopes to $\\frac{\\sqrt{a_{n+1}}-\\sqrt{a_1}}{3} = 4 \\implies \\sqrt{a_{n+1}} - 2 = 12 \\implies a_{n+1} = 196$. Since $a_{n+1} = 4 + 3n$, we obtain $3n = 192 \\implies n = 64$.",
+      "confidence_pct": 66
+    },
+    {
+      "q_no": 25,
+      "type": "integer",
+      "nta_unit": "Integral Calculus",
+      "chapter": "area-under-the-curves",
+      "topic": "area-bounded-between-the-curves",
+      "archetype": "Area bounded between two intersecting parabolas with half-plane constraint",
+      "question_text": "The area (in square units) of the region $\\left\\{(x, y) \\in \\mathbb{R}^2 : 2x^2 - 3x - 1 \\le y \\le 8 + 3x - x^2,\\; x \\ge 0\\right\\}$ is ________.",
+      "options": null,
+      "correct_answer": "27",
+      "solution": "Find where the upper parabola $y_2 = 8 + 3x - x^2$ meets the lower parabola $y_1 = 2x^2 - 3x - 1$: $y_2 - y_1 = 9 + 6x - 3x^2 = -3(x-3)(x+1) = 0 \\implies x = -1, 3$. For $x \\in [0, 3]$, $y_2 - y_1 \\ge 0$ (and for $x > 3$, $y_2 < y_1$, so the region ends at $x=3$). Integrating over $[0, 3]$ gives $\\text{Area} = \\int_0^3 (9 + 6x - 3x^2)\\,dx = \\left[9x + 3x^2 - x^3\\right]_0^3 = 27 + 27 - 27 = 27$.",
+      "confidence_pct": 72
+    }
+  ]
+}

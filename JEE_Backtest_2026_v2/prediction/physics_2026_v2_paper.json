@@ -1,0 +1,560 @@
+{
+  "subject": "physics",
+  "version": "v2.0_pendulum_aware_2020_2025",
+  "key_upgrades_from_2025_errors": [
+    "Applied damped equilibrium pendulum correction between 2024 and 2025 (rebounding Current Electricity 4.6%->6.8%, EMI & AC 3.8%->6.0%, Laws of Motion 1.9%->3.2%, and Atoms & Nuclei 4.8%->5.6%, while damping Optics 13.3%->9.4%, Electrostatics 10.7%->8.4%, and Thermodynamics 4.6%->3.8%).",
+    "Fixed Round 1 diversification misses in ranks 14-22: explicitly added vertical circular motion + work-energy (Q4), rotating-liquid tube pressure (Q7), standing waves in closed/open organ pipes (Q22, retained in syllabus), rough-incline friction (Q3), projectile KE loss (Q2), and KTG v_rms with dissociation (Q9), covering 18 of 20 official NTA units.",
+    "Locked in post-2024 core anchors without doubling weak slots: Optics 3 Qs (2 Ray + 1 Wave), Electrostatics/Capacitors 2 Qs (Gauss flux + partial dielectric NVQ), Current Electricity 2 Qs, Vernier/Screw Gauge Statement I/II (Q1), Bohr hydrogen spectrum (Q19), Photoelectric effect (Q18), and Logic Gates NAND network (Q20).",
+    "Aligned Section B compulsory NVQs (Q21-Q25) strictly to the highest historical NVQ-yield chapters (Rotational Motion 58.8%, Waves 57.3%, EMI 50.8%, Wave Optics 42.2%, Capacitors 36.5%) with exact integer answers double-checked in Python.",
+    "Calibrated confidence_pct honestly using Round 1 reliability buckets (66-72% only on proven structural anchors; 42-58% on pendulum/secondary slots; zero overconfident 80%+ bets) and included NTA multi-part formats (Statement I/II Q1, Match List-I/II Q14)."
+  ],
+  "unit_weight_forecast": [
+    {
+      "unit": "Optics",
+      "predicted_2026_pct": 9.4,
+      "predicted_q_per_shift": 2.35,
+      "rationale": "Strong #1 post-2024 anchor, pendulum-damped down from the extreme 2025 spike (13.3%, +7.0 pts vs 2024's 6.3%) toward the damped equilibrium (9.15%-10.15%); assigned 3 slots (2 Ray + 1 Wave) in the representative shift."
+    },
+    {
+      "unit": "Properties of Solids and Liquids",
+      "predicted_2026_pct": 8.8,
+      "predicted_q_per_shift": 2.2,
+      "rationale": "Ultra-consistent #2 pillar across 2024 (8.2%) and 2025 (9.1%), matching the 8.72% damped baseline; 2 slots covering surface tension/coalescing droplets and rotating-fluid pressure."
+    },
+    {
+      "unit": "Electrostatics",
+      "predicted_2026_pct": 8.4,
+      "predicted_q_per_shift": 2.1,
+      "rationale": "Major post-2024 anchor (includes Capacitors), damped ~2.3 pts from the 2025 surge (10.7%, +4.2 pts vs 2024's 6.5%) toward 8.23%-8.81%; 2 slots (Gauss's law flux + partial-dielectric capacitor NVQ)."
+    },
+    {
+      "unit": "Current Electricity",
+      "predicted_2026_pct": 6.8,
+      "predicted_q_per_shift": 1.7,
+      "rationale": "Prime pendulum bounce-back unit after dropping -3.7 pts from 8.3% (2024) to 4.6% (2025); restores 2 slots (galvanometer conversion + series bulbs/power)."
+    },
+    {
+      "unit": "Magnetic Effects of Current and Magnetism",
+      "predicted_2026_pct": 6.4,
+      "predicted_q_per_shift": 1.6,
+      "rationale": "Remarkably stable pillar (6.5% in 2024, 6.3% in 2025, 6.43% damped); 2 slots covering charged-particle motion in B-field and magnetic materials Match List."
+    },
+    {
+      "unit": "Electromagnetic Induction and Alternating Currents",
+      "predicted_2026_pct": 6.0,
+      "predicted_q_per_shift": 1.5,
+      "rationale": "Major pendulum rebound candidate after falling -3.7 pts from 7.5% (2024) to 3.8% (2025); 2 slots fixing Round 1's missed AC shift (LCR MCQ + rotating-rod motional EMF NVQ)."
+    },
+    {
+      "unit": "Rotational Motion",
+      "predicted_2026_pct": 5.8,
+      "predicted_q_per_shift": 1.45,
+      "rationale": "Mild damping from 2025's 6.5% (2024: 5.2%, damped: 5.91%) and highest NVQ yield (58.8% in 2020-2024); allocated Section B NVQ on moment of inertia of a disc with cavity."
+    },
+    {
+      "unit": "Kinematics",
+      "predicted_2026_pct": 5.6,
+      "predicted_q_per_shift": 1.4,
+      "rationale": "Rebounds partially from 2025's dip (4.6% vs 2024's 6.8%, damped 5.69%); shifts emphasis to motion-in-a-plane projectile KE loss after 2025 hit projectile motion in both shifts."
+    },
+    {
+      "unit": "Atoms and Nuclei",
+      "predicted_2026_pct": 5.6,
+      "predicted_q_per_shift": 1.4,
+      "rationale": "Mean-reverts upward from 2025's 4.8% (2024: 6.5%, damped 5.65%); prioritizes highest-frequency Bohr hydrogen spectrum anchor (binding energy/Q-value stands as the primary rotation alternate)."
+    },
+    {
+      "unit": "Physics and Measurement",
+      "predicted_2026_pct": 5.6,
+      "predicted_q_per_shift": 1.4,
+      "rationale": "Steady high-ROI unit (5.0% in 2024, 6.1% in 2025, damped 5.60%); targets the signature Statement I/II Vernier calipers and screw gauge zero-error archetype."
+    },
+    {
+      "unit": "Oscillations and Waves",
+      "predicted_2026_pct": 4.4,
+      "predicted_q_per_shift": 1.1,
+      "rationale": "Rock-steady unit (4.5% in 2024, 4.4% in 2025, damped 4.47%) with 57.3% NVQ rate in waves; explicitly restores standing waves / closed-and-open organ pipes (not deleted) as NVQ Q22."
+    },
+    {
+      "unit": "Dual Nature of Matter and Radiation",
+      "predicted_2026_pct": 4.2,
+      "predicted_q_per_shift": 1.05,
+      "rationale": "Nearly exact 1 Q/shift staple (4.2% in 2024, 4.0% in 2025, damped 4.12%); photoelectric effect stopping-potential two-wavelength relation."
+    },
+    {
+      "unit": "Work, Energy and Power",
+      "predicted_2026_pct": 3.8,
+      "predicted_q_per_shift": 0.95,
+      "rationale": "Consistently under-weighted in v1.0 (1.8% pred vs 4.0% actual 2025); restored to 1 full slot via vertical circular motion tension/energy (simultaneously covering circular-motion)."
+    },
+    {
+      "unit": "Thermodynamics",
+      "predicted_2026_pct": 3.8,
+      "predicted_q_per_shift": 0.95,
+      "rationale": "Damped down from 2025's +1.8 pt bump (4.6% vs 2024's 2.8%, damped 3.76%); 1 clean polytropic process First Law MCQ."
+    },
+    {
+      "unit": "Electronic Devices",
+      "predicted_2026_pct": 3.6,
+      "predicted_q_per_shift": 0.9,
+      "rationale": "Steady post-2024 slot (3.2% in 2024, 3.8% in 2025, damped 3.53%); NAND-based logic gate Boolean equivalence remains a top-hit anchor."
+    },
+    {
+      "unit": "Laws of Motion",
+      "predicted_2026_pct": 3.2,
+      "predicted_q_per_shift": 0.8,
+      "rationale": "Rebounds from extreme 2025 trough (1.9% vs 2024's 4.7%, damped 3.26%); corrects v1.0's double-shift miss with a classic rough-incline friction MCQ."
+    },
+    {
+      "unit": "Gravitation",
+      "predicted_2026_pct": 3.0,
+      "predicted_q_per_shift": 0.75,
+      "rationale": "Consistent ~0.75 Q/shift unit (3.2% in 2024, 2.7% in 2025, damped 2.96%); exact inverse-square altitude vs depth variation of g."
+    },
+    {
+      "unit": "Kinetic Theory of Gases",
+      "predicted_2026_pct": 2.6,
+      "predicted_q_per_shift": 0.65,
+      "rationale": "Stable 0.65 Q/shift unit (2.8% in 2024, 2.5% in 2025, damped 2.66%); directly fixes Round 1 Shift 1's missed v_rms/KTG slot via dissociation + Kelvin-scale trap."
+    },
+    {
+      "unit": "Electromagnetic Waves",
+      "predicted_2026_pct": 2.0,
+      "predicted_q_per_shift": 0.5,
+      "rationale": "Declining share (2.5% in 2024, 1.5% in 2025, damped 1.99%); ~1 Q every two shifts, omitted in this single-shift 25-Q draw to avoid displacing higher-Poisson chapters."
+    },
+    {
+      "unit": "Experimental Skills",
+      "predicted_2026_pct": 1.0,
+      "predicted_q_per_shift": 0.25,
+      "rationale": "Low standalone frequency (1.8% in 2024, 0.6% in 2025, damped 1.18%); practical reading errors are already represented via Vernier/Screw Gauge in Q1."
+    }
+  ],
+  "questions_25": [
+    {
+      "q_no": 1,
+      "type": "mcq",
+      "nta_unit": "Physics and Measurement",
+      "chapter": "units-and-measurements",
+      "topic": "vernier-calipers-and-screw-gauge",
+      "archetype": "statement-i-ii-zero-error-reading",
+      "question_text": "Given below are two statements:\n**Statement I:** A Vernier calipers has $1\\text{ MSD} = 1\\text{ mm}$ and $20$ Vernier scale divisions coinciding with $19$ main scale divisions. It has a positive zero error of $+0.15\\text{ mm}$. While measuring the diameter of a cylinder, the zero of the Vernier scale lies just beyond the $2.4\\text{ cm}$ mark and the $8^{\\text{th}}$ Vernier division coincides with a main scale division. The corrected diameter of the cylinder is $2.425\\text{ cm}$.\n**Statement II:** A screw gauge has a pitch of $0.5\\text{ mm}$ and $50$ divisions on its circular scale, with a negative zero error of $3$ circular scale divisions. If the observed reading for the thickness of a metal sheet is $2.18\\text{ mm}$, the true thickness of the sheet is $2.15\\text{ mm}$.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "options": {
+        "A": "Both Statement I and Statement II are true.",
+        "B": "Both Statement I and Statement II are false.",
+        "C": "Statement I is true but Statement II is false.",
+        "D": "Statement I is false but Statement II is true."
+      },
+      "correct_answer": "C",
+      "solution": "For the Vernier calipers: $\\text{LC} = 1\\text{ MSD} - \\frac{19}{20}\\text{ MSD} = 0.05\\text{ mm} = 0.005\\text{ cm}$. Observed reading $= 2.4 + 8(0.005) = 2.440\\text{ cm}$. Subtracting positive zero error ($+0.015\\text{ cm}$): $2.440 - 0.015 = 2.425\\text{ cm}$, so Statement I is true. For the screw gauge: $\\text{LC} = \\frac{0.5}{50} = 0.01\\text{ mm}$, so negative zero error $= -3(0.01) = -0.03\\text{ mm}$. True reading $= \\text{Observed} - (\\text{Zero error}) = 2.18 - (-0.03) = 2.21\\text{ mm} \\neq 2.15\\text{ mm}$, so Statement II is false.",
+      "confidence_pct": 68
+    },
+    {
+      "q_no": 2,
+      "type": "mcq",
+      "nta_unit": "Kinematics",
+      "chapter": "motion-in-a-plane",
+      "topic": "projectile-motion",
+      "archetype": "projectile-kinetic-energy-loss-at-angle",
+      "question_text": "A particle is projected from horizontal ground with initial kinetic energy $K_0$ at an angle of $60^\\circ$ with the horizontal. Neglecting air resistance, the loss in kinetic energy of the projectile when its velocity vector makes an angle of $30^\\circ$ with the horizontal is:",
+      "options": {
+        "A": "$\\dfrac{2K_0}{3}$",
+        "B": "$\\dfrac{K_0}{3}$",
+        "C": "$\\dfrac{3K_0}{4}$",
+        "D": "$\\dfrac{K_0}{4}$"
+      },
+      "correct_answer": "A",
+      "solution": "The horizontal component of velocity remains conserved: $v\\cos 30^\\circ = u\\cos 60^\\circ \\Rightarrow v\\frac{\\sqrt{3}}{2} = \\frac{u}{2} \\Rightarrow v = \\frac{u}{\\sqrt{3}}$. Thus kinetic energy at that instant is $K = \\frac{1}{2}mv^2 = \\frac{K_0}{3}$. Loss in kinetic energy $= K_0 - K = K_0 - \\frac{K_0}{3} = \\frac{2K_0}{3}$.",
+      "confidence_pct": 54
+    },
+    {
+      "q_no": 3,
+      "type": "mcq",
+      "nta_unit": "Laws of Motion",
+      "chapter": "laws-of-motion",
+      "topic": "friction-force",
+      "archetype": "rough-incline-limiting-forces-difference",
+      "question_text": "A block of mass $5\\text{ kg}$ rests on a rough inclined plane making an angle of $37^\\circ$ with the horizontal. The coefficients of static and kinetic friction between the block and the plane are $\\mu_s = 0.6$ and $\\mu_k = 0.4$, respectively. Let $F_1$ be the minimum force applied parallel to and up the plane needed to prevent the block from sliding down, and let $F_2$ be the minimum force applied parallel to and up the plane needed to just start moving it upward. Taking $g = 10\\text{ m s}^{-2}$, $\\sin 37^\\circ = \\frac{3}{5}$, and $\\cos 37^\\circ = \\frac{4}{5}$, the value of $F_2 - F_1$ is:",
+      "options": {
+        "A": "$24\\text{ N}$",
+        "B": "$32\\text{ N}$",
+        "C": "$60\\text{ N}$",
+        "D": "$48\\text{ N}$"
+      },
+      "correct_answer": "D",
+      "solution": "$mg\\sin 37^\\circ = 5(10)(0.6) = 30\\text{ N}$ and $N = mg\\cos 37^\\circ = 5(10)(0.8) = 40\\text{ N}$. Limiting static friction is $f_{s,\\max} = \\mu_s N = 0.6(40) = 24\\text{ N}$ (since $30 > 24$, the block tends to slide down on its own). Thus $F_1 = 30 - 24 = 6\\text{ N}$ and $F_2 = 30 + 24 = 54\\text{ N}$. Hence $F_2 - F_1 = 54 - 6 = 48\\text{ N}$ (using $\\mu_s$, not $\\mu_k$).",
+      "confidence_pct": 44
+    },
+    {
+      "q_no": 4,
+      "type": "mcq",
+      "nta_unit": "Work, Energy and Power",
+      "chapter": "work-power-and-energy",
+      "topic": "vertical-circular-motion",
+      "archetype": "vertical-circle-string-tension-ratio",
+      "question_text": "A small bob of mass $0.5\\text{ kg}$ is tied to one end of a light inextensible string of length $L = 1.0\\text{ m}$ and whirled in a vertical circle about the fixed other end. At the lowest point, the bob is imparted a horizontal speed $v_0 = \\sqrt{7gL}$. Taking $g = 10\\text{ m s}^{-2}$, the ratio of the tension in the string when the string is horizontal to the tension in the string when the bob is at the highest point is:",
+      "options": {
+        "A": "$5 : 3$",
+        "B": "$5 : 2$",
+        "C": "$3 : 1$",
+        "D": "$4 : 1$"
+      },
+      "correct_answer": "B",
+      "solution": "By conservation of mechanical energy: at the horizontal position ($h = L$), $v_H^2 = v_0^2 - 2gL = 5gL$, so tension $T_H = \\frac{mv_H^2}{L} = 5mg$ (weight is perpendicular to the string). At the highest point ($h = 2L$), $v_T^2 = v_0^2 - 4gL = 3gL \\ge gL$ (string stays taut), so $T_T = \\frac{mv_T^2}{L} - mg = 3mg - mg = 2mg$. Therefore, $\\frac{T_H}{T_T} = \\frac{5mg}{2mg} = 5 : 2$.",
+      "confidence_pct": 52
+    },
+    {
+      "q_no": 5,
+      "type": "mcq",
+      "nta_unit": "Gravitation",
+      "chapter": "gravitation",
+      "topic": "acceleration-due-to-gravity-and-its-variation",
+      "archetype": "altitude-vs-depth-exact-ratio",
+      "question_text": "A spherical planet of uniform density has radius $R$ and surface gravitational acceleration $g_0$. The gravitational acceleration equals $\\frac{g_0}{4}$ both at an altitude $h$ above the surface and at a depth $d$ below the surface. Using the exact variation of $g$ (without any small-altitude approximation), the ratio $\\frac{h}{d}$ is:",
+      "options": {
+        "A": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{3}{4}$",
+        "C": "$\\dfrac{4}{3}$",
+        "D": "$\\dfrac{8}{3}$"
+      },
+      "correct_answer": "C",
+      "solution": "At altitude $h$: $g(h) = \\frac{g_0}{(1 + h/R)^2} = \\frac{g_0}{4} \\Rightarrow 1 + \\frac{h}{R} = 2 \\Rightarrow h = R$. At depth $d$ (uniform density): $g(d) = g_0\\left(1 - \\frac{d}{R}\\right) = \\frac{g_0}{4} \\Rightarrow \\frac{d}{R} = \\frac{3}{4} \\Rightarrow d = \\frac{3R}{4}$. Hence $\\frac{h}{d} = \\frac{R}{3R/4} = \\frac{4}{3}$.",
+      "confidence_pct": 52
+    },
+    {
+      "q_no": 6,
+      "type": "mcq",
+      "nta_unit": "Properties of Solids and Liquids",
+      "chapter": "properties-of-matter",
+      "topic": "surface-tension-excess-pressure-and-capillarity",
+      "archetype": "coalescing-droplets-temperature-rise",
+      "question_text": "Eight identical spherical water droplets, each of radius $r = 0.5\\text{ mm}$, coalesce isothermally to form a single large spherical drop. Assuming that all the released surface energy is converted into heat that raises the temperature of the resulting drop, and taking surface tension $T = 0.07\\text{ N m}^{-1}$, density $\\rho = 1000\\text{ kg m}^{-3}$, and specific heat capacity $s = 4200\\text{ J kg}^{-1}\\text{ K}^{-1}$, the rise in temperature of the water is:",
+      "options": {
+        "A": "$1.67 \\times 10^{-5}\\text{ K}$",
+        "B": "$2.5 \\times 10^{-5}\\text{ K}$",
+        "C": "$1.0 \\times 10^{-4}\\text{ K}$",
+        "D": "$5.0 \\times 10^{-5}\\text{ K}$"
+      },
+      "correct_answer": "D",
+      "solution": "Volume conservation gives $8 \\cdot \\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi R^3 \\Rightarrow R = 2r$. Change in surface area: $\\Delta A = 8(4\\pi r^2) - 4\\pi(2r)^2 = 16\\pi r^2$. Energy released: $Q = T\\Delta A = 16\\pi r^2 T$. Total mass: $m = 8\\rho\\left(\\frac{4}{3}\\pi r^3\\right) = \\frac{32}{3}\\pi\\rho r^3$. Thus $\\Delta\\theta = \\frac{Q}{ms} = \\frac{3T}{2\\rho s r} = \\frac{3(0.07)}{2(1000)(4200)(5 \\times 10^{-4})} = \\frac{0.21}{4200} = 5.0 \\times 10^{-5}\\text{ K}$.",
+      "confidence_pct": 62
+    },
+    {
+      "q_no": 7,
+      "type": "mcq",
+      "nta_unit": "Properties of Solids and Liquids",
+      "chapter": "properties-of-matter",
+      "topic": "fluid-pressure-and-rotating-liquid",
+      "archetype": "rotating-horizontal-tube-gauge-pressure",
+      "question_text": "A narrow horizontal tube holds a liquid column of density $\\rho = 1000\\text{ kg m}^{-3}$ extending radially from a distance $r_1 = 0.2\\text{ m}$ (end open to the atmosphere) to $r_2 = 0.6\\text{ m}$ (closed end) measured from a vertical axis of rotation. If the tube is rotated in the horizontal plane about this axis at a constant angular speed $\\omega = 10\\text{ rad s}^{-1}$, the gauge pressure (excess over atmospheric pressure) at the closed end of the tube is:",
+      "options": {
+        "A": "$16\\text{ kPa}$",
+        "B": "$8\\text{ kPa}$",
+        "C": "$18\\text{ kPa}$",
+        "D": "$32\\text{ kPa}$"
+      },
+      "correct_answer": "A",
+      "solution": "For a fluid element of thickness $dr$ at radial distance $r$ providing centripetal acceleration $\\omega^2 r$, $dP = \\rho\\omega^2 r\\,dr$. Integrating from the open end ($r_1$, where $P = P_{\\text{atm}}$) to the closed end ($r_2$): $P(r_2) - P_{\\text{atm}} = \\frac{1}{2}\\rho\\omega^2(r_2^2 - r_1^2) = \\frac{1}{2}(1000)(10^2)(0.6^2 - 0.2^2) = 50000(0.32) = 16000\\text{ Pa} = 16\\text{ kPa}$.",
+      "confidence_pct": 42
+    },
+    {
+      "q_no": 8,
+      "type": "mcq",
+      "nta_unit": "Thermodynamics",
+      "chapter": "heat-and-thermodynamics",
+      "topic": "thermodynamics-process",
+      "archetype": "polytropic-heat-supplied-first-law",
+      "question_text": "Two moles of a monoatomic ideal gas undergo a quasi-static thermodynamic process described by $PT^2 = \\text{constant}$. If the absolute temperature of the gas increases from $T_0$ to $2T_0$, the total heat supplied to the gas during this process is:",
+      "options": {
+        "A": "$3RT_0$",
+        "B": "$\\dfrac{9}{2}RT_0$",
+        "C": "$5RT_0$",
+        "D": "$9RT_0$"
+      },
+      "correct_answer": "D",
+      "solution": "Using $P = \\frac{nRT}{V}$ in $PT^2 = \\text{const}$ gives $V \\propto T^3$, so $dV = 3\\frac{V}{T}dT$ (equivalently $PV^{2/3} = \\text{const}$, $x = \\frac{2}{3}$). Work done by the gas: $dW = P\\,dV = 3nR\\,dT$. For a monoatomic gas, $C_V = \\frac{3}{2}R$, so $dU = \\frac{3}{2}nR\\,dT$. By the first law, $dQ = dU + dW = \\frac{9}{2}nR\\,dT$. For $n = 2$ and $\\Delta T = T_0$: $Q = 2\\left(\\frac{9}{2}RT_0\\right) = 9RT_0$.",
+      "confidence_pct": 58
+    },
+    {
+      "q_no": 9,
+      "type": "mcq",
+      "nta_unit": "Kinetic Theory of Gases",
+      "chapter": "heat-and-thermodynamics",
+      "topic": "kinetic-theory-of-gases-and-gas-laws",
+      "archetype": "rms-speed-dissociation-celsius-to-kelvin",
+      "question_text": "The root-mean-square speed of nitrogen gas ($\\text{N}_2$, molar mass $28\\text{ g mol}^{-1}$) molecules at $27^\\circ\\text{C}$ is $v$. If the gas is heated to $327^\\circ\\text{C}$ and all $\\text{N}_2$ molecules dissociate completely into free nitrogen atoms ($\\text{N}$, molar mass $14\\text{ g mol}^{-1}$), the root-mean-square speed of the nitrogen atoms is:",
+      "options": {
+        "A": "$\\sqrt{2}\\,v$",
+        "B": "$2v$",
+        "C": "$2\\sqrt{2}\\,v$",
+        "D": "$4v$"
+      },
+      "correct_answer": "B",
+      "solution": "Convert temperatures to Kelvin: $T_1 = 27 + 273 = 300\\text{ K}$ and $T_2 = 327 + 273 = 600\\text{ K} = 2T_1$. After complete dissociation, molar mass halves: $M_2 = \\frac{M_1}{2} = 14\\text{ g mol}^{-1}$. Since $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$, we get $\\frac{v'}{v} = \\sqrt{\\frac{T_2/M_2}{T_1/M_1}} = \\sqrt{\\frac{2}{1/2}} = \\sqrt{4} = 2$, so $v' = 2v$.",
+      "confidence_pct": 54
+    },
+    {
+      "q_no": 10,
+      "type": "mcq",
+      "nta_unit": "Electrostatics",
+      "chapter": "electrostatics",
+      "topic": "electric-flux-and-gauss-law",
+      "archetype": "cube-corner-opposite-charges-face-flux",
+      "question_text": "A point charge $+Q$ is placed at one corner $A$ of a cube of side $a$, and another point charge $-Q$ is placed at the diagonally opposite corner $B$ (so that $AB$ is a body diagonal of the cube). Taking the outward normal from the cube as positive, the net electric flux passing through one of the three faces of the cube that contain corner $A$ is:",
+      "options": {
+        "A": "$-\\dfrac{Q}{24\\varepsilon_0}$",
+        "B": "$0$",
+        "C": "$-\\dfrac{Q}{12\\varepsilon_0}$",
+        "D": "$-\\dfrac{Q}{8\\varepsilon_0}$"
+      },
+      "correct_answer": "A",
+      "solution": "For any face containing corner $A$, the electric field due to $+Q$ at $A$ lies entirely in the plane of that face, so its flux through the face is $0$. By symmetry of $8$ identical cubes enclosing corner $B$, the total flux due to $-Q$ entering the given cube is $-\\frac{Q}{8\\varepsilon_0}$. The three faces containing $B$ receive zero flux from $-Q$, while the remaining three opposite faces (which are the faces containing $A$) are mutually symmetric and share this flux equally: $\\Phi = \\frac{1}{3}\\left(-\\frac{Q}{8\\varepsilon_0}\\right) = -\\frac{Q}{24\\varepsilon_0}$.",
+      "confidence_pct": 66
+    },
+    {
+      "q_no": 11,
+      "type": "mcq",
+      "nta_unit": "Current Electricity",
+      "chapter": "current-electricity",
+      "topic": "galvanometer-voltmeter-and-ammeter",
+      "archetype": "ammeter-voltmeter-effective-resistance-ratio",
+      "question_text": "A moving-coil galvanometer of resistance $G = 99\\,\\Omega$ gives full-scale deflection for a current $I_g = 10\\text{ mA}$. It is converted into an ammeter of range $0\\text{--}1.0\\text{ A}$ (effective resistance $R_A$) by connecting a shunt resistance $S$ in parallel, and separately into a voltmeter of range $0\\text{--}9.9\\text{ V}$ (effective resistance $R_V$) by connecting a resistance $R$ in series. The ratio $\\frac{R_V}{R_A}$ is:",
+      "options": {
+        "A": "$891$",
+        "B": "$900$",
+        "C": "$990$",
+        "D": "$1000$"
+      },
+      "correct_answer": "D",
+      "solution": "Shunt resistance: $S = \\frac{I_g G}{I - I_g} = \\frac{0.01 \\times 99}{1.0 - 0.01} = 1.0\\,\\Omega$. Effective resistance of the ammeter: $R_A = \\frac{GS}{G+S} = \\frac{99 \\times 1}{100} = 0.99\\,\\Omega$. Series resistance for the voltmeter: $R = \\frac{V}{I_g} - G = \\frac{9.9}{0.01} - 99 = 891\\,\\Omega$, so its effective resistance is $R_V = R + G = 990\\,\\Omega$. Therefore, $\\frac{R_V}{R_A} = \\frac{990}{0.99} = 1000$.",
+      "confidence_pct": 64
+    },
+    {
+      "q_no": 12,
+      "type": "mcq",
+      "nta_unit": "Current Electricity",
+      "chapter": "current-electricity",
+      "topic": "electric-power-and-heating-effect-of-current",
+      "archetype": "rated-bulbs-series-power-ratio-and-total",
+      "question_text": "Two electric bulbs rated $(40\\text{ W},\\, 220\\text{ V})$ and $(60\\text{ W},\\, 220\\text{ V})$ are connected in series across a $220\\text{ V}$ DC supply. Assuming each filament maintains its constant rated resistance, the ratio of power consumed by the $40\\text{ W}$ bulb to that consumed by the $60\\text{ W}$ bulb, and the total power consumed by the series combination, are respectively:",
+      "options": {
+        "A": "$2 : 3,\\; 24\\text{ W}$",
+        "B": "$3 : 2,\\; 100\\text{ W}$",
+        "C": "$3 : 2,\\; 24\\text{ W}$",
+        "D": "$2 : 3,\\; 100\\text{ W}$"
+      },
+      "correct_answer": "C",
+      "solution": "Rated resistances are $R_1 = \\frac{V^2}{40}$ and $R_2 = \\frac{V^2}{60}$ ($V = 220\\text{ V}$), so $\\frac{R_1}{R_2} = \\frac{60}{40} = \\frac{3}{2}$. In series the current $I$ is identical in both bulbs, hence $P = I^2 R \\Rightarrow \\frac{P_1}{P_2} = \\frac{R_1}{R_2} = 3 : 2$. Total power across the rated voltage $V$ is $P_{\\text{total}} = \\frac{P_{1,\\text{rated}} P_{2,\\text{rated}}}{P_{1,\\text{rated}} + P_{2,\\text{rated}}} = \\frac{40 \\times 60}{40 + 60} = 24\\text{ W}$.",
+      "confidence_pct": 58
+    },
+    {
+      "q_no": 13,
+      "type": "mcq",
+      "nta_unit": "Magnetic Effects of Current and Magnetism",
+      "chapter": "magnetics",
+      "topic": "motion-of-charged-particle-inside-magnetic-field",
+      "archetype": "cyclotron-radius-ratio-same-accelerating-voltage",
+      "question_text": "A proton ($p$, mass $m$, charge $+e$), a deuteron ($d$, mass $2m$, charge $+e$), and an $\\alpha$-particle (mass $4m$, charge $+2e$) start from rest and are accelerated through the same potential difference $V$. They then enter a uniform magnetic field $\\vec{B}$ directed perpendicular to their velocities. The ratio of the radii of their circular trajectories $r_p : r_d : r_\\alpha$ is:",
+      "options": {
+        "A": "$1 : \\sqrt{2} : 1$",
+        "B": "$1 : \\sqrt{2} : \\sqrt{2}$",
+        "C": "$1 : 2 : 2$",
+        "D": "$2 : 2 : 1$"
+      },
+      "correct_answer": "B",
+      "solution": "After acceleration through potential difference $V$, kinetic energy is $K = qV$, so momentum $p = \\sqrt{2mqV}$. The radius of the circular path is $r = \\frac{p}{qB} = \\frac{1}{B}\\sqrt{\\frac{2mV}{q}} \\propto \\sqrt{\\frac{m}{q}}$. Evaluating $\\sqrt{m/q}$ (in units of $\\sqrt{m/e}$): proton $= \\sqrt{1/1} = 1$, deuteron $= \\sqrt{2/1} = \\sqrt{2}$, $\\alpha$-particle $= \\sqrt{4/2} = \\sqrt{2}$. Hence $r_p : r_d : r_\\alpha = 1 : \\sqrt{2} : \\sqrt{2}$.",
+      "confidence_pct": 64
+    },
+    {
+      "q_no": 14,
+      "type": "mcq",
+      "nta_unit": "Magnetic Effects of Current and Magnetism",
+      "chapter": "magnetic-properties-of-matter",
+      "topic": "magnetic-properties-of-matter",
+      "archetype": "match-list-dia-para-ferro-superconductor",
+      "question_text": "Match **List-I** with **List-II**:\n**List-I**\n(A) Diamagnetic substance\n(B) Paramagnetic substance\n(C) Ferromagnetic substance (below Curie temperature $T_C$)\n(D) Superconductor (perfect diamagnet)\n\n**List-II**\n(I) Susceptibility obeys Curie's law: $\\chi = \\frac{C}{T}$ (small and positive)\n(II) Relative permeability $\\mu_r = 0$ and susceptibility $\\chi = -1$ (Meissner effect)\n(III) Susceptibility is small and negative ($-1 \\le \\chi < 0$) and independent of temperature\n(IV) Relative permeability is very large ($\\mu_r \\gg 1$) and exhibits hysteresis\n\nChoose the correct answer from the options given below:",
+      "options": {
+        "A": "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+        "B": "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+        "C": "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+        "D": "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+      },
+      "correct_answer": "B",
+      "solution": "Diamagnetic materials have small negative, temperature-independent susceptibility ($-1 \\le \\chi < 0$), matching (A)-(III). Paramagnetic materials obey Curie's law $\\chi = C/T$, matching (B)-(I). Ferromagnetic materials below $T_C$ possess $\\mu_r \\gg 1$ and show hysteresis, matching (C)-(IV). Superconductors expel magnetic flux completely ($B = 0$), giving $\\mu_r = 0$ and $\\chi = -1$, matching (D)-(II).",
+      "confidence_pct": 46
+    },
+    {
+      "q_no": 15,
+      "type": "mcq",
+      "nta_unit": "Electromagnetic Induction and Alternating Currents",
+      "chapter": "alternating-current",
+      "topic": "ac-circuits-and-power-in-ac-circuits",
+      "archetype": "series-lcr-rms-current-and-average-power",
+      "question_text": "A series $LCR$ circuit contains a resistor $R = 30\\,\\Omega$, an inductive reactance $X_L = 90\\,\\Omega$, and a capacitive reactance $X_C = 50\\,\\Omega$, connected across an AC voltage source $V(t) = 200\\sqrt{2}\\sin(100\\pi t)\\text{ V}$. The RMS current in the circuit and the average power dissipated over one complete cycle are respectively:",
+      "options": {
+        "A": "$4\\text{ A},\\; 480\\text{ W}$",
+        "B": "$4\\text{ A},\\; 800\\text{ W}$",
+        "C": "$4\\sqrt{2}\\text{ A},\\; 960\\text{ W}$",
+        "D": "$4\\text{ A},\\; 960\\text{ W}$"
+      },
+      "correct_answer": "A",
+      "solution": "RMS voltage: $V_{\\text{rms}} = \\frac{V_0}{\\sqrt{2}} = 200\\text{ V}$. Impedance: $Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{30^2 + (90 - 50)^2} = \\sqrt{900 + 1600} = 50\\,\\Omega$. RMS current: $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{Z} = \\frac{200}{50} = 4\\text{ A}$. Average power: $P_{\\text{avg}} = I_{\\text{rms}}^2 R = 4^2 \\times 30 = 480\\text{ W}$ (equivalently $V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi = 200 \\times 4 \\times \\frac{30}{50} = 480\\text{ W}$).",
+      "confidence_pct": 66
+    },
+    {
+      "q_no": 16,
+      "type": "mcq",
+      "nta_unit": "Optics",
+      "chapter": "geometrical-optics",
+      "topic": "lenses",
+      "archetype": "silvered-equiconvex-lens-effective-mirror",
+      "question_text": "A thin equiconvex lens made of glass of refractive index $\\mu_g = \\frac{3}{2}$ has a focal length of $20\\text{ cm}$ in air. If one of its curved faces is silvered, the resulting optical system behaves as a:",
+      "options": {
+        "A": "convex mirror of focal length $5\\text{ cm}$",
+        "B": "concave mirror of focal length $\\dfrac{20}{3}\\text{ cm}$",
+        "C": "concave mirror of focal length $10\\text{ cm}$",
+        "D": "concave mirror of focal length $5\\text{ cm}$"
+      },
+      "correct_answer": "D",
+      "solution": "For an equiconvex lens, $\\frac{1}{f_L} = (\\mu_g - 1)\\left(\\frac{2}{R}\\right) \\Rightarrow \\frac{1}{20} = (0.5)\\frac{2}{R} \\Rightarrow R = 20\\text{ cm}$. The silvered concave face acts as a concave mirror of focal length $f_m = -\\frac{R}{2} = -10\\text{ cm}$. Light traverses the lens twice and reflects once: $\\frac{1}{F_{\\text{eq}}} = \\frac{1}{f_m} - \\frac{2}{f_L} = -\\frac{1}{10} - \\frac{2}{20} = -\\frac{1}{5}\\text{ cm}^{-1}$, giving $F_{\\text{eq}} = -5\\text{ cm}$ — a concave mirror of focal length $5\\text{ cm}$.",
+      "confidence_pct": 68
+    },
+    {
+      "q_no": 17,
+      "type": "mcq",
+      "nta_unit": "Optics",
+      "chapter": "geometrical-optics",
+      "topic": "refraction-tir-and-prism",
+      "archetype": "prism-min-deviation-and-no-emergence-condition",
+      "question_text": "A light ray passes at the angle of minimum deviation through an equilateral glass prism ($A = 60^\\circ$) of refractive index $\\mu = \\sqrt{2}$, entering the first face at an angle of incidence $i$. For a different prism of the same refracting angle $A = 60^\\circ$, let $\\mu_{\\min}$ be the minimum refractive index required so that no ray emerges from the second face for any angle of incidence. The pair $(i,\\, \\mu_{\\min})$ is:",
+      "options": {
+        "A": "$(45^\\circ,\\; \\sqrt{2})$",
+        "B": "$(30^\\circ,\\; 2)$",
+        "C": "$(45^\\circ,\\; 2)$",
+        "D": "$\\left(45^\\circ,\\; \\dfrac{2}{\\sqrt{3}}\\right)$"
+      },
+      "correct_answer": "C",
+      "solution": "At minimum deviation, $r_1 = r_2 = \\frac{A}{2} = 30^\\circ$. By Snell's law, $\\sin i = \\mu\\sin r_1 = \\sqrt{2}\\sin 30^\\circ = \\frac{1}{\\sqrt{2}} \\Rightarrow i = 45^\\circ$. For no emergence at any angle of incidence, $A \\ge 2\\theta_c$, so the limiting critical angle is $\\theta_c = \\frac{A}{2} = 30^\\circ$, giving $\\mu_{\\min} = \\frac{1}{\\sin 30^\\circ} = 2$.",
+      "confidence_pct": 58
+    },
+    {
+      "q_no": 18,
+      "type": "mcq",
+      "nta_unit": "Dual Nature of Matter and Radiation",
+      "chapter": "dual-nature-of-radiation",
+      "topic": "photoelectric-effect",
+      "archetype": "two-wavelength-stopping-potential-threshold",
+      "question_text": "When monochromatic light of wavelength $\\lambda$ is incident on a photosensitive metal surface, the stopping potential is $V_0$. When the same surface is illuminated with light of wavelength $2\\lambda$, the stopping potential becomes $\\frac{V_0}{3}$. The threshold wavelength $\\lambda_0$ of the metal surface is:",
+      "options": {
+        "A": "$4\\lambda$",
+        "B": "$3\\lambda$",
+        "C": "$\\dfrac{5\\lambda}{2}$",
+        "D": "$5\\lambda$"
+      },
+      "correct_answer": "A",
+      "solution": "From Einstein's photoelectric equation: $eV_0 = hc\\left(\\frac{1}{\\lambda} - \\frac{1}{\\lambda_0}\\right)$ and $\\frac{eV_0}{3} = hc\\left(\\frac{1}{2\\lambda} - \\frac{1}{\\lambda_0}\\right)$. Equating $eV_0$: $\\frac{1}{\\lambda} - \\frac{1}{\\lambda_0} = \\frac{3}{2\\lambda} - \\frac{3}{\\lambda_0} \\Rightarrow \\frac{2}{\\lambda_0} = \\frac{1}{2\\lambda} \\Rightarrow \\lambda_0 = 4\\lambda$.",
+      "confidence_pct": 68
+    },
+    {
+      "q_no": 19,
+      "type": "mcq",
+      "nta_unit": "Atoms and Nuclei",
+      "chapter": "atoms-and-nuclei",
+      "topic": "bohrs-model-and-hydrogen-spectrum",
+      "archetype": "lyman-balmer-extreme-wavelength-ratio",
+      "question_text": "In the emission spectrum of the hydrogen atom, let $\\lambda_L$ denote the longest wavelength in the Lyman series and let $\\lambda_B$ denote the shortest wavelength in the Balmer series. The ratio $\\frac{\\lambda_L}{\\lambda_B}$ is:",
+      "options": {
+        "A": "$\\dfrac{5}{27}$",
+        "B": "$\\dfrac{1}{4}$",
+        "C": "$\\dfrac{1}{3}$",
+        "D": "$3$"
+      },
+      "correct_answer": "C",
+      "solution": "The longest wavelength in the Lyman series corresponds to $n = 2 \\to n = 1$: $\\frac{1}{\\lambda_L} = R\\left(\\frac{1}{1^2} - \\frac{1}{2^2}\\right) = \\frac{3R}{4}$. The shortest wavelength (series limit) in the Balmer series corresponds to $n = \\infty \\to n = 2$: $\\frac{1}{\\lambda_B} = R\\left(\\frac{1}{2^2} - 0\\right) = \\frac{R}{4}$. Therefore, $\\frac{\\lambda_L}{\\lambda_B} = \\frac{R/4}{3R/4} = \\frac{1}{3}$.",
+      "confidence_pct": 72
+    },
+    {
+      "q_no": 20,
+      "type": "mcq",
+      "nta_unit": "Electronic Devices",
+      "chapter": "electronic-devices",
+      "topic": "logic-gates-and-boolean-algebra",
+      "archetype": "nand-network-equivalent-gate-truth-table",
+      "question_text": "A two-input logic circuit with binary inputs $A$ and $B$ and output $Y$ is constructed using two NOT gates and three two-input NAND gates as follows: $A$ feeds a NOT gate producing $X_1 = \\overline{A}$, and $B$ feeds a NOT gate producing $X_2 = \\overline{B}$. Signals $X_1$ and $B$ enter the first NAND gate to yield $Z_1$; signals $A$ and $X_2$ enter the second NAND gate to yield $Z_2$; finally, $Z_1$ and $Z_2$ enter the third NAND gate to yield $Y$. This entire circuit is logically equivalent to a two-input:",
+      "options": {
+        "A": "OR gate",
+        "B": "XOR gate",
+        "C": "NOR gate",
+        "D": "XNOR gate"
+      },
+      "correct_answer": "B",
+      "solution": "$Z_1 = \\overline{\\overline{A}\\cdot B}$ and $Z_2 = \\overline{A\\cdot\\overline{B}}$. By De Morgan's law, $Y = \\overline{Z_1\\cdot Z_2} = \\overline{Z_1} + \\overline{Z_2} = \\overline{A}\\cdot B + A\\cdot\\overline{B} = A \\oplus B$. Truth table check for $(A,B) = (0,0), (0,1), (1,0), (1,1)$ yields $Y = 0, 1, 1, 0$, which is an XOR gate.",
+      "confidence_pct": 72
+    },
+    {
+      "q_no": 21,
+      "type": "integer",
+      "nta_unit": "Rotational Motion",
+      "chapter": "rotational-motion",
+      "topic": "moment-of-inertia",
+      "archetype": "uniform-disc-with-circular-cavity-parallel-axis",
+      "question_text": "A uniform circular disc of radius $R$ and original mass $M$ has a circular hole of diameter $R$ cut out from it such that the rim of the hole touches the outer rim of the disc and passes through the centre $O$ of the original disc. If the moment of inertia of the remaining portion about an axis passing through $O$ and perpendicular to the plane of the disc is $\\frac{x}{32}MR^2$, find the value of $x$.",
+      "options": null,
+      "correct_answer": "13",
+      "solution": "Original disc MOI about $O$: $I_0 = \\frac{1}{2}MR^2 = \\frac{16}{32}MR^2$. The removed circular disc has radius $r = \\frac{R}{2}$, mass $m = \\frac{M}{4}$ (proportional to area), and its centre lies at distance $d = \\frac{R}{2}$ from $O$. By the parallel-axis theorem, $I_{\\text{hole}} = \\frac{1}{2}mr^2 + md^2 = \\frac{1}{2}\\left(\\frac{M}{4}\\right)\\left(\\frac{R^2}{4}\\right) + \\left(\\frac{M}{4}\\right)\\left(\\frac{R^2}{4}\\right) = \\frac{3}{32}MR^2$. Hence $I_{\\text{rem}} = I_0 - I_{\\text{hole}} = \\frac{16 - 3}{32}MR^2 = \\frac{13}{32}MR^2$, giving $x = 13$.",
+      "confidence_pct": 56
+    },
+    {
+      "q_no": 22,
+      "type": "integer",
+      "nta_unit": "Oscillations and Waves",
+      "chapter": "waves",
+      "topic": "standing-waves-and-organ-pipes",
+      "archetype": "closed-open-organ-pipe-overtone-matching",
+      "question_text": "A closed organ pipe of length $L_c = 45\\text{ cm}$ and an open organ pipe of length $L_o$ resonate in air where the speed of sound is $330\\text{ m s}^{-1}$. Neglecting end corrections, if the frequency of the second overtone of the closed organ pipe equals the frequency of the second overtone of the open organ pipe, find the length $L_o$ (in $\\text{cm}$) of the open organ pipe.",
+      "options": null,
+      "correct_answer": "54",
+      "solution": "For a closed organ pipe, only odd harmonics exist, so the second overtone is the 5th harmonic: $f_c = \\frac{5v}{4L_c}$. For an open organ pipe, all harmonics exist, so the second overtone is the 3rd harmonic: $f_o = \\frac{3v}{2L_o}$. Setting $f_c = f_o$: $\\frac{5v}{4L_c} = \\frac{3v}{2L_o} \\Rightarrow L_o = \\frac{6}{5}L_c = \\frac{6}{5}(45) = 54\\text{ cm}$. (Check: both equal $\\frac{2750}{3}\\text{ Hz}$.)",
+      "confidence_pct": 44
+    },
+    {
+      "q_no": 23,
+      "type": "integer",
+      "nta_unit": "Electromagnetic Induction and Alternating Currents",
+      "chapter": "electromagnetic-induction",
+      "topic": "motional-emf-and-eddy-current",
+      "archetype": "rotating-conducting-rod-external-resistor-power",
+      "question_text": "A uniform conducting rod of length $L = 2\\text{ m}$ and resistance $R_{\\text{rod}} = 2\\,\\Omega$ rotates at a constant angular speed $\\omega = 10\\text{ rad s}^{-1}$ in a horizontal plane about a fixed vertical pivot at one end. Its other end slides smoothly along a fixed circular conducting ring of negligible resistance. A uniform vertical magnetic field $B = 1.0\\text{ T}$ permeates the entire region. An external resistor $R_{\\text{ext}} = 3\\,\\Omega$ is connected between the pivot and the conducting ring. Find the power (in $\\text{W}$) dissipated in the external resistor $R_{\\text{ext}}$.",
+      "options": null,
+      "correct_answer": "48",
+      "solution": "Motional EMF induced across the rotating rod: $\\mathcal{E} = \\frac{1}{2}B\\omega L^2 = \\frac{1}{2}(1.0)(10)(2^2) = 20\\text{ V}$. Total resistance of the closed loop: $R_{\\text{total}} = R_{\\text{rod}} + R_{\\text{ext}} = 2 + 3 = 5\\,\\Omega$. Current in the circuit: $I = \\frac{\\mathcal{E}}{R_{\\text{total}}} = \\frac{20}{5} = 4\\text{ A}$. Power dissipated in the external resistor: $P_{\\text{ext}} = I^2 R_{\\text{ext}} = 4^2 \\times 3 = 48\\text{ W}$.",
+      "confidence_pct": 52
+    },
+    {
+      "q_no": 24,
+      "type": "integer",
+      "nta_unit": "Optics",
+      "chapter": "wave-optics",
+      "topic": "huygens-principle-and-interference-of-light",
+      "archetype": "ydse-thin-dielectric-slab-central-fringe-shift",
+      "question_text": "In a Young's double-slit experiment using monochromatic light of wavelength $\\lambda = 600\\text{ nm}$, the slit separation is $d = 1.0\\text{ mm}$ and the screen is placed at a distance $D = 1.5\\text{ m}$ from the slits. A thin transparent glass sheet of refractive index $\\mu = 1.5$ and thickness $t = 12\\,\\mu\\text{m}$ is placed in front of one of the slits. Find the shift (in $\\text{mm}$) of the central bright maximum on the screen.",
+      "options": null,
+      "correct_answer": "9",
+      "solution": "The glass sheet introduces an additional optical path difference $\\Delta x = (\\mu - 1)t = (1.5 - 1)(12\\,\\mu\\text{m}) = 6\\,\\mu\\text{m}$. Shift in the central maximum: $\\Delta y = \\frac{(\\mu - 1)t D}{d} = \\frac{6 \\times 10^{-6} \\times 1.5}{1.0 \\times 10^{-3}} = 9 \\times 10^{-3}\\text{ m} = 9\\text{ mm}$. (Cross-check: $N = \\frac{\\Delta x}{\\lambda} = 10$ fringes and $\\beta = \\frac{\\lambda D}{d} = 0.9\\text{ mm} \\Rightarrow N\\beta = 9\\text{ mm}$.)",
+      "confidence_pct": 66
+    },
+    {
+      "q_no": 25,
+      "type": "integer",
+      "nta_unit": "Electrostatics",
+      "chapter": "capacitor",
+      "topic": "capacitors-with-dielectric",
+      "archetype": "partial-dielectric-insertion-battery-disconnected-energy-loss",
+      "question_text": "A parallel-plate air capacitor of capacitance $C_0 = 12\\,\\mu\\text{F}$ and plate separation $d$ is charged to a potential difference $V_0 = 100\\text{ V}$ and then disconnected from the battery. A dielectric slab of dielectric constant $K = 3$ and thickness $t = \\frac{d}{2}$ is now slowly inserted parallel to the plates between them. Find the decrease in electrostatic potential energy stored in the capacitor (in $\\text{mJ}$).",
+      "options": null,
+      "correct_answer": "20",
+      "solution": "Initial energy: $U_i = \\frac{1}{2}C_0 V_0^2 = \\frac{1}{2}(12 \\times 10^{-6})(100^2) = 60\\text{ mJ}$. After inserting the slab of thickness $t = d/2$, the new capacitance is $C = \\frac{\\varepsilon_0 A}{d - t + t/K} = \\frac{C_0}{\\frac{1}{2} + \\frac{1}{6}} = \\frac{3}{2}C_0 = 18\\,\\mu\\text{F}$. Because the battery is disconnected, charge $Q = C_0 V_0 = 1.2\\text{ mC}$ is conserved, so $U_f = \\frac{Q^2}{2C} = \\frac{C_0}{C}U_i = \\frac{2}{3}(60\\text{ mJ}) = 40\\text{ mJ}$. Decrease in stored energy: $\\Delta U = U_i - U_f = 60 - 40 = 20\\text{ mJ}$.",
+      "confidence_pct": 62
+    }
+  ]
+}
