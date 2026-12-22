@@ -94,10 +94,11 @@ flowchart LR
 
 ## Print-Ready PDF Vault
 
-All 5 PDFs are typeset via headless Chromium with verified KaTeX fonts, zero orphaned pages, NTA Match-List tables, printable Rough Work grids, and subtle **Ilham Farooque** page watermarks:
+All 6 PDFs are typeset via headless Chromium with verified KaTeX fonts, zero orphaned pages, NTA Match-List tables, printable Rough Work grids, and subtle **Ilham Farooque** page watermarks:
 
 | Document | Format | Pages | Highlights |
 | :--- | :---: | :---: | :--- |
+| `Forensic_JEE_2027_Zero_to_Score_Starter_Guide.pdf` | A4 Portrait | 6 | **Start here from zero!** Ranked 29 high-ROI chapters (10 Phy · 10 Chem · 9 Maths), 28-day plan & printable wall tracker |
 | `JEE_Main_2027_Predicted_Paper_Question_Only.pdf` | A4 Portrait | 11 | Clean 3-hr mock, Rough Work grids, Score Calculator & 4-Bucket Error Log |
 | `JEE_Main_2027_Predicted_Paper_With_Solutions.pdf` | A4 Portrait | 15 | 1,738 KaTeX equations, Python-verified solutions, Traps & Rotation Watch |
 | `JEE_Main_2027_Ultimate_Study_Roadmap.pdf` | A4 Landscape | 10 | Executive Summary, 54/54 unit blueprints, 28-day plan & 4-Pass CBT order |
